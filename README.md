@@ -10,6 +10,7 @@
 - **Organizer:** HackTheBox
 - **Themes:** Crownspire, Stormbound Coalition, Eastreach, Ash-Vault, Salt Crown universe
 - **Flag format:** `HTB{...}` / 
+- **Author: SOPHAVIN** 
 ---
 
 ## Challenge Inventory by Category
