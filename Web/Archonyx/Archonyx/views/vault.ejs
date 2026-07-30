@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Consignments</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-vault-pg">
+  <div class="vault-pg-wrap">
+
+    <div class="vault-pg-header">
+      <div class="lodge-eyebrow">Eastreach Convoy Ledger · House Veyr &amp; Co.</div>
+      <h1 class="vault-pg-title">My Consignments</h1>
+      <p class="vault-pg-sub">Convoy manifests you've lodged with the ledger, and cargo relayed in from the stations.</p>
+    </div>
+
+    <div class="vault-pg-scroll">
+      <div class="vault-pg-grid" id="vault-grid"></div>
+      <div class="vault-pg-empty" id="vault-empty" style="display:none">No manifests filed yet. <a href="/file" class="nav-link">File a manifest.</a></div>
+      <div class="vault-pg-loading" id="vault-loading">Loading…</div>
+      <div id="vault-import-section" style="display:none">
+        <div class="vault-section-label">Relayed Cargo</div>
+        <div class="vault-pg-grid" id="vault-import-grid"></div>
+      </div>
+    </div>
+
+    <div class="vault-pg-footer">
+      <a href="/file" class="btn btn-ghost">Lodge a Manifest</a>
+      <a href="/ledger" class="nav-link">< Return to Ledger Floor ></a>
+    </div>
+
+  </div>
+
+  <script nonce="<%= nonce %>">
+  fetch('/api/manifests', { credentials: 'include' })
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      document.getElementById('vault-loading').style.display = 'none';
+      var grid  = document.getElementById('vault-grid');
+      var empty = document.getElementById('vault-empty');
+      var files = d.data || [];
+      if (files.length === 0) { empty.style.display = 'block'; return; }
+      files.forEach(function(filename) {
+        var isImage = /\.(png|jpg|jpeg|webp)$/i.test(filename);
+        var item = document.createElement('div');
+        item.className = 'vault-pg-item';
+        var rawUrl = '/api/manifests/' + encodeURIComponent(filename) + '/raw';
+        if (isImage) {
+          item.innerHTML =
+            '<div class="vault-pg-thumb"><img src="' + rawUrl + '" alt="' + filename + '"></div>' +
+            '<div class="vault-pg-name">' + filename + '</div>';
+        } else {
+          item.innerHTML =
+            '<div class="vault-pg-thumb vault-pg-file"><span>⊡</span></div>' +
+            '<div class="vault-pg-name">' + filename + '</div>';
+        }
+        grid.appendChild(item);
+      });
+    })
+    .catch(function() {
+      document.getElementById('vault-loading').textContent = 'Failed to load consignments.';
+    });
+
+  fetch('/api/cargo', { credentials: 'include' })
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      var files = d.data || [];
+      if (!files.length) return;
+      document.getElementById('vault-import-section').style.display = 'block';
+      var grid = document.getElementById('vault-import-grid');
+      files.forEach(function(filename) {
+        var isImage = /\.(png|jpg|jpeg|webp)$/i.test(filename);
+        var item = document.createElement('div');
+        item.className = 'vault-pg-item';
+        var rawUrl = '/api/cargo/' + encodeURIComponent(filename) + '/raw';
+        if (isImage) {
+          item.innerHTML =
+            '<div class="vault-pg-thumb"><img src="' + rawUrl + '" alt="' + filename + '"></div>' +
+            '<div class="vault-pg-name">' + filename + '</div>';
+        } else {
+          item.innerHTML =
+            '<div class="vault-pg-thumb vault-pg-file"><span>⊡</span></div>' +
+            '<div class="vault-pg-name">' + filename + '</div>';
+        }
+        grid.appendChild(item);
+      });
+    })
+    .catch(function() {});
+  </script>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

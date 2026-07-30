@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Broker's Record</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-record">
+  <div class="page-center">
+    <div class="hr-profile">
+      <div class="hr-row">
+        <span class="hr-label">name</span>
+        <span class="hr-name"><%= user.username %></span>
+      </div>
+      <div class="hr-row">
+        <span class="hr-label">standing</span>
+        <span class="hr-standing"><%= user.role %></span>
+      </div>
+      <% if (apiKey) { %>
+      <div class="hr-key-row">
+        <span class="hr-label">relay key</span>
+        <span class="hr-key"><%= apiKey %></span>
+      </div>
+      <% } %>
+      <div class="record-back">
+        <a href="/ledger" class="nav-link">< Return to Ledger Floor ></a>
+      </div>
+    </div>
+  </div>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

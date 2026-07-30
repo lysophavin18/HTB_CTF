@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File a Convoy</title>
+  <link rel="stylesheet" href="/style.css">
+  <script nonce="<%= nonce %>">(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light-mode');}catch(e){}})()</script>
+</head>
+<body class="bg bg-lodge">
+  <div class="lodge-wrap">
+
+    <div class="lodge-header">
+      <div class="lodge-eyebrow">Eastreach Convoy Ledger · House Veyr &amp; Co.</div>
+      <h1 class="lodge-title">File a Convoy</h1>
+      <p class="lodge-sub">Register a convoy with the ledger. It enters the register as filed, awaiting a Ledgermaster's clearance at the gate.</p>
+    </div>
+
+    <div class="lodge-tabs-wrap">
+      <div class="lodge-slot">
+        <div class="lodge-slot-label">Convoy name</div>
+        <div class="lodge-scroll-wrap">
+          <input type="text" class="lodge-scroll-input" id="fc-name" maxlength="40" autocomplete="off" placeholder="e.g. EC-118">
+        </div>
+
+        <div class="lodge-slot-label">House</div>
+        <div class="lodge-scroll-wrap">
+          <select class="lodge-scroll-input" id="fc-house"><option>Marrowcairn</option><option>Veyr</option></select>
+        </div>
+
+        <div class="lodge-slot-label">Cargo</div>
+        <div class="lodge-scroll-wrap">
+          <input type="text" class="lodge-scroll-input" id="fc-cargo" maxlength="40" autocomplete="off" placeholder="e.g. grain &amp; salt">
+        </div>
+
+        <button class="lodge-btn" id="btn-file-convoy">File convoy</button>
+      </div>
+    </div>
+
+    <div class="lodge-result hidden" id="lodge-result"></div>
+
+    <div class="lodge-back">
+      <a href="/ledger" class="nav-link">< Return to Ledger Floor ></a>
+    </div>
+
+  </div>
+
+  <script nonce="<%= nonce %>">
+  function showResult(msg, ok) {
+    var el = document.getElementById('lodge-result');
+    el.textContent = msg;
+    el.className = 'lodge-result ' + (ok ? 'lodge-ok' : 'lodge-err');
+  }
+  document.getElementById('btn-file-convoy').addEventListener('click', function() {
+    var name  = document.getElementById('fc-name').value.trim();
+    var house = document.getElementById('fc-house').value;
+    var cargo = document.getElementById('fc-cargo').value.trim();
+    if (!name) { showResult('A convoy name is required.', false); return; }
+    fetch('/api/convoys', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: name, house: house, cargo: cargo }),
+    })
+      .then(function(r) { return r.json().then(function(d) { return { ok: r.ok, d: d }; }); })
+      .then(function(res) {
+        if (res.ok) {
+          showResult('Filed — “' + res.d.data.name + '” is now in the register, awaiting clearance.', true);
+          document.getElementById('fc-name').value = '';
+          document.getElementById('fc-cargo').value = '';
+        } else {
+          showResult((res.d && res.d.error) || 'Could not file the convoy.', false);
+        }
+      })
+      .catch(function() { showResult('Request failed.', false); });
+  });
+  </script>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

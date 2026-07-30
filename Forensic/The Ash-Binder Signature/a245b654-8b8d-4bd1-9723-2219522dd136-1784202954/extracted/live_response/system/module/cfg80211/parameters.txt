@@ -1,0 +1,6 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 6 root root    0 May 22 18:27 ..
+-rw-r--r-- 1 root root 4096 May 22 18:27 bss_entries_limit
+-rw-r--r-- 1 root root 4096 May 22 18:27 cfg80211_disable_40mhz_24ghz
+-r--r--r-- 1 root root 4096 May 22 18:27 ieee80211_regdom

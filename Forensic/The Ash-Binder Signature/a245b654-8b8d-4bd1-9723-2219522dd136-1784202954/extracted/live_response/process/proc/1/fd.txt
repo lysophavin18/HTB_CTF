@@ -1,0 +1,18 @@
+total 0
+dr-x------ 2 root root 15 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:53 ..
+lrwx------ 1 root root 64 May 22 18:54 0 -> /dev/null
+l-wx------ 1 root root 64 May 22 18:54 1 -> pipe:[135405]
+lr-x------ 1 root root 64 May 22 18:54 10 -> pipe:[135917]
+l-wx------ 1 root root 64 May 22 18:54 11 -> /var/log/supervisor/apache2-stdout---supervisor-vjnkwyme.log
+l-wx------ 1 root root 64 May 22 18:54 12 -> /var/log/supervisor/apache2-stderr---supervisor-9750v6g3.log
+lr-x------ 1 root root 64 May 22 18:54 14 -> pipe:[135918]
+l-wx------ 1 root root 64 May 22 18:54 16 -> /var/log/supervisor/sshd-stdout---supervisor-mfdeowwo.log
+l-wx------ 1 root root 64 May 22 18:54 17 -> /var/log/supervisor/sshd-stderr---supervisor-0x1r6zk0.log
+l-wx------ 1 root root 64 May 22 18:54 2 -> pipe:[135406]
+l-wx------ 1 root root 64 May 22 18:54 3 -> /var/log/supervisor/supervisord.log
+lrwx------ 1 root root 64 May 22 18:54 4 -> socket:[135901]
+l-wx------ 1 root root 64 May 22 18:54 6 -> pipe:[135912]
+lr-x------ 1 root root 64 May 22 18:54 7 -> pipe:[135913]
+l-wx------ 1 root root 64 May 22 18:54 8 -> pipe:[135916]
+lr-x------ 1 root root 64 May 22 18:54 9 -> pipe:[135914]

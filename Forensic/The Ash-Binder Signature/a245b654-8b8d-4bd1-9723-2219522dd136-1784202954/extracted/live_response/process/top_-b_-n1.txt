@@ -1,0 +1,22 @@
+top - 18:54:36 up 31 min,  0 users,  load average: 0.03, 0.01, 0.03
+Tasks:  15 total,   1 running,  14 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   1973.9 total,    524.5 free,    496.8 used,   1114.4 buff/cache     
+MiB Swap:   1101.0 total,   1101.0 free,      0.0 used.   1477.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   39296  30900  11916 S   0.0   1.5   0:00.13 supervi+
+      7 root      20   0    2672   1836   1700 S   0.0   0.1   0:00.00 apache2+
+      8 root      20   0   11768   8044   6824 S   0.0   0.4   0:00.01 sshd
+     23 root      20   0    6912   5612   4248 S   0.0   0.3   0:00.01 apache2
+     24 www-data  20   0  754300   5740   3932 S   0.0   0.3   0:00.00 apache2
+     27 www-data  20   0  754300   5740   3932 S   0.0   0.3   0:00.00 apache2
+     80 root      20   0    4752   3972   3352 S   0.0   0.2   0:00.04 bash
+     86 root      20   0   19744  12852  10972 S   0.0   0.6   0:00.02 sshd-se+
+     94 kingmae+  20   0   19852   7576   5556 S   0.0   0.4   0:00.02 sshd-se+
+     95 kingmae+  20   0    6220   5608   3456 S   0.0   0.3   0:00.01 bash
+     99 kingmae+  20   0    2800   2128   1888 S   0.0   0.1   0:00.09 linux_s+
+    100 kingmae+  20   0   29652  22972  12236 S   0.0   1.1   0:00.05 linux_s+
+    103 root      20   0    3228   2428   1684 S   0.0   0.1   0:00.01 uac
+   1976 root      20   0    3228   1780   1036 S   0.0   0.1   0:00.00 uac
+   2029 root      20   0    7228   4912   2908 R   0.0   0.2   0:00.00 top

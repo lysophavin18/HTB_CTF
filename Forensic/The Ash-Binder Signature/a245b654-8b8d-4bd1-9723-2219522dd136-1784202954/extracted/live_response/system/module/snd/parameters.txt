@@ -1,0 +1,7 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 6 root root    0 May 22 18:27 ..
+-r--r--r-- 1 root root 4096 May 22 18:27 cards_limit
+-r--r--r-- 1 root root 4096 May 22 18:27 major
+-r--r--r-- 1 root root 4096 May 22 18:27 max_user_ctl_alloc_size
+-r--r--r-- 1 root root 4096 May 22 18:27 slots

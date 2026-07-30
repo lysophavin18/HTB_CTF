@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SaltCrown</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcoreapp9.0</TargetFramework>
+    <PlatformTarget>Arm64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>Preview</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="GodotSharp">
+      <HintPath>../extracted/assets/.godot/mono/publish/arm64/GodotSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>../extracted/assets/.godot/mono/publish/arm64/System.Runtime.InteropServices.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>../extracted/assets/.godot/mono/publish/arm64/System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>../extracted/assets/.godot/mono/publish/arm64/System.Console.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>../extracted/assets/.godot/mono/publish/arm64/System.Linq.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,29 @@
+CROWNSPIRE REGISTRY -- SERVICE ROLL
+Custody lines for the seals in public keeping.
+Updated after every recopy run. This is a plain record; no seal is certified by
+this file alone. A broken custody line voids certification until a fresh reading.
+
+REF CR-0447   House Vaultrune    Toll-writ, Stonepass gate
+  reading    : certified, 1st Frost 1187, Reader of marks
+  custody    : Registry vault -> under-clerk -> reading table -> vault
+  countersign: under-clerk of the Registry stair
+
+REF CR-0451   House Eastreach    Tide-writ, Saltmarch quay
+  reading    : certified, 3rd Frost 1187, Reader of marks
+  custody    : Registry vault -> reading table -> vault
+  countersign: under-clerk of the Registry stair
+
+REF CR-0468   House Suncourt     Salt-grant, Low Granary
+  reading    : in doubt, custody line broken between readings
+  custody    : Registry vault -> ??? -> reading table
+  countersign: withheld pending fresh reading
+
+REF CR-0472   Crownspire         Lineage plate, minor house
+  reading    : certified, 9th Frost 1187, Reader of marks
+  custody    : Registry vault -> under-clerk -> vault
+  countersign: under-clerk of the Registry stair
+
+REF CR-0480   House Vaultrune    Granary order, winter draw
+  reading    : under fresh reading
+  custody    : reading table -> vault
+  countersign: pending

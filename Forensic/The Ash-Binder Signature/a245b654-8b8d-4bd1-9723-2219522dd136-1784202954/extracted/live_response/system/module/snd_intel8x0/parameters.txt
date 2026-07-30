@@ -1,0 +1,14 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 7 root root    0 May 22 18:27 ..
+-r--r--r-- 1 root root 4096 May 22 18:27 ac97_clock
+-r--r--r-- 1 root root 4096 May 22 18:27 ac97_quirk
+-r--r--r-- 1 root root 4096 May 22 18:27 buggy_irq
+-r--r--r-- 1 root root 4096 May 22 18:27 buggy_semaphore
+-r--r--r-- 1 root root 4096 May 22 18:27 enable
+-r--r--r-- 1 root root 4096 May 22 18:27 id
+-r--r--r-- 1 root root 4096 May 22 18:27 index
+-r--r--r-- 1 root root 4096 May 22 18:27 inside_vm
+-r--r--r-- 1 root root 4096 May 22 18:27 joystick
+-r--r--r-- 1 root root 4096 May 22 18:27 spdif_aclink
+-r--r--r-- 1 root root 4096 May 22 18:27 xbox

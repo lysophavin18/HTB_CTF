@@ -1,0 +1,8 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 3 root root    0 May 22 18:27 ..
+-rw-r--r-- 1 root root 4096 May 22 18:27 always_kmsg_dump
+-rw-r--r-- 1 root root 4096 May 22 18:27 console_no_auto_verbose
+-rw-r--r-- 1 root root 4096 May 22 18:27 console_suspend
+-rw-r--r-- 1 root root 4096 May 22 18:27 ignore_loglevel
+-rw-r--r-- 1 root root 4096 May 22 18:27 time

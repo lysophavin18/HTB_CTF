@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "DjAB07iNfPdyd2FZtTR+QteuJRQDPLCtjk8w4np8H9eDEi192cAbONsyaoMGiG5THKholdpHvp99UTtnogtnNA==",
+  "success": true,
+  "projectFilePath": "/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/IlDump.csproj",
+  "expectedPackageFiles": [
+    "/home/kali/.nuget/packages/microsoft.netcore.app.ref/6.0.8/microsoft.netcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/kali/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.8/microsoft.aspnetcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/kali/.nuget/packages/microsoft.netcore.app.host.linux-x64/6.0.8/microsoft.netcore.app.host.linux-x64.6.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,7 @@
+total 0
+dr-x------ 2 kingmaelor crownspire  4 May 22 18:54 .
+dr-xr-xr-x 9 kingmaelor crownspire  0 May 22 18:54 ..
+lrwx------ 1 kingmaelor crownspire 64 May 22 18:54 0
+lrwx------ 1 kingmaelor crownspire 64 May 22 18:54 1
+lrwx------ 1 kingmaelor crownspire 64 May 22 18:54 2
+lrwx------ 1 kingmaelor crownspire 64 May 22 18:54 255

@@ -1,0 +1,142 @@
+{
+   "filesystems": [
+      {
+         "target": "/",
+         "source": "overlay",
+         "fstype": "overlay",
+         "options": "rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/480/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/466/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/465/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/344/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/343/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/341/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/45/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/44/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/43/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/42/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/41/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/40/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/39/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/21/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/481/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/481/work",
+         "children": [
+            {
+               "target": "/proc",
+               "source": "proc",
+               "fstype": "proc",
+               "options": "rw,nosuid,nodev,noexec,relatime",
+               "children": [
+                  {
+                     "target": "/proc/bus",
+                     "source": "proc[/bus]",
+                     "fstype": "proc",
+                     "options": "ro,nosuid,nodev,noexec,relatime"
+                  },{
+                     "target": "/proc/fs",
+                     "source": "proc[/fs]",
+                     "fstype": "proc",
+                     "options": "ro,nosuid,nodev,noexec,relatime"
+                  },{
+                     "target": "/proc/irq",
+                     "source": "proc[/irq]",
+                     "fstype": "proc",
+                     "options": "ro,nosuid,nodev,noexec,relatime"
+                  },{
+                     "target": "/proc/sys",
+                     "source": "proc[/sys]",
+                     "fstype": "proc",
+                     "options": "ro,nosuid,nodev,noexec,relatime"
+                  },{
+                     "target": "/proc/sysrq-trigger",
+                     "source": "proc[/sysrq-trigger]",
+                     "fstype": "proc",
+                     "options": "ro,nosuid,nodev,noexec,relatime"
+                  },{
+                     "target": "/proc/acpi",
+                     "source": "tmpfs",
+                     "fstype": "tmpfs",
+                     "options": "ro,relatime,inode64"
+                  },{
+                     "target": "/proc/asound",
+                     "source": "tmpfs",
+                     "fstype": "tmpfs",
+                     "options": "ro,relatime,inode64"
+                  },{
+                     "target": "/proc/interrupts",
+                     "source": "tmpfs[/null]",
+                     "fstype": "tmpfs",
+                     "options": "rw,nosuid,size=65536k,mode=755,inode64"
+                  },{
+                     "target": "/proc/kcore",
+                     "source": "tmpfs[/null]",
+                     "fstype": "tmpfs",
+                     "options": "rw,nosuid,size=65536k,mode=755,inode64"
+                  },{
+                     "target": "/proc/keys",
+                     "source": "tmpfs[/null]",
+                     "fstype": "tmpfs",
+                     "options": "rw,nosuid,size=65536k,mode=755,inode64"
+                  },{
+                     "target": "/proc/timer_list",
+                     "source": "tmpfs[/null]",
+                     "fstype": "tmpfs",
+                     "options": "rw,nosuid,size=65536k,mode=755,inode64"
+                  }
+               ]
+            },{
+               "target": "/dev",
+               "source": "tmpfs",
+               "fstype": "tmpfs",
+               "options": "rw,nosuid,size=65536k,mode=755,inode64",
+               "children": [
+                  {
+                     "target": "/dev/pts",
+                     "source": "devpts",
+                     "fstype": "devpts",
+                     "options": "rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=666"
+                  },{
+                     "target": "/dev/mqueue",
+                     "source": "mqueue",
+                     "fstype": "mqueue",
+                     "options": "rw,nosuid,nodev,noexec,relatime"
+                  },{
+                     "target": "/dev/shm",
+                     "source": "shm",
+                     "fstype": "tmpfs",
+                     "options": "rw,nosuid,nodev,noexec,relatime,size=65536k,inode64"
+                  }
+               ]
+            },{
+               "target": "/sys",
+               "source": "sysfs",
+               "fstype": "sysfs",
+               "options": "ro,nosuid,nodev,noexec,relatime",
+               "children": [
+                  {
+                     "target": "/sys/firmware",
+                     "source": "tmpfs",
+                     "fstype": "tmpfs",
+                     "options": "ro,relatime,inode64"
+                  },{
+                     "target": "/sys/fs/cgroup",
+                     "source": "cgroup",
+                     "fstype": "cgroup2",
+                     "options": "ro,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot"
+                  }
+               ]
+            },{
+               "target": "/srv/AshShare",
+               "source": "/dev/sda1[/home/usr/docker_files/containers/ca26/C2/client]",
+               "fstype": "ext4",
+               "options": "rw,relatime,errors=remount-ro"
+            },{
+               "target": "/tmp/uac_output",
+               "source": "/dev/sda1[/home/usr/docker_files/containers/ca26/uac_results/wbsrv03]",
+               "fstype": "ext4",
+               "options": "rw,relatime,errors=remount-ro"
+            },{
+               "target": "/etc/resolv.conf",
+               "source": "/dev/sda1[/var/lib/docker/containers/c14a46427c9f1f9413f8658a838b5c13dd8cf33424b89f0440d26f02f849491d/resolv.conf]",
+               "fstype": "ext4",
+               "options": "rw,relatime,errors=remount-ro"
+            },{
+               "target": "/etc/hostname",
+               "source": "/dev/sda1[/var/lib/docker/containers/c14a46427c9f1f9413f8658a838b5c13dd8cf33424b89f0440d26f02f849491d/hostname]",
+               "fstype": "ext4",
+               "options": "rw,relatime,errors=remount-ro"
+            },{
+               "target": "/etc/hosts",
+               "source": "/dev/sda1[/var/lib/docker/containers/c14a46427c9f1f9413f8658a838b5c13dd8cf33424b89f0440d26f02f849491d/hosts]",
+               "fstype": "ext4",
+               "options": "rw,relatime,errors=remount-ro"
+            }
+         ]
+      }
+   ]
+}

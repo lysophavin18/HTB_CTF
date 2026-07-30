@@ -1,0 +1,9 @@
+2026-05-22 18:53:49,769 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2026-05-22 18:53:49,769 INFO Included extra file "/etc/supervisor/conf.d/supervisord.conf" during parsing
+2026-05-22 18:53:49,772 INFO RPC interface 'supervisor' initialized
+2026-05-22 18:53:49,772 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2026-05-22 18:53:49,772 INFO supervisord started with pid 1
+2026-05-22 18:53:50,775 INFO spawned: 'apache2' with pid 7
+2026-05-22 18:53:50,780 INFO spawned: 'sshd' with pid 8
+2026-05-22 18:53:51,804 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-05-22 18:53:51,804 INFO success: sshd entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)

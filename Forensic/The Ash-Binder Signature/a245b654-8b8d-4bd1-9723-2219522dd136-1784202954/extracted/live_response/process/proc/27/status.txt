@@ -1,0 +1,61 @@
+Name:	apache2
+Umask:	0022
+State:	S (sleeping)
+Tgid:	27
+Ngid:	0
+Pid:	27
+PPid:	23
+TracerPid:	0
+Uid:	33	33	33	33
+Gid:	33	33	33	33
+FDSize:	64
+Groups:	33 
+NStgid:	27
+NSpid:	27
+NSpgid:	7
+NSsid:	1
+Kthread:	0
+VmPeak:	  754312 kB
+VmSize:	  754300 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    5740 kB
+VmRSS:	    5740 kB
+RssAnon:	    1808 kB
+RssFile:	    3868 kB
+RssShmem:	      64 kB
+VmData:	  223792 kB
+VmStk:	     132 kB
+VmExe:	     324 kB
+VmLib:	    3808 kB
+VmPTE:	     204 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	27
+SigQ:	0/7671
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	fffffffe3ffbaa07
+SigIgn:	0000000001001000
+SigCgt:	00000001080046eb
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	vulnerable
+SpeculationIndirectBranch:	always enabled
+Cpus_allowed:	1
+Cpus_allowed_list:	0
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	1
+x86_Thread_features:	
+x86_Thread_features_locked:	

@@ -1,0 +1,10 @@
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+HOSTNAME=ash-wbsrv03
+PYTHONUNBUFFERED=1
+DEBIAN_FRONTEND=noninteractive
+HOME=/root
+LC_CTYPE=C.UTF-8
+SUPERVISOR_ENABLED=1
+SUPERVISOR_SERVER_URL=unix:///var/run/supervisor.sock
+SUPERVISOR_PROCESS_NAME=apache2
+SUPERVISOR_GROUP_NAME=apache2

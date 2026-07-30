@@ -1,0 +1,5 @@
+/bin/sh
+/opt/uac/uac
+ir_triage
+/tmp/uac_output
+!files/system/tmp*

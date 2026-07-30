@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.10)
+project(inner-ward)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(oatpp REQUIRED)
+add_executable(inner-ward inner_ward.cpp)
+target_link_libraries(inner-ward oatpp::oatpp)

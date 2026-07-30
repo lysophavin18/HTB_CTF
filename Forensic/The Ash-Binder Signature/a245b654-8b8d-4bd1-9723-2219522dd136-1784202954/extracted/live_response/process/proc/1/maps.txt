@@ -1,0 +1,110 @@
+00400000-00420000 r--p 00000000 00:2e 293665                             /usr/bin/python3.13
+00420000-0073b000 r-xp 00020000 00:2e 293665                             /usr/bin/python3.13
+0073b000-009ee000 r--p 0033b000 00:2e 293665                             /usr/bin/python3.13
+009ee000-009ef000 r--p 005ed000 00:2e 293665                             /usr/bin/python3.13
+009ef000-00a80000 rw-p 005ee000 00:2e 293665                             /usr/bin/python3.13
+00a80000-00af4000 rw-p 00000000 00:00 0 
+0abd8000-0b0e4000 rw-p 00000000 00:00 0                                  [heap]
+7ff1ef65b000-7ff1ef946000 rw-p 00000000 00:00 0 
+7ff1ef946000-7ff1ef948000 r--p 00000000 00:2e 300858                     /usr/lib/python3.13/lib-dynload/_queue.cpython-313-x86_64-linux-gnu.so
+7ff1ef948000-7ff1ef94a000 r-xp 00002000 00:2e 300858                     /usr/lib/python3.13/lib-dynload/_queue.cpython-313-x86_64-linux-gnu.so
+7ff1ef94a000-7ff1ef94b000 r--p 00004000 00:2e 300858                     /usr/lib/python3.13/lib-dynload/_queue.cpython-313-x86_64-linux-gnu.so
+7ff1ef94b000-7ff1ef94c000 r--p 00004000 00:2e 300858                     /usr/lib/python3.13/lib-dynload/_queue.cpython-313-x86_64-linux-gnu.so
+7ff1ef94c000-7ff1ef94d000 rw-p 00005000 00:2e 300858                     /usr/lib/python3.13/lib-dynload/_queue.cpython-313-x86_64-linux-gnu.so
+7ff1ef94d000-7ff1efd4d000 rw-p 00000000 00:00 0 
+7ff1efd4d000-7ff1efd51000 r--p 00000000 00:2e 271791                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7ff1efd51000-7ff1efd70000 r-xp 00004000 00:2e 271791                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7ff1efd70000-7ff1efd7c000 r--p 00023000 00:2e 271791                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7ff1efd7c000-7ff1efd7d000 r--p 0002f000 00:2e 271791                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7ff1efd7d000-7ff1efd7e000 rw-p 00030000 00:2e 271791                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1
+7ff1efde4000-7ff1efee4000 rw-p 00000000 00:00 0 
+7ff1efee4000-7ff1efee8000 r--p 00000000 00:2e 300849                     /usr/lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-gnu.so
+7ff1efee8000-7ff1efeee000 r-xp 00004000 00:2e 300849                     /usr/lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-gnu.so
+7ff1efeee000-7ff1efef2000 r--p 0000a000 00:2e 300849                     /usr/lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-gnu.so
+7ff1efef2000-7ff1efef3000 r--p 0000e000 00:2e 300849                     /usr/lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-gnu.so
+7ff1efef3000-7ff1efef5000 rw-p 0000f000 00:2e 300849                     /usr/lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-gnu.so
+7ff1efef5000-7ff1efff5000 rw-p 00000000 00:00 0 
+7ff1efff5000-7ff1efffa000 r--p 00000000 00:2e 271849                     /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+7ff1efffa000-7ff1f00a9000 r-xp 00005000 00:2e 271849                     /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+7ff1f00a9000-7ff1f00bd000 r--p 000b4000 00:2e 271849                     /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+7ff1f00bd000-7ff1f00be000 r--p 000c8000 00:2e 271849                     /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+7ff1f00be000-7ff1f00bf000 rw-p 000c9000 00:2e 271849                     /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+7ff1f00bf000-7ff1f01b6000 r--p 00000000 00:2e 271774                     /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+7ff1f01b6000-7ff1f0539000 r-xp 000f7000 00:2e 271774                     /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+7ff1f0539000-7ff1f0670000 r--p 0047a000 00:2e 271774                     /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+7ff1f0670000-7ff1f06f3000 r--p 005b1000 00:2e 271774                     /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+7ff1f06f3000-7ff1f06f6000 rw-p 00634000 00:2e 271774                     /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+7ff1f06f6000-7ff1f06f9000 rw-p 00000000 00:00 0 
+7ff1f06f9000-7ff1f071c000 r--p 00000000 00:2e 271829                     /usr/lib/x86_64-linux-gnu/libssl.so.3
+7ff1f071c000-7ff1f07c5000 r-xp 00023000 00:2e 271829                     /usr/lib/x86_64-linux-gnu/libssl.so.3
+7ff1f07c5000-7ff1f07f8000 r--p 000cc000 00:2e 271829                     /usr/lib/x86_64-linux-gnu/libssl.so.3
+7ff1f07f8000-7ff1f0803000 r--p 000fe000 00:2e 271829                     /usr/lib/x86_64-linux-gnu/libssl.so.3
+7ff1f0803000-7ff1f0807000 rw-p 00109000 00:2e 271829                     /usr/lib/x86_64-linux-gnu/libssl.so.3
+7ff1f080a000-7ff1f081d000 r--p 00000000 00:2e 300860                     /usr/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so
+7ff1f081d000-7ff1f0828000 r-xp 00013000 00:2e 300860                     /usr/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so
+7ff1f0828000-7ff1f0837000 r--p 0001e000 00:2e 300860                     /usr/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so
+7ff1f0837000-7ff1f0838000 r--p 0002c000 00:2e 300860                     /usr/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so
+7ff1f0838000-7ff1f0842000 rw-p 0002d000 00:2e 300860                     /usr/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so
+7ff1f0842000-7ff1f0942000 rw-p 00000000 00:00 0 
+7ff1f0942000-7ff1f0949000 r--p 00000000 00:2e 300848                     /usr/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so
+7ff1f0949000-7ff1f0984000 r-xp 00007000 00:2e 300848                     /usr/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so
+7ff1f0984000-7ff1f0994000 r--p 00042000 00:2e 300848                     /usr/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so
+7ff1f0994000-7ff1f0995000 r--p 00052000 00:2e 300848                     /usr/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so
+7ff1f0995000-7ff1f0998000 rw-p 00053000 00:2e 300848                     /usr/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so
+7ff1f099b000-7ff1f099d000 r--p 00000000 00:2e 300876                     /usr/lib/python3.13/lib-dynload/resource.cpython-313-x86_64-linux-gnu.so
+7ff1f099d000-7ff1f099e000 r-xp 00002000 00:2e 300876                     /usr/lib/python3.13/lib-dynload/resource.cpython-313-x86_64-linux-gnu.so
+7ff1f099e000-7ff1f099f000 r--p 00003000 00:2e 300876                     /usr/lib/python3.13/lib-dynload/resource.cpython-313-x86_64-linux-gnu.so
+7ff1f099f000-7ff1f09a0000 r--p 00003000 00:2e 300876                     /usr/lib/python3.13/lib-dynload/resource.cpython-313-x86_64-linux-gnu.so
+7ff1f09a0000-7ff1f09a1000 rw-p 00004000 00:2e 300876                     /usr/lib/python3.13/lib-dynload/resource.cpython-313-x86_64-linux-gnu.so
+7ff1f09a1000-7ff1f09a3000 r--p 00000000 00:2e 300854                     /usr/lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-gnu.so
+7ff1f09a3000-7ff1f09a7000 r-xp 00002000 00:2e 300854                     /usr/lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-gnu.so
+7ff1f09a7000-7ff1f09aa000 r--p 00006000 00:2e 300854                     /usr/lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-gnu.so
+7ff1f09aa000-7ff1f09ab000 r--p 00008000 00:2e 300854                     /usr/lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-gnu.so
+7ff1f09ab000-7ff1f09ac000 rw-p 00009000 00:2e 300854                     /usr/lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-gnu.so
+7ff1f09ac000-7ff1f09ae000 r--p 00000000 00:2e 271765                     /usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4
+7ff1f09ae000-7ff1f09bb000 r-xp 00002000 00:2e 271765                     /usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4
+7ff1f09bb000-7ff1f09bd000 r--p 0000f000 00:2e 271765                     /usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4
+7ff1f09bd000-7ff1f09be000 r--p 00010000 00:2e 271765                     /usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4
+7ff1f09be000-7ff1f09bf000 rw-p 00011000 00:2e 271765                     /usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4
+7ff1f09c2000-7ff1f09c4000 r--p 00000000 00:2e 300835                     /usr/lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-gnu.so
+7ff1f09c4000-7ff1f09c7000 r-xp 00002000 00:2e 300835                     /usr/lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-gnu.so
+7ff1f09c7000-7ff1f09c9000 r--p 00005000 00:2e 300835                     /usr/lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-gnu.so
+7ff1f09c9000-7ff1f09ca000 r--p 00006000 00:2e 300835                     /usr/lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-gnu.so
+7ff1f09ca000-7ff1f09cb000 rw-p 00007000 00:2e 300835                     /usr/lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-gnu.so
+7ff1f09cb000-7ff1f0d31000 rw-p 00000000 00:00 0 
+7ff1f0d31000-7ff1f0d38000 r--s 00000000 00:2e 271737                     /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7ff1f0d38000-7ff1f0d92000 r--p 00000000 00:2e 271449                     /usr/lib/locale/C.utf8/LC_CTYPE
+7ff1f0d92000-7ff1f0d97000 rw-p 00000000 00:00 0 
+7ff1f0d97000-7ff1f0dbf000 r--p 00000000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7ff1f0dbf000-7ff1f0f22000 r-xp 00028000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7ff1f0f22000-7ff1f0f78000 r--p 0018b000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7ff1f0f78000-7ff1f0f7c000 r--p 001e0000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7ff1f0f7c000-7ff1f0f7e000 rw-p 001e4000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7ff1f0f7e000-7ff1f0f8b000 rw-p 00000000 00:00 0 
+7ff1f0f8b000-7ff1f0f8f000 r--p 00000000 00:2e 302143                     /usr/lib/x86_64-linux-gnu/libexpat.so.1.10.2
+7ff1f0f8f000-7ff1f0fac000 r-xp 00004000 00:2e 302143                     /usr/lib/x86_64-linux-gnu/libexpat.so.1.10.2
+7ff1f0fac000-7ff1f0fb4000 r--p 00021000 00:2e 302143                     /usr/lib/x86_64-linux-gnu/libexpat.so.1.10.2
+7ff1f0fb4000-7ff1f0fb6000 r--p 00029000 00:2e 302143                     /usr/lib/x86_64-linux-gnu/libexpat.so.1.10.2
+7ff1f0fb6000-7ff1f0fb7000 rw-p 0002b000 00:2e 302143                     /usr/lib/x86_64-linux-gnu/libexpat.so.1.10.2
+7ff1f0fb7000-7ff1f0fba000 r--p 00000000 00:2e 271847                     /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7ff1f0fba000-7ff1f0fce000 r-xp 00003000 00:2e 271847                     /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7ff1f0fce000-7ff1f0fd5000 r--p 00017000 00:2e 271847                     /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7ff1f0fd5000-7ff1f0fd6000 r--p 0001d000 00:2e 271847                     /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7ff1f0fd6000-7ff1f0fd7000 rw-p 0001e000 00:2e 271847                     /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+7ff1f0fd7000-7ff1f0fe8000 r--p 00000000 00:2e 271792                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7ff1f0fe8000-7ff1f1065000 r-xp 00011000 00:2e 271792                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7ff1f1065000-7ff1f10c5000 r--p 0008e000 00:2e 271792                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7ff1f10c5000-7ff1f10c6000 r--p 000ed000 00:2e 271792                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7ff1f10c6000-7ff1f10c7000 rw-p 000ee000 00:2e 271792                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7ff1f10c8000-7ff1f10c9000 rw-p 00000000 00:00 0 
+7ff1f10c9000-7ff1f10ca000 rw-p 00000000 00:00 0 
+7ff1f10ca000-7ff1f10cc000 rw-p 00000000 00:00 0 
+7ff1f10cc000-7ff1f10d0000 r--p 00000000 00:00 0                          [vvar]
+7ff1f10d0000-7ff1f10d2000 r-xp 00000000 00:00 0                          [vdso]
+7ff1f10d2000-7ff1f10d3000 r--p 00000000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ff1f10d3000-7ff1f10fb000 r-xp 00001000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ff1f10fb000-7ff1f1106000 r--p 00029000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ff1f1106000-7ff1f1108000 r--p 00034000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ff1f1108000-7ff1f1109000 rw-p 00036000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ff1f1109000-7ff1f110a000 rw-p 00000000 00:00 0 
+7ffd0ea73000-7ffd0ea94000 rw-p 00000000 00:00 0                          [stack]

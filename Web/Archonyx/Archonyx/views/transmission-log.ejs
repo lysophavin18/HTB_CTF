@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Convoy Register</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    body { margin: 0; background: transparent; }
+    #report-data { white-space: pre-wrap; line-height: 2; letter-spacing: 0.5px; }
+  </style>
+  <script nonce="<%= nonce %>">(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light-mode');}catch(e){}})()</script>
+</head>
+<body>
+  <div class="btl-inner">
+    <div class="log-tabs">
+      <button id="tab-queued">Filed</button>
+      <button id="tab-held">Detained</button>
+      <button id="tab-cleared">Certified</button>
+    </div>
+    <div id="report-data"></div>
+    <div id="report-ts"></div>
+  </div>
+
+  <script nonce="<%= nonce %>">
+  var current = new URLSearchParams(window.location.search).get('record') || 'held';
+
+  function load(record) {
+    current = record;
+    ['queued', 'held', 'cleared'].forEach(function(t) {
+      var btn = document.getElementById('tab-' + t);
+      if (btn) btn.className = t === record ? 'active' : '';
+    });
+    fetch('/api/feed/' + record + '.json', { credentials: 'include' })
+      .then(function(r) { return r.json(); })
+      .then(function(res) {
+        var value = res.data || '';
+        document.getElementById('report-data').textContent = value;
+        document.getElementById('report-ts').textContent = 'Relayed ' + new Date().toLocaleTimeString();
+        var panel = window.parent.document.getElementById('info-panel');
+        if (panel) panel.setAttribute('data-content', value);
+      })
+      .catch(function() {});
+  }
+
+  document.getElementById('tab-queued').addEventListener('click', function() { load('queued'); });
+  document.getElementById('tab-held').addEventListener('click', function() { load('held'); });
+  document.getElementById('tab-cleared').addEventListener('click', function() { load('cleared'); });
+
+  load(current);
+  </script>
+</body>
+</html>

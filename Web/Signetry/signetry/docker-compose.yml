@@ -1,0 +1,12 @@
+services:
+  signetry:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    image: signetry
+    container_name: signetry-container
+    ports:
+      - "4000:1337"
+    restart: unless-stopped
+    mem_limit: 500m
+    cpus: 1.0

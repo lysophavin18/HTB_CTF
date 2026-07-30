@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register with the Ledger</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-enter">
+  <div class="enter-scene">
+
+    <h1 class="enter-title">Register with the Ledger</h1>
+    <p class="enter-sub">Enroll your name in the register of brokers.</p>
+    <hr class="enter-rule">
+
+    <% if (typeof error !== 'undefined') { %>
+      <div class="alert alert-err" style="max-width:340px;width:100%;margin-bottom:24px;"><%= error %></div>
+    <% } %>
+    <% if (typeof success !== 'undefined') { %>
+      <div class="alert alert-ok" style="max-width:340px;width:100%;margin-bottom:24px;"><%= success %></div>
+    <% } %>
+
+    <form class="enter-form" method="POST" action="/join">
+      <div class="fancy-fg">
+        <input type="text" name="username" placeholder="Broker Name" required autocomplete="off">
+      </div>
+      <div class="fancy-fg">
+        <input type="password" name="password" placeholder="Passphrase" required>
+      </div>
+      <button type="submit" class="crest-btn">Register with the Ledger</button>
+    </form>
+
+    <div class="enter-foot">
+      Already enrolled? <a href="/enter">Enter the Ledger</a>
+    </div>
+    <div class="enter-foot">
+      Just filing cargo? <a href="/file-convoy">File a convoy</a>
+    </div>
+
+  </div>
+</body>
+</html>

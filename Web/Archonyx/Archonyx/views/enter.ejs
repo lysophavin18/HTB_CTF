@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter the Ledger</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-enter">
+  <div class="enter-scene">
+
+    <h1 class="enter-title">Enter the Ledger</h1>
+    <p class="enter-sub">Present your credentials at the harbor office.</p>
+    <hr class="enter-rule">
+
+    <% if (typeof error !== 'undefined') { %>
+      <div class="alert alert-err" style="max-width:340px;width:100%;margin-bottom:24px;"><%= error %></div>
+    <% } %>
+
+    <form class="enter-form" method="POST" action="/enter">
+      <div class="fancy-fg">
+        <input type="text" name="username" placeholder="Broker Name" required autocomplete="off">
+      </div>
+      <div class="fancy-fg">
+        <input type="password" name="password" placeholder="Passphrase" required>
+      </div>
+      <button type="submit" class="enter-submit">Enter the Ledger</button>
+    </form>
+
+    <div class="enter-foot">
+      No record? <a href="/join">Register with the Ledger</a>
+    </div>
+    <div class="enter-foot">
+      Just filing cargo? <a href="/file-convoy">File a convoy</a>
+    </div>
+
+  </div>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

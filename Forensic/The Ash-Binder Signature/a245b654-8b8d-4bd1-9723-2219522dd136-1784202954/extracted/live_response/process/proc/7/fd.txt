@@ -1,0 +1,7 @@
+total 0
+dr-x------ 2 root root  4 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:54 ..
+lr-x------ 1 root root 64 May 22 18:54 0 -> pipe:[135912]
+l-wx------ 1 root root 64 May 22 18:54 1 -> pipe:[135913]
+lr-x------ 1 root root 64 May 22 18:54 10 -> /usr/sbin/apache2ctl
+l-wx------ 1 root root 64 May 22 18:54 2 -> pipe:[135914]

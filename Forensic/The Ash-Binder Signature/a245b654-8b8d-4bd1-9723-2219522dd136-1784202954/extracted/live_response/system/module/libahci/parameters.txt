@@ -1,0 +1,7 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 6 root root    0 May 22 18:27 ..
+-r--r--r-- 1 root root 4096 May 22 18:27 ahci_em_messages
+-rw-r--r-- 1 root root 4096 May 22 18:27 devslp_idle_timeout
+-r--r--r-- 1 root root 4096 May 22 18:27 ignore_sss
+-r--r--r-- 1 root root 4096 May 22 18:27 skip_host_reset

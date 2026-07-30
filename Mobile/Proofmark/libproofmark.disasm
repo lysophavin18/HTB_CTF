@@ -1,0 +1,1310 @@
+
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/Proofmark/jadx_out/resources/lib/x86_64/libproofmark.x86_64.so:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000001ba0 <proofmark_library_init@@Base-0x670>:
+    1ba0:	48 8d 3d 59 23 00 00 	lea    rdi,[rip+0x2359]        # 3f00 <memcpy@plt+0x1010>
+    1ba7:	e9 14 13 00 00       	jmp    2ec0 <__cxa_finalize@plt>
+    1bac:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    1bb0:	c3                   	ret
+    1bb1:	66 66 66 66 66 66 2e 	data16 data16 data16 data16 data16 cs nop WORD PTR [rax+rax*1+0x0]
+    1bb8:	0f 1f 84 00 00 00 00 
+    1bbf:	00 
+    1bc0:	e9 eb ff ff ff       	jmp    1bb0 <proofmark_library_init@@Base-0x660>
+    1bc5:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    1bcc:	00 00 00 00 
+    1bd0:	48 85 ff             	test   rdi,rdi
+    1bd3:	74 02                	je     1bd7 <proofmark_library_init@@Base-0x639>
+    1bd5:	ff e7                	jmp    rdi
+    1bd7:	c3                   	ret
+    1bd8:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+    1bdf:	00 
+    1be0:	48 89 fe             	mov    rsi,rdi
+    1be3:	48 8d 3d e6 ff ff ff 	lea    rdi,[rip+0xffffffffffffffe6]        # 1bd0 <proofmark_library_init@@Base-0x640>
+    1bea:	48 8d 15 0f 23 00 00 	lea    rdx,[rip+0x230f]        # 3f00 <memcpy@plt+0x1010>
+    1bf1:	e9 da 12 00 00       	jmp    2ed0 <__cxa_atexit@plt>
+    1bf6:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    1bfd:	00 00 00 
+    1c00:	48 8d 0d f9 22 00 00 	lea    rcx,[rip+0x22f9]        # 3f00 <memcpy@plt+0x1010>
+    1c07:	e9 d4 12 00 00       	jmp    2ee0 <__register_atfork@plt>
+    1c0c:	cc                   	int3
+    1c0d:	cc                   	int3
+    1c0e:	cc                   	int3
+    1c0f:	cc                   	int3
+    1c10:	53                   	push   rbx
+    1c11:	48 83 ec 50          	sub    rsp,0x50
+    1c15:	0f 28 05 34 e9 ff ff 	movaps xmm0,XMMWORD PTR [rip+0xffffffffffffe934]        # 550 <proofmark_library_init@@Base-0x1cc0>
+    1c1c:	0f 29 44 24 80       	movaps XMMWORD PTR [rsp-0x80],xmm0
+    1c21:	0f 28 05 d8 e8 ff ff 	movaps xmm0,XMMWORD PTR [rip+0xffffffffffffe8d8]        # 500 <proofmark_library_init@@Base-0x1d10>
+    1c28:	0f 29 44 24 90       	movaps XMMWORD PTR [rsp-0x70],xmm0
+    1c2d:	0f 28 05 0c e9 ff ff 	movaps xmm0,XMMWORD PTR [rip+0xffffffffffffe90c]        # 540 <proofmark_library_init@@Base-0x1cd0>
+    1c34:	0f 29 44 24 a0       	movaps XMMWORD PTR [rsp-0x60],xmm0
+    1c39:	0f 28 05 e0 e8 ff ff 	movaps xmm0,XMMWORD PTR [rip+0xffffffffffffe8e0]        # 520 <proofmark_library_init@@Base-0x1cf0>
+    1c40:	0f 29 44 24 b0       	movaps XMMWORD PTR [rsp-0x50],xmm0
+    1c45:	0f 28 05 c4 e8 ff ff 	movaps xmm0,XMMWORD PTR [rip+0xffffffffffffe8c4]        # 510 <proofmark_library_init@@Base-0x1d00>
+    1c4c:	0f 29 44 24 c0       	movaps XMMWORD PTR [rsp-0x40],xmm0
+    1c51:	48 b8 00 35 ae b2 c2 	movabs rax,0x329c2b2ae3500
+    1c58:	29 03 00 
+    1c5b:	48 89 44 24 d0       	mov    QWORD PTR [rsp-0x30],rax
+    1c60:	c7 44 24 d8 b6 03 10 	mov    DWORD PTR [rsp-0x28],0x841003b6
+    1c67:	84 
+    1c68:	66 c7 44 24 dc 00 03 	mov    WORD PTR [rsp-0x24],0x300
+    1c6f:	c6 44 24 de f5       	mov    BYTE PTR [rsp-0x22],0xf5
+    1c74:	0f 57 c0             	xorps  xmm0,xmm0
+    1c77:	0f 29 44 24 30       	movaps XMMWORD PTR [rsp+0x30],xmm0
+    1c7c:	0f 29 44 24 20       	movaps XMMWORD PTR [rsp+0x20],xmm0
+    1c81:	0f 29 44 24 10       	movaps XMMWORD PTR [rsp+0x10],xmm0
+    1c86:	0f 29 04 24          	movaps XMMWORD PTR [rsp],xmm0
+    1c8a:	0f 29 44 24 f0       	movaps XMMWORD PTR [rsp-0x10],xmm0
+    1c8f:	0f 29 44 24 e0       	movaps XMMWORD PTR [rsp-0x20],xmm0
+    1c94:	c7 44 24 40 00 00 00 	mov    DWORD PTR [rsp+0x40],0x0
+    1c9b:	00 
+    1c9c:	31 c0                	xor    eax,eax
+    1c9e:	ba a0 86 01 00       	mov    edx,0x186a0
+    1ca3:	4c 8d 05 b6 e8 ff ff 	lea    r8,[rip+0xffffffffffffe8b6]        # 560 <proofmark_library_init@@Base-0x1cb0>
+    1caa:	4c 8d 0d 4f e9 ff ff 	lea    r9,[rip+0xffffffffffffe94f]        # 600 <proofmark_library_init@@Base-0x1c10>
+    1cb1:	45 31 d2             	xor    r10d,r10d
+    1cb4:	eb 68                	jmp    1d1e <proofmark_library_init@@Base-0x4f2>
+    1cb6:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1cba:	89 c9                	mov    ecx,ecx
+    1cbc:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1cc1:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1cc7:	41 8d 5a 03          	lea    ebx,[r10+0x3]
+    1ccb:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1cd0:	c1 e3 08             	shl    ebx,0x8
+    1cd3:	44 09 db             	or     ebx,r11d
+    1cd6:	45 8d 5a 04          	lea    r11d,[r10+0x4]
+    1cda:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1ce0:	41 c1 e3 10          	shl    r11d,0x10
+    1ce4:	41 09 db             	or     r11d,ebx
+    1ce7:	41 8d 5a 05          	lea    ebx,[r10+0x5]
+    1ceb:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1cf0:	c1 e3 18             	shl    ebx,0x18
+    1cf3:	44 09 db             	or     ebx,r11d
+    1cf6:	41 83 c2 06          	add    r10d,0x6
+    1cfa:	0f af 5c 8c e0       	imul   ebx,DWORD PTR [rsp+rcx*4-0x20]
+    1cff:	89 5c 8c e0          	mov    DWORD PTR [rsp+rcx*4-0x20],ebx
+    1d03:	66 66 66 66 2e 0f 1f 	data16 data16 data16 cs nop WORD PTR [rax+rax*1+0x0]
+    1d0a:	84 00 00 00 00 00 
+    1d10:	44 89 d1             	mov    ecx,r10d
+    1d13:	41 89 ca             	mov    r10d,ecx
+    1d16:	ff ca                	dec    edx
+    1d18:	0f 84 36 03 00 00    	je     2054 <proofmark_library_init@@Base-0x1bc>
+    1d1e:	41 8d 4a 01          	lea    ecx,[r10+0x1]
+    1d22:	45 89 d3             	mov    r11d,r10d
+    1d25:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1d2b:	41 81 fb 9e 00 00 00 	cmp    r11d,0x9e
+    1d32:	7f 4c                	jg     1d80 <proofmark_library_init@@Base-0x490>
+    1d34:	41 83 fb 4c          	cmp    r11d,0x4c
+    1d38:	0f 8e d2 00 00 00    	jle    1e10 <proofmark_library_init@@Base-0x400>
+    1d3e:	41 8d 5b a2          	lea    ebx,[r11-0x5e]
+    1d42:	83 fb 26             	cmp    ebx,0x26
+    1d45:	0f 87 32 01 00 00    	ja     1e7d <proofmark_library_init@@Base-0x393>
+    1d4b:	4d 63 1c 99          	movsxd r11,DWORD PTR [r9+rbx*4]
+    1d4f:	4d 01 cb             	add    r11,r9
+    1d52:	41 ff e3             	jmp    r11
+    1d55:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1d59:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1d5f:	42 8b 5c 9c e0       	mov    ebx,DWORD PTR [rsp+r11*4-0x20]
+    1d64:	45 31 db             	xor    r11d,r11d
+    1d67:	39 f3                	cmp    ebx,esi
+    1d69:	73 05                	jae    1d70 <proofmark_library_init@@Base-0x4a0>
+    1d6b:	44 0f b6 1c 1f       	movzx  r11d,BYTE PTR [rdi+rbx*1]
+    1d70:	89 c9                	mov    ecx,ecx
+    1d72:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1d77:	41 83 c2 03          	add    r10d,0x3
+    1d7b:	e9 fd 01 00 00       	jmp    1f7d <proofmark_library_init@@Base-0x293>
+    1d80:	41 81 fb d2 00 00 00 	cmp    r11d,0xd2
+    1d87:	0f 8f ae 00 00 00    	jg     1e3b <proofmark_library_init@@Base-0x3d5>
+    1d8d:	41 81 fb 9f 00 00 00 	cmp    r11d,0x9f
+    1d94:	0f 84 1f 02 00 00    	je     1fb9 <proofmark_library_init@@Base-0x257>
+    1d9a:	41 81 fb b6 00 00 00 	cmp    r11d,0xb6
+    1da1:	0f 84 e0 01 00 00    	je     1f87 <proofmark_library_init@@Base-0x289>
+    1da7:	41 81 fb c1 00 00 00 	cmp    r11d,0xc1
+    1dae:	0f 85 a0 02 00 00    	jne    2054 <proofmark_library_init@@Base-0x1bc>
+    1db4:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1db8:	89 c9                	mov    ecx,ecx
+    1dba:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1dbf:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1dc5:	41 8d 5a 03          	lea    ebx,[r10+0x3]
+    1dc9:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1dce:	c1 e3 08             	shl    ebx,0x8
+    1dd1:	44 09 db             	or     ebx,r11d
+    1dd4:	45 8d 5a 04          	lea    r11d,[r10+0x4]
+    1dd8:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1dde:	41 c1 e3 10          	shl    r11d,0x10
+    1de2:	41 09 db             	or     r11d,ebx
+    1de5:	41 8d 5a 05          	lea    ebx,[r10+0x5]
+    1de9:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1dee:	c1 e3 18             	shl    ebx,0x18
+    1df1:	44 09 db             	or     ebx,r11d
+    1df4:	41 83 c2 06          	add    r10d,0x6
+    1df8:	01 5c 8c e0          	add    DWORD PTR [rsp+rcx*4-0x20],ebx
+    1dfc:	e9 0f ff ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1e01:	66 66 66 66 66 66 2e 	data16 data16 data16 data16 data16 cs nop WORD PTR [rax+rax*1+0x0]
+    1e08:	0f 1f 84 00 00 00 00 
+    1e0f:	00 
+    1e10:	41 8d 5b fe          	lea    ebx,[r11-0x2]
+    1e14:	83 fb 27             	cmp    ebx,0x27
+    1e17:	0f 87 2d 02 00 00    	ja     204a <proofmark_library_init@@Base-0x1c6>
+    1e1d:	4d 63 1c 98          	movsxd r11,DWORD PTR [r8+rbx*4]
+    1e21:	4d 01 c3             	add    r11,r8
+    1e24:	41 ff e3             	jmp    r11
+    1e27:	41 83 c2 02          	add    r10d,0x2
+    1e2b:	89 c9                	mov    ecx,ecx
+    1e2d:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1e32:	89 74 8c e0          	mov    DWORD PTR [rsp+rcx*4-0x20],esi
+    1e36:	e9 d5 fe ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1e3b:	41 81 fb d3 00 00 00 	cmp    r11d,0xd3
+    1e42:	0f 84 be 01 00 00    	je     2006 <proofmark_library_init@@Base-0x20a>
+    1e48:	41 81 fb e7 00 00 00 	cmp    r11d,0xe7
+    1e4f:	0f 84 50 01 00 00    	je     1fa5 <proofmark_library_init@@Base-0x26b>
+    1e55:	41 81 fb f5 00 00 00 	cmp    r11d,0xf5
+    1e5c:	0f 85 f2 01 00 00    	jne    2054 <proofmark_library_init@@Base-0x1bc>
+    1e62:	8b 4c 24 40          	mov    ecx,DWORD PTR [rsp+0x40]
+    1e66:	85 c9                	test   ecx,ecx
+    1e68:	0f 8e 48 02 00 00    	jle    20b6 <proofmark_library_init@@Base-0x15a>
+    1e6e:	ff c9                	dec    ecx
+    1e70:	89 4c 24 40          	mov    DWORD PTR [rsp+0x40],ecx
+    1e74:	0f b7 0c 4c          	movzx  ecx,WORD PTR [rsp+rcx*2]
+    1e78:	e9 96 fe ff ff       	jmp    1d13 <proofmark_library_init@@Base-0x4fd>
+    1e7d:	41 83 fb 4d          	cmp    r11d,0x4d
+    1e81:	0f 85 cd 01 00 00    	jne    2054 <proofmark_library_init@@Base-0x1bc>
+    1e87:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1e8b:	89 c9                	mov    ecx,ecx
+    1e8d:	0f b6 5c 0c 80       	movzx  ebx,BYTE PTR [rsp+rcx*1-0x80]
+    1e92:	42 0f b6 4c 1c 80    	movzx  ecx,BYTE PTR [rsp+r11*1-0x80]
+    1e98:	d3 44 9c e0          	rol    DWORD PTR [rsp+rbx*4-0x20],cl
+    1e9c:	41 83 c2 03          	add    r10d,0x3
+    1ea0:	e9 6b fe ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1ea5:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1ea9:	89 c9                	mov    ecx,ecx
+    1eab:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1eb0:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1eb6:	41 8d 5a 03          	lea    ebx,[r10+0x3]
+    1eba:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1ebf:	c1 e3 08             	shl    ebx,0x8
+    1ec2:	44 09 db             	or     ebx,r11d
+    1ec5:	45 8d 5a 04          	lea    r11d,[r10+0x4]
+    1ec9:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1ecf:	41 c1 e3 10          	shl    r11d,0x10
+    1ed3:	41 09 db             	or     r11d,ebx
+    1ed6:	41 8d 5a 05          	lea    ebx,[r10+0x5]
+    1eda:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1edf:	c1 e3 18             	shl    ebx,0x18
+    1ee2:	44 09 db             	or     ebx,r11d
+    1ee5:	41 83 c2 06          	add    r10d,0x6
+    1ee9:	89 5c 8c e0          	mov    DWORD PTR [rsp+rcx*4-0x20],ebx
+    1eed:	e9 1e fe ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1ef2:	89 c9                	mov    ecx,ecx
+    1ef4:	44 0f b6 5c 0c 80    	movzx  r11d,BYTE PTR [rsp+rcx*1-0x80]
+    1efa:	41 8d 4a 02          	lea    ecx,[r10+0x2]
+    1efe:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1f03:	c1 e1 08             	shl    ecx,0x8
+    1f06:	44 09 d9             	or     ecx,r11d
+    1f09:	4c 63 5c 24 40       	movsxd r11,DWORD PTR [rsp+0x40]
+    1f0e:	49 83 fb 1f          	cmp    r11,0x1f
+    1f12:	0f 8f fb fd ff ff    	jg     1d13 <proofmark_library_init@@Base-0x4fd>
+    1f18:	41 83 c2 03          	add    r10d,0x3
+    1f1c:	41 8d 5b 01          	lea    ebx,[r11+0x1]
+    1f20:	89 5c 24 40          	mov    DWORD PTR [rsp+0x40],ebx
+    1f24:	66 46 89 14 5c       	mov    WORD PTR [rsp+r11*2],r10w
+    1f29:	e9 e5 fd ff ff       	jmp    1d13 <proofmark_library_init@@Base-0x4fd>
+    1f2e:	89 c9                	mov    ecx,ecx
+    1f30:	44 0f b6 5c 0c 80    	movzx  r11d,BYTE PTR [rsp+rcx*1-0x80]
+    1f36:	41 83 c2 02          	add    r10d,0x2
+    1f3a:	e9 f1 00 00 00       	jmp    2030 <proofmark_library_init@@Base-0x1e0>
+    1f3f:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1f43:	89 c9                	mov    ecx,ecx
+    1f45:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1f4a:	41 83 c2 03          	add    r10d,0x3
+    1f4e:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1f54:	46 8b 5c 9c e0       	mov    r11d,DWORD PTR [rsp+r11*4-0x20]
+    1f59:	44 31 5c 8c e0       	xor    DWORD PTR [rsp+rcx*4-0x20],r11d
+    1f5e:	e9 ad fd ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1f63:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1f67:	89 c9                	mov    ecx,ecx
+    1f69:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1f6e:	41 83 c2 03          	add    r10d,0x3
+    1f72:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1f78:	46 8b 5c 9c e0       	mov    r11d,DWORD PTR [rsp+r11*4-0x20]
+    1f7d:	44 89 5c 8c e0       	mov    DWORD PTR [rsp+rcx*4-0x20],r11d
+    1f82:	e9 89 fd ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1f87:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1f8b:	89 c9                	mov    ecx,ecx
+    1f8d:	0f b6 5c 0c 80       	movzx  ebx,BYTE PTR [rsp+rcx*1-0x80]
+    1f92:	42 0f b6 4c 1c 80    	movzx  ecx,BYTE PTR [rsp+r11*1-0x80]
+    1f98:	d3 6c 9c e0          	shr    DWORD PTR [rsp+rbx*4-0x20],cl
+    1f9c:	41 83 c2 03          	add    r10d,0x3
+    1fa0:	e9 6b fd ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1fa5:	41 83 c2 02          	add    r10d,0x2
+    1fa9:	89 c9                	mov    ecx,ecx
+    1fab:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1fb0:	ff 44 8c e0          	inc    DWORD PTR [rsp+rcx*4-0x20]
+    1fb4:	e9 57 fd ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    1fb9:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    1fbd:	89 c9                	mov    ecx,ecx
+    1fbf:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    1fc4:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1fca:	41 8d 5a 03          	lea    ebx,[r10+0x3]
+    1fce:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1fd3:	c1 e3 08             	shl    ebx,0x8
+    1fd6:	44 09 db             	or     ebx,r11d
+    1fd9:	45 8d 5a 04          	lea    r11d,[r10+0x4]
+    1fdd:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    1fe3:	41 c1 e3 10          	shl    r11d,0x10
+    1fe7:	41 09 db             	or     r11d,ebx
+    1fea:	41 8d 5a 05          	lea    ebx,[r10+0x5]
+    1fee:	0f b6 5c 1c 80       	movzx  ebx,BYTE PTR [rsp+rbx*1-0x80]
+    1ff3:	c1 e3 18             	shl    ebx,0x18
+    1ff6:	44 09 db             	or     ebx,r11d
+    1ff9:	41 83 c2 06          	add    r10d,0x6
+    1ffd:	31 5c 8c e0          	xor    DWORD PTR [rsp+rcx*4-0x20],ebx
+    2001:	e9 0a fd ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    2006:	45 8d 5a 02          	lea    r11d,[r10+0x2]
+    200a:	89 c9                	mov    ecx,ecx
+    200c:	0f b6 4c 0c 80       	movzx  ecx,BYTE PTR [rsp+rcx*1-0x80]
+    2011:	46 0f b6 5c 1c 80    	movzx  r11d,BYTE PTR [rsp+r11*1-0x80]
+    2017:	8b 4c 8c e0          	mov    ecx,DWORD PTR [rsp+rcx*4-0x20]
+    201b:	42 3b 4c 9c e0       	cmp    ecx,DWORD PTR [rsp+r11*4-0x20]
+    2020:	73 1f                	jae    2041 <proofmark_library_init@@Base-0x1cf>
+    2022:	41 8d 4a 03          	lea    ecx,[r10+0x3]
+    2026:	44 0f b6 5c 0c 80    	movzx  r11d,BYTE PTR [rsp+rcx*1-0x80]
+    202c:	41 83 c2 04          	add    r10d,0x4
+    2030:	42 0f b6 4c 14 80    	movzx  ecx,BYTE PTR [rsp+r10*1-0x80]
+    2036:	c1 e1 08             	shl    ecx,0x8
+    2039:	44 09 d9             	or     ecx,r11d
+    203c:	e9 d2 fc ff ff       	jmp    1d13 <proofmark_library_init@@Base-0x4fd>
+    2041:	41 83 c2 05          	add    r10d,0x5
+    2045:	e9 c6 fc ff ff       	jmp    1d10 <proofmark_library_init@@Base-0x500>
+    204a:	41 83 fb 3c          	cmp    r11d,0x3c
+    204e:	75 04                	jne    2054 <proofmark_library_init@@Base-0x1bc>
+    2050:	8b 44 24 e0          	mov    eax,DWORD PTR [rsp-0x20]
+    2054:	83 fe 10             	cmp    esi,0x10
+    2057:	75 2c                	jne    2085 <proofmark_library_init@@Base-0x18b>
+    2059:	8b 0f                	mov    ecx,DWORD PTR [rdi]
+    205b:	83 f9 18             	cmp    ecx,0x18
+    205e:	77 25                	ja     2085 <proofmark_library_init@@Base-0x18b>
+    2060:	8b 57 04             	mov    edx,DWORD PTR [rdi+0x4]
+    2063:	85 d2                	test   edx,edx
+    2065:	78 1e                	js     2085 <proofmark_library_init@@Base-0x18b>
+    2067:	83 fa 18             	cmp    edx,0x18
+    206a:	7f 19                	jg     2085 <proofmark_library_init@@Base-0x18b>
+    206c:	8b 77 08             	mov    esi,DWORD PTR [rdi+0x8]
+    206f:	85 f6                	test   esi,esi
+    2071:	78 12                	js     2085 <proofmark_library_init@@Base-0x18b>
+    2073:	83 fe 18             	cmp    esi,0x18
+    2076:	7f 0d                	jg     2085 <proofmark_library_init@@Base-0x18b>
+    2078:	8d 0c 51             	lea    ecx,[rcx+rdx*2]
+    207b:	8d 14 76             	lea    edx,[rsi+rsi*2]
+    207e:	01 ca                	add    edx,ecx
+    2080:	39 57 0c             	cmp    DWORD PTR [rdi+0xc],edx
+    2083:	74 2b                	je     20b0 <proofmark_library_init@@Base-0x160>
+    2085:	35 a5 a5 a5 a5       	xor    eax,0xa5a5a5a5
+    208a:	89 c1                	mov    ecx,eax
+    208c:	c1 e9 10             	shr    ecx,0x10
+    208f:	31 c1                	xor    ecx,eax
+    2091:	69 c1 6b ca eb 85    	imul   eax,ecx,0x85ebca6b
+    2097:	89 c1                	mov    ecx,eax
+    2099:	c1 e9 0d             	shr    ecx,0xd
+    209c:	31 c1                	xor    ecx,eax
+    209e:	69 c9 35 ae b2 c2    	imul   ecx,ecx,0xc2b2ae35
+    20a4:	89 c8                	mov    eax,ecx
+    20a6:	c1 e8 10             	shr    eax,0x10
+    20a9:	31 c8                	xor    eax,ecx
+    20ab:	35 0d f0 ad 0b       	xor    eax,0xbadf00d
+    20b0:	48 83 c4 50          	add    rsp,0x50
+    20b4:	5b                   	pop    rbx
+    20b5:	c3                   	ret
+    20b6:	8b 44 24 e0          	mov    eax,DWORD PTR [rsp-0x20]
+    20ba:	83 fe 10             	cmp    esi,0x10
+    20bd:	74 9a                	je     2059 <proofmark_library_init@@Base-0x1b7>
+    20bf:	eb c4                	jmp    2085 <proofmark_library_init@@Base-0x18b>
+    20c1:	cc                   	int3
+    20c2:	cc                   	int3
+    20c3:	cc                   	int3
+    20c4:	cc                   	int3
+    20c5:	cc                   	int3
+    20c6:	cc                   	int3
+    20c7:	cc                   	int3
+    20c8:	cc                   	int3
+    20c9:	cc                   	int3
+    20ca:	cc                   	int3
+    20cb:	cc                   	int3
+    20cc:	cc                   	int3
+    20cd:	cc                   	int3
+    20ce:	cc                   	int3
+    20cf:	cc                   	int3
+    20d0:	31 c0                	xor    eax,eax
+    20d2:	83 fe 10             	cmp    esi,0x10
+    20d5:	75 13                	jne    20ea <proofmark_library_init@@Base-0x126>
+    20d7:	f3 0f 6f 07          	movdqu xmm0,XMMWORD PTR [rdi]
+    20db:	66 0f ef 05 4d e4 ff 	pxor   xmm0,XMMWORD PTR [rip+0xffffffffffffe44d]        # 530 <proofmark_library_init@@Base-0x1ce0>
+    20e2:	ff 
+    20e3:	66 0f 38 17 c0       	ptest  xmm0,xmm0
+    20e8:	74 01                	je     20eb <proofmark_library_init@@Base-0x125>
+    20ea:	c3                   	ret
+    20eb:	b8 80 4f 12 00       	mov    eax,0x124f80
+    20f0:	81 c2 35 ae b2 c2    	add    edx,0xc2b2ae35
+    20f6:	89 d6                	mov    esi,edx
+    20f8:	c1 ee 10             	shr    esi,0x10
+    20fb:	31 d6                	xor    esi,edx
+    20fd:	69 d6 6b ca eb 85    	imul   edx,esi,0x85ebca6b
+    2103:	89 d6                	mov    esi,edx
+    2105:	c1 ee 0d             	shr    esi,0xd
+    2108:	31 d6                	xor    esi,edx
+    210a:	69 d6 35 ae b2 c2    	imul   edx,esi,0xc2b2ae35
+    2110:	89 d6                	mov    esi,edx
+    2112:	c1 ee 10             	shr    esi,0x10
+    2115:	31 d6                	xor    esi,edx
+    2117:	81 c6 35 ae b2 c2    	add    esi,0xc2b2ae35
+    211d:	89 f2                	mov    edx,esi
+    211f:	c1 ea 10             	shr    edx,0x10
+    2122:	31 f2                	xor    edx,esi
+    2124:	69 d2 6b ca eb 85    	imul   edx,edx,0x85ebca6b
+    212a:	89 d6                	mov    esi,edx
+    212c:	c1 ee 0d             	shr    esi,0xd
+    212f:	31 d6                	xor    esi,edx
+    2131:	69 f6 35 ae b2 c2    	imul   esi,esi,0xc2b2ae35
+    2137:	89 f2                	mov    edx,esi
+    2139:	c1 ea 10             	shr    edx,0x10
+    213c:	31 f2                	xor    edx,esi
+    213e:	83 c0 fe             	add    eax,0xfffffffe
+    2141:	75 ad                	jne    20f0 <proofmark_library_init@@Base-0x120>
+    2143:	41 56                	push   r14
+    2145:	53                   	push   rbx
+    2146:	48 83 ec 28          	sub    rsp,0x28
+    214a:	81 f2 6b ca eb 85    	xor    edx,0x85ebca6b
+    2150:	89 d0                	mov    eax,edx
+    2152:	c1 e8 10             	shr    eax,0x10
+    2155:	31 d0                	xor    eax,edx
+    2157:	69 c0 6b ca eb 85    	imul   eax,eax,0x85ebca6b
+    215d:	89 c2                	mov    edx,eax
+    215f:	c1 ea 0d             	shr    edx,0xd
+    2162:	31 c2                	xor    edx,eax
+    2164:	69 c2 35 ae b2 c2    	imul   eax,edx,0xc2b2ae35
+    216a:	89 c6                	mov    esi,eax
+    216c:	c1 ee 10             	shr    esi,0x10
+    216f:	31 c6                	xor    esi,eax
+    2171:	31 c0                	xor    eax,eax
+    2173:	48 8d 15 26 e5 ff ff 	lea    rdx,[rip+0xffffffffffffe526]        # 6a0 <proofmark_library_init@@Base-0x1b70>
+    217a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    2180:	81 c6 35 ae b2 c2    	add    esi,0xc2b2ae35
+    2186:	89 f7                	mov    edi,esi
+    2188:	c1 ef 10             	shr    edi,0x10
+    218b:	31 f7                	xor    edi,esi
+    218d:	69 f7 6b ca eb 85    	imul   esi,edi,0x85ebca6b
+    2193:	89 f7                	mov    edi,esi
+    2195:	c1 ef 0d             	shr    edi,0xd
+    2198:	31 f7                	xor    edi,esi
+    219a:	69 ff 35 ae b2 c2    	imul   edi,edi,0xc2b2ae35
+    21a0:	89 fe                	mov    esi,edi
+    21a2:	c1 ee 10             	shr    esi,0x10
+    21a5:	31 fe                	xor    esi,edi
+    21a7:	c1 ef 18             	shr    edi,0x18
+    21aa:	40 32 3c 10          	xor    dil,BYTE PTR [rax+rdx*1]
+    21ae:	40 88 3c 04          	mov    BYTE PTR [rsp+rax*1],dil
+    21b2:	48 ff c0             	inc    rax
+    21b5:	48 83 f8 1c          	cmp    rax,0x1c
+    21b9:	75 c5                	jne    2180 <proofmark_library_init@@Base-0x90>
+    21bb:	c6 44 24 1c 00       	mov    BYTE PTR [rsp+0x1c],0x0
+    21c0:	66 0f 6f 04 24       	movdqa xmm0,XMMWORD PTR [rsp]
+    21c5:	66 0f 7e c2          	movd   edx,xmm0
+    21c9:	b8 01 00 00 00       	mov    eax,0x1
+    21ce:	81 fa 48 54 42 7b    	cmp    edx,0x7b425448
+    21d4:	75 2d                	jne    2203 <proofmark_library_init@@Base-0xd>
+    21d6:	41 83 f8 1d          	cmp    r8d,0x1d
+    21da:	b8 1d 00 00 00       	mov    eax,0x1d
+    21df:	41 0f 4c c0          	cmovl  eax,r8d
+    21e3:	48 63 d8             	movsxd rbx,eax
+    21e6:	48 8d 53 ff          	lea    rdx,[rbx-0x1]
+    21ea:	48 89 e6             	mov    rsi,rsp
+    21ed:	48 89 cf             	mov    rdi,rcx
+    21f0:	49 89 ce             	mov    r14,rcx
+    21f3:	e8 f8 0c 00 00       	call   2ef0 <memcpy@plt>
+    21f8:	41 c6 44 1e ff 00    	mov    BYTE PTR [r14+rbx*1-0x1],0x0
+    21fe:	b8 02 00 00 00       	mov    eax,0x2
+    2203:	48 83 c4 28          	add    rsp,0x28
+    2207:	5b                   	pop    rbx
+    2208:	41 5e                	pop    r14
+    220a:	c3                   	ret
+    220b:	cc                   	int3
+    220c:	cc                   	int3
+    220d:	cc                   	int3
+    220e:	cc                   	int3
+    220f:	cc                   	int3
+
+0000000000002210 <proofmark_library_init@@Base>:
+    2210:	41 56                	push   r14
+    2212:	53                   	push   rbx
+    2213:	50                   	push   rax
+    2214:	48 89 d3             	mov    rbx,rdx
+    2217:	49 89 fe             	mov    r14,rdi
+    221a:	48 89 35 9f 2e 00 00 	mov    QWORD PTR [rip+0x2e9f],rsi        # 50c0 <memcpy@plt+0x21d0>
+    2221:	48 8d 3d b5 e5 ff ff 	lea    rdi,[rip+0xffffffffffffe5b5]        # 7dd <proofmark_library_init@@Base-0x1a33>
+    2228:	41 ff d6             	call   r14
+    222b:	48 89 05 96 2e 00 00 	mov    QWORD PTR [rip+0x2e96],rax        # 50c8 <memcpy@plt+0x21d8>
+    2232:	48 8d 3d a8 e4 ff ff 	lea    rdi,[rip+0xffffffffffffe4a8]        # 6e1 <proofmark_library_init@@Base-0x1b2f>
+    2239:	41 ff d6             	call   r14
+    223c:	48 89 05 8d 2e 00 00 	mov    QWORD PTR [rip+0x2e8d],rax        # 50d0 <memcpy@plt+0x21e0>
+    2243:	48 8d 3d 6d e5 ff ff 	lea    rdi,[rip+0xffffffffffffe56d]        # 7b7 <proofmark_library_init@@Base-0x1a59>
+    224a:	41 ff d6             	call   r14
+    224d:	48 89 05 84 2e 00 00 	mov    QWORD PTR [rip+0x2e84],rax        # 50d8 <memcpy@plt+0x21e8>
+    2254:	48 8d 3d 72 e4 ff ff 	lea    rdi,[rip+0xffffffffffffe472]        # 6cd <proofmark_library_init@@Base-0x1b43>
+    225b:	41 ff d6             	call   r14
+    225e:	48 89 05 7b 2e 00 00 	mov    QWORD PTR [rip+0x2e7b],rax        # 50e0 <memcpy@plt+0x21f0>
+    2265:	48 8d 3d 9e e4 ff ff 	lea    rdi,[rip+0xffffffffffffe49e]        # 70a <proofmark_library_init@@Base-0x1b06>
+    226c:	41 ff d6             	call   r14
+    226f:	48 89 05 72 2e 00 00 	mov    QWORD PTR [rip+0x2e72],rax        # 50e8 <memcpy@plt+0x21f8>
+    2276:	48 8d 3d 18 e5 ff ff 	lea    rdi,[rip+0xffffffffffffe518]        # 795 <proofmark_library_init@@Base-0x1a7b>
+    227d:	41 ff d6             	call   r14
+    2280:	48 89 05 69 2e 00 00 	mov    QWORD PTR [rip+0x2e69],rax        # 50f0 <memcpy@plt+0x2200>
+    2287:	48 8d 3d c1 e4 ff ff 	lea    rdi,[rip+0xffffffffffffe4c1]        # 74f <proofmark_library_init@@Base-0x1ac1>
+    228e:	41 ff d6             	call   r14
+    2291:	48 89 05 60 2e 00 00 	mov    QWORD PTR [rip+0x2e60],rax        # 50f8 <memcpy@plt+0x2208>
+    2298:	48 8d 3d 69 e5 ff ff 	lea    rdi,[rip+0xffffffffffffe569]        # 808 <proofmark_library_init@@Base-0x1a08>
+    229f:	41 ff d6             	call   r14
+    22a2:	48 89 05 57 2e 00 00 	mov    QWORD PTR [rip+0x2e57],rax        # 5100 <memcpy@plt+0x2210>
+    22a9:	48 8d 3d 4f e5 ff ff 	lea    rdi,[rip+0xffffffffffffe54f]        # 7ff <proofmark_library_init@@Base-0x1a11>
+    22b0:	41 ff d6             	call   r14
+    22b3:	48 89 05 4e 2e 00 00 	mov    QWORD PTR [rip+0x2e4e],rax        # 5108 <memcpy@plt+0x2218>
+    22ba:	48 8d 3d 65 e4 ff ff 	lea    rdi,[rip+0xffffffffffffe465]        # 726 <proofmark_library_init@@Base-0x1aea>
+    22c1:	41 ff d6             	call   r14
+    22c4:	48 89 05 45 2e 00 00 	mov    QWORD PTR [rip+0x2e45],rax        # 5110 <memcpy@plt+0x2220>
+    22cb:	48 8d 3d a3 e4 ff ff 	lea    rdi,[rip+0xffffffffffffe4a3]        # 775 <proofmark_library_init@@Base-0x1a9b>
+    22d2:	41 ff d6             	call   r14
+    22d5:	48 89 05 3c 2e 00 00 	mov    QWORD PTR [rip+0x2e3c],rax        # 5118 <memcpy@plt+0x2228>
+    22dc:	f3 0f 7e 05 e4 2d 00 	movq   xmm0,QWORD PTR [rip+0x2de4]        # 50c8 <memcpy@plt+0x21d8>
+    22e3:	00 
+    22e4:	f3 0f 7e 0d e4 2d 00 	movq   xmm1,QWORD PTR [rip+0x2de4]        # 50d0 <memcpy@plt+0x21e0>
+    22eb:	00 
+    22ec:	66 0f 6c c8          	punpcklqdq xmm1,xmm0
+    22f0:	f3 0f 7e 05 e8 2d 00 	movq   xmm0,QWORD PTR [rip+0x2de8]        # 50e0 <memcpy@plt+0x21f0>
+    22f7:	00 
+    22f8:	f3 0f 7e 15 d8 2d 00 	movq   xmm2,QWORD PTR [rip+0x2dd8]        # 50d8 <memcpy@plt+0x21e8>
+    22ff:	00 
+    2300:	66 0f 6c d0          	punpcklqdq xmm2,xmm0
+    2304:	f3 0f 7e 05 ec 2d 00 	movq   xmm0,QWORD PTR [rip+0x2dec]        # 50f8 <memcpy@plt+0x2208>
+    230b:	00 
+    230c:	f3 0f 7e 1d dc 2d 00 	movq   xmm3,QWORD PTR [rip+0x2ddc]        # 50f0 <memcpy@plt+0x2200>
+    2313:	00 
+    2314:	66 0f 6c d8          	punpcklqdq xmm3,xmm0
+    2318:	f3 0f 7e 05 e8 2d 00 	movq   xmm0,QWORD PTR [rip+0x2de8]        # 5108 <memcpy@plt+0x2218>
+    231f:	00 
+    2320:	f3 0f 7e 25 d8 2d 00 	movq   xmm4,QWORD PTR [rip+0x2dd8]        # 5100 <memcpy@plt+0x2210>
+    2327:	00 
+    2328:	66 0f 6c e0          	punpcklqdq xmm4,xmm0
+    232c:	66 0f ef c0          	pxor   xmm0,xmm0
+    2330:	66 0f 38 29 e0       	pcmpeqq xmm4,xmm0
+    2335:	66 0f 38 29 d8       	pcmpeqq xmm3,xmm0
+    233a:	66 0f 6b dc          	packssdw xmm3,xmm4
+    233e:	66 0f 38 29 d0       	pcmpeqq xmm2,xmm0
+    2343:	66 0f 38 29 c8       	pcmpeqq xmm1,xmm0
+    2348:	66 0f 6b ca          	packssdw xmm1,xmm2
+    234c:	66 0f 6b cb          	packssdw xmm1,xmm3
+    2350:	66 0f d7 d1          	pmovmskb edx,xmm1
+    2354:	31 c9                	xor    ecx,ecx
+    2356:	85 d2                	test   edx,edx
+    2358:	75 69                	jne    23c3 <proofmark_library_init@@Base+0x1b3>
+    235a:	48 8b 15 af 2d 00 00 	mov    rdx,QWORD PTR [rip+0x2daf]        # 5110 <memcpy@plt+0x2220>
+    2361:	48 85 d2             	test   rdx,rdx
+    2364:	74 5d                	je     23c3 <proofmark_library_init@@Base+0x1b3>
+    2366:	48 85 c0             	test   rax,rax
+    2369:	74 58                	je     23c3 <proofmark_library_init@@Base+0x1b3>
+    236b:	bf 02 00 00 00       	mov    edi,0x2
+    2370:	ff d2                	call   rdx
+    2372:	48 89 05 a7 2d 00 00 	mov    QWORD PTR [rip+0x2da7],rax        # 5120 <memcpy@plt+0x2230>
+    2379:	bf 04 00 00 00       	mov    edi,0x4
+    237e:	ff 15 8c 2d 00 00    	call   QWORD PTR [rip+0x2d8c]        # 5110 <memcpy@plt+0x2220>
+    2384:	48 89 05 9d 2d 00 00 	mov    QWORD PTR [rip+0x2d9d],rax        # 5128 <memcpy@plt+0x2238>
+    238b:	bf 02 00 00 00       	mov    edi,0x2
+    2390:	ff 15 82 2d 00 00    	call   QWORD PTR [rip+0x2d82]        # 5118 <memcpy@plt+0x2228>
+    2396:	48 89 05 93 2d 00 00 	mov    QWORD PTR [rip+0x2d93],rax        # 5130 <memcpy@plt+0x2240>
+    239d:	c7 03 02 00 00 00    	mov    DWORD PTR [rbx],0x2
+    23a3:	48 c7 43 08 00 00 00 	mov    QWORD PTR [rbx+0x8],0x0
+    23aa:	00 
+    23ab:	48 8d 05 1e 00 00 00 	lea    rax,[rip+0x1e]        # 23d0 <proofmark_library_init@@Base+0x1c0>
+    23b2:	48 89 43 10          	mov    QWORD PTR [rbx+0x10],rax
+    23b6:	48 8d 05 43 06 00 00 	lea    rax,[rip+0x643]        # 2a00 <proofmark_library_init@@Base+0x7f0>
+    23bd:	48 89 43 18          	mov    QWORD PTR [rbx+0x18],rax
+    23c1:	b1 01                	mov    cl,0x1
+    23c3:	89 c8                	mov    eax,ecx
+    23c5:	48 83 c4 08          	add    rsp,0x8
+    23c9:	5b                   	pop    rbx
+    23ca:	41 5e                	pop    r14
+    23cc:	c3                   	ret
+    23cd:	cc                   	int3
+    23ce:	cc                   	int3
+    23cf:	cc                   	int3
+    23d0:	83 fe 02             	cmp    esi,0x2
+    23d3:	0f 85 1b 06 00 00    	jne    29f4 <proofmark_library_init@@Base+0x7e4>
+    23d9:	55                   	push   rbp
+    23da:	41 57                	push   r15
+    23dc:	41 56                	push   r14
+    23de:	41 55                	push   r13
+    23e0:	41 54                	push   r12
+    23e2:	53                   	push   rbx
+    23e3:	48 81 ec 48 02 00 00 	sub    rsp,0x248
+    23ea:	48 8d 1d 4f 2d 00 00 	lea    rbx,[rip+0x2d4f]        # 5140 <memcpy@plt+0x2250>
+    23f1:	48 8d 35 c4 e2 ff ff 	lea    rsi,[rip+0xffffffffffffe2c4]        # 6bc <proofmark_library_init@@Base-0x1b54>
+    23f8:	48 89 df             	mov    rdi,rbx
+    23fb:	31 d2                	xor    edx,edx
+    23fd:	ff 15 ed 2c 00 00    	call   QWORD PTR [rip+0x2ced]        # 50f0 <memcpy@plt+0x2200>
+    2403:	4c 8d 35 76 2d 00 00 	lea    r14,[rip+0x2d76]        # 5180 <memcpy@plt+0x2290>
+    240a:	48 8d 35 59 e3 ff ff 	lea    rsi,[rip+0xffffffffffffe359]        # 76a <proofmark_library_init@@Base-0x1aa6>
+    2411:	4c 89 f7             	mov    rdi,r14
+    2414:	31 d2                	xor    edx,edx
+    2416:	ff 15 d4 2c 00 00    	call   QWORD PTR [rip+0x2cd4]        # 50f0 <memcpy@plt+0x2200>
+    241c:	48 8d 2d 9d 2d 00 00 	lea    rbp,[rip+0x2d9d]        # 51c0 <memcpy@plt+0x22d0>
+    2423:	48 8d 35 9c e2 ff ff 	lea    rsi,[rip+0xffffffffffffe29c]        # 6c6 <proofmark_library_init@@Base-0x1b4a>
+    242a:	48 89 ef             	mov    rdi,rbp
+    242d:	31 d2                	xor    edx,edx
+    242f:	ff 15 bb 2c 00 00    	call   QWORD PTR [rip+0x2cbb]        # 50f0 <memcpy@plt+0x2200>
+    2435:	48 8d 3d c4 2d 00 00 	lea    rdi,[rip+0x2dc4]        # 5200 <memcpy@plt+0x2310>
+    243c:	48 8d 35 05 e3 ff ff 	lea    rsi,[rip+0xffffffffffffe305]        # 748 <proofmark_library_init@@Base-0x1ac8>
+    2443:	31 d2                	xor    edx,edx
+    2445:	ff 15 a5 2c 00 00    	call   QWORD PTR [rip+0x2ca5]        # 50f0 <memcpy@plt+0x2200>
+    244b:	48 8d 3d ee 2d 00 00 	lea    rdi,[rip+0x2dee]        # 5240 <memcpy@plt+0x2350>
+    2452:	48 8d 35 78 e3 ff ff 	lea    rsi,[rip+0xffffffffffffe378]        # 7d1 <proofmark_library_init@@Base-0x1a3f>
+    2459:	31 d2                	xor    edx,edx
+    245b:	ff 15 8f 2c 00 00    	call   QWORD PTR [rip+0x2c8f]        # 50f0 <memcpy@plt+0x2200>
+    2461:	4c 8d 3d 18 2e 00 00 	lea    r15,[rip+0x2e18]        # 5280 <memcpy@plt+0x2390>
+    2468:	4c 8d 2d 9a e2 ff ff 	lea    r13,[rip+0xffffffffffffe29a]        # 709 <proofmark_library_init@@Base-0x1b07>
+    246f:	4c 89 ff             	mov    rdi,r15
+    2472:	4c 89 ee             	mov    rsi,r13
+    2475:	31 d2                	xor    edx,edx
+    2477:	ff 15 73 2c 00 00    	call   QWORD PTR [rip+0x2c73]        # 50f0 <memcpy@plt+0x2200>
+    247d:	4c 8d 25 3c 2e 00 00 	lea    r12,[rip+0x2e3c]        # 52c0 <memcpy@plt+0x23d0>
+    2484:	4c 89 e7             	mov    rdi,r12
+    2487:	4c 89 ee             	mov    rsi,r13
+    248a:	ff 15 68 2c 00 00    	call   QWORD PTR [rip+0x2c68]        # 50f8 <memcpy@plt+0x2208>
+    2490:	0f 57 c0             	xorps  xmm0,xmm0
+    2493:	0f 29 84 24 a0 01 00 	movaps XMMWORD PTR [rsp+0x1a0],xmm0
+    249a:	00 
+    249b:	0f 29 84 24 00 02 00 	movaps XMMWORD PTR [rsp+0x200],xmm0
+    24a2:	00 
+    24a3:	0f 29 84 24 10 02 00 	movaps XMMWORD PTR [rsp+0x210],xmm0
+    24aa:	00 
+    24ab:	0f 29 84 24 30 02 00 	movaps XMMWORD PTR [rsp+0x230],xmm0
+    24b2:	00 
+    24b3:	0f 29 84 24 20 02 00 	movaps XMMWORD PTR [rsp+0x220],xmm0
+    24ba:	00 
+    24bb:	0f 29 84 24 f0 01 00 	movaps XMMWORD PTR [rsp+0x1f0],xmm0
+    24c2:	00 
+    24c3:	0f 29 84 24 e0 01 00 	movaps XMMWORD PTR [rsp+0x1e0],xmm0
+    24ca:	00 
+    24cb:	0f 29 84 24 d0 01 00 	movaps XMMWORD PTR [rsp+0x1d0],xmm0
+    24d2:	00 
+    24d3:	0f 29 84 24 c0 01 00 	movaps XMMWORD PTR [rsp+0x1c0],xmm0
+    24da:	00 
+    24db:	0f 29 84 24 b0 01 00 	movaps XMMWORD PTR [rsp+0x1b0],xmm0
+    24e2:	00 
+    24e3:	c6 84 24 a2 01 00 00 	mov    BYTE PTR [rsp+0x1a2],0x1
+    24ea:	01 
+    24eb:	48 8d 05 1e 05 00 00 	lea    rax,[rip+0x51e]        # 2a10 <proofmark_library_init@@Base+0x800>
+    24f2:	48 89 84 24 08 02 00 	mov    QWORD PTR [rsp+0x208],rax
+    24f9:	00 
+    24fa:	48 8d 05 9f 05 00 00 	lea    rax,[rip+0x59f]        # 2aa0 <proofmark_library_init@@Base+0x890>
+    2501:	48 89 84 24 10 02 00 	mov    QWORD PTR [rsp+0x210],rax
+    2508:	00 
+    2509:	48 8b 3d b0 2b 00 00 	mov    rdi,QWORD PTR [rip+0x2bb0]        # 50c0 <memcpy@plt+0x21d0>
+    2510:	48 8d 8c 24 a0 01 00 	lea    rcx,[rsp+0x1a0]
+    2517:	00 
+    2518:	48 89 de             	mov    rsi,rbx
+    251b:	4c 89 f2             	mov    rdx,r14
+    251e:	ff 15 a4 2b 00 00    	call   QWORD PTR [rip+0x2ba4]        # 50c8 <memcpy@plt+0x21d8>
+    2524:	0f 57 c0             	xorps  xmm0,xmm0
+    2527:	0f 29 84 24 80 01 00 	movaps XMMWORD PTR [rsp+0x180],xmm0
+    252e:	00 
+    252f:	c7 84 24 90 01 00 00 	mov    DWORD PTR [rsp+0x190],0x0
+    2536:	00 00 00 00 
+    253a:	0f 29 84 24 50 01 00 	movaps XMMWORD PTR [rsp+0x150],xmm0
+    2541:	00 
+    2542:	0f 29 84 24 60 01 00 	movaps XMMWORD PTR [rsp+0x160],xmm0
+    2549:	00 
+    254a:	0f 29 84 24 70 01 00 	movaps XMMWORD PTR [rsp+0x170],xmm0
+    2551:	00 
+    2552:	4c 89 bc 24 58 01 00 	mov    QWORD PTR [rsp+0x158],r15
+    2559:	00 
+    255a:	4c 89 bc 24 60 01 00 	mov    QWORD PTR [rsp+0x160],r15
+    2561:	00 
+    2562:	4c 89 a4 24 70 01 00 	mov    QWORD PTR [rsp+0x170],r12
+    2569:	00 
+    256a:	c7 84 24 78 01 00 00 	mov    DWORD PTR [rsp+0x178],0x6
+    2571:	06 00 00 00 
+    2575:	0f 29 44 24 60       	movaps XMMWORD PTR [rsp+0x60],xmm0
+    257a:	0f 29 44 24 70       	movaps XMMWORD PTR [rsp+0x70],xmm0
+    257f:	0f 29 84 24 80 00 00 	movaps XMMWORD PTR [rsp+0x80],xmm0
+    2586:	00 
+    2587:	c7 44 24 60 02 00 00 	mov    DWORD PTR [rsp+0x60],0x2
+    258e:	00 
+    258f:	4c 89 7c 24 68       	mov    QWORD PTR [rsp+0x68],r15
+    2594:	4c 89 7c 24 70       	mov    QWORD PTR [rsp+0x70],r15
+    2599:	4c 89 a4 24 80 00 00 	mov    QWORD PTR [rsp+0x80],r12
+    25a0:	00 
+    25a1:	c7 84 24 88 00 00 00 	mov    DWORD PTR [rsp+0x88],0x6
+    25a8:	06 00 00 00 
+    25ac:	0f 29 84 24 b0 00 00 	movaps XMMWORD PTR [rsp+0xb0],xmm0
+    25b3:	00 
+    25b4:	0f 29 84 24 a0 00 00 	movaps XMMWORD PTR [rsp+0xa0],xmm0
+    25bb:	00 
+    25bc:	0f 29 84 24 90 00 00 	movaps XMMWORD PTR [rsp+0x90],xmm0
+    25c3:	00 
+    25c4:	c7 84 24 90 00 00 00 	mov    DWORD PTR [rsp+0x90],0x2
+    25cb:	02 00 00 00 
+    25cf:	4c 89 bc 24 98 00 00 	mov    QWORD PTR [rsp+0x98],r15
+    25d6:	00 
+    25d7:	4c 89 bc 24 a0 00 00 	mov    QWORD PTR [rsp+0xa0],r15
+    25de:	00 
+    25df:	4c 89 a4 24 b0 00 00 	mov    QWORD PTR [rsp+0xb0],r12
+    25e6:	00 
+    25e7:	c7 84 24 b8 00 00 00 	mov    DWORD PTR [rsp+0xb8],0x6
+    25ee:	06 00 00 00 
+    25f2:	0f 29 84 24 e0 00 00 	movaps XMMWORD PTR [rsp+0xe0],xmm0
+    25f9:	00 
+    25fa:	0f 29 84 24 d0 00 00 	movaps XMMWORD PTR [rsp+0xd0],xmm0
+    2601:	00 
+    2602:	0f 29 84 24 c0 00 00 	movaps XMMWORD PTR [rsp+0xc0],xmm0
+    2609:	00 
+    260a:	c7 84 24 c0 00 00 00 	mov    DWORD PTR [rsp+0xc0],0x2
+    2611:	02 00 00 00 
+    2615:	4c 89 bc 24 c8 00 00 	mov    QWORD PTR [rsp+0xc8],r15
+    261c:	00 
+    261d:	4c 89 bc 24 d0 00 00 	mov    QWORD PTR [rsp+0xd0],r15
+    2624:	00 
+    2625:	4c 89 a4 24 e0 00 00 	mov    QWORD PTR [rsp+0xe0],r12
+    262c:	00 
+    262d:	c7 84 24 e8 00 00 00 	mov    DWORD PTR [rsp+0xe8],0x6
+    2634:	06 00 00 00 
+    2638:	0f 29 84 24 10 01 00 	movaps XMMWORD PTR [rsp+0x110],xmm0
+    263f:	00 
+    2640:	0f 29 84 24 00 01 00 	movaps XMMWORD PTR [rsp+0x100],xmm0
+    2647:	00 
+    2648:	0f 29 84 24 f0 00 00 	movaps XMMWORD PTR [rsp+0xf0],xmm0
+    264f:	00 
+    2650:	c7 84 24 f0 00 00 00 	mov    DWORD PTR [rsp+0xf0],0x2
+    2657:	02 00 00 00 
+    265b:	4c 89 bc 24 f8 00 00 	mov    QWORD PTR [rsp+0xf8],r15
+    2662:	00 
+    2663:	4c 89 bc 24 00 01 00 	mov    QWORD PTR [rsp+0x100],r15
+    266a:	00 
+    266b:	4c 89 a4 24 10 01 00 	mov    QWORD PTR [rsp+0x110],r12
+    2672:	00 
+    2673:	c7 84 24 18 01 00 00 	mov    DWORD PTR [rsp+0x118],0x6
+    267a:	06 00 00 00 
+    267e:	0f 11 44 24 08       	movups XMMWORD PTR [rsp+0x8],xmm0
+    2683:	0f 11 44 24 18       	movups XMMWORD PTR [rsp+0x18],xmm0
+    2688:	0f 11 44 24 28       	movups XMMWORD PTR [rsp+0x28],xmm0
+    268d:	0f 11 44 24 48       	movups XMMWORD PTR [rsp+0x48],xmm0
+    2692:	0f 11 44 24 38       	movups XMMWORD PTR [rsp+0x38],xmm0
+    2697:	48 89 2c 24          	mov    QWORD PTR [rsp],rbp
+    269b:	48 8d 05 0e 04 00 00 	lea    rax,[rip+0x40e]        # 2ab0 <proofmark_library_init@@Base+0x8a0>
+    26a2:	48 89 44 24 10       	mov    QWORD PTR [rsp+0x10],rax
+    26a7:	48 8d 05 02 05 00 00 	lea    rax,[rip+0x502]        # 2bb0 <proofmark_library_init@@Base+0x9a0>
+    26ae:	48 89 44 24 18       	mov    QWORD PTR [rsp+0x18],rax
+    26b3:	c7 44 24 20 01 00 00 	mov    DWORD PTR [rsp+0x20],0x1
+    26ba:	00 
+    26bb:	c6 44 24 24 01       	mov    BYTE PTR [rsp+0x24],0x1
+    26c0:	4c 8d b4 24 50 01 00 	lea    r14,[rsp+0x150]
+    26c7:	00 
+    26c8:	4c 89 74 24 28       	mov    QWORD PTR [rsp+0x28],r14
+    26cd:	c7 84 24 50 01 00 00 	mov    DWORD PTR [rsp+0x150],0x2
+    26d4:	02 00 00 00 
+    26d8:	c7 44 24 34 04 00 00 	mov    DWORD PTR [rsp+0x34],0x4
+    26df:	00 
+    26e0:	4c 8d 6c 24 60       	lea    r13,[rsp+0x60]
+    26e5:	4c 89 6c 24 38       	mov    QWORD PTR [rsp+0x38],r13
+    26ea:	48 8d ac 24 80 01 00 	lea    rbp,[rsp+0x180]
+    26f1:	00 
+    26f2:	48 89 6c 24 40       	mov    QWORD PTR [rsp+0x40],rbp
+    26f7:	48 8b 3d c2 29 00 00 	mov    rdi,QWORD PTR [rip+0x29c2]        # 50c0 <memcpy@plt+0x21d0>
+    26fe:	48 89 e2             	mov    rdx,rsp
+    2701:	48 89 de             	mov    rsi,rbx
+    2704:	ff 15 c6 29 00 00    	call   QWORD PTR [rip+0x29c6]        # 50d0 <memcpy@plt+0x21e0>
+    270a:	0f 57 c0             	xorps  xmm0,xmm0
+    270d:	0f 29 84 24 80 01 00 	movaps XMMWORD PTR [rsp+0x180],xmm0
+    2714:	00 
+    2715:	c7 84 24 90 01 00 00 	mov    DWORD PTR [rsp+0x190],0x0
+    271c:	00 00 00 00 
+    2720:	0f 29 84 24 50 01 00 	movaps XMMWORD PTR [rsp+0x150],xmm0
+    2727:	00 
+    2728:	0f 29 84 24 60 01 00 	movaps XMMWORD PTR [rsp+0x160],xmm0
+    272f:	00 
+    2730:	0f 29 84 24 70 01 00 	movaps XMMWORD PTR [rsp+0x170],xmm0
+    2737:	00 
+    2738:	4c 89 bc 24 58 01 00 	mov    QWORD PTR [rsp+0x158],r15
+    273f:	00 
+    2740:	4c 89 bc 24 60 01 00 	mov    QWORD PTR [rsp+0x160],r15
+    2747:	00 
+    2748:	4c 89 a4 24 70 01 00 	mov    QWORD PTR [rsp+0x170],r12
+    274f:	00 
+    2750:	c7 84 24 78 01 00 00 	mov    DWORD PTR [rsp+0x178],0x6
+    2757:	06 00 00 00 
+    275b:	0f 29 44 24 60       	movaps XMMWORD PTR [rsp+0x60],xmm0
+    2760:	0f 29 44 24 70       	movaps XMMWORD PTR [rsp+0x70],xmm0
+    2765:	0f 29 84 24 80 00 00 	movaps XMMWORD PTR [rsp+0x80],xmm0
+    276c:	00 
+    276d:	c7 44 24 60 02 00 00 	mov    DWORD PTR [rsp+0x60],0x2
+    2774:	00 
+    2775:	4c 89 7c 24 68       	mov    QWORD PTR [rsp+0x68],r15
+    277a:	4c 89 7c 24 70       	mov    QWORD PTR [rsp+0x70],r15
+    277f:	4c 89 a4 24 80 00 00 	mov    QWORD PTR [rsp+0x80],r12
+    2786:	00 
+    2787:	c7 84 24 88 00 00 00 	mov    DWORD PTR [rsp+0x88],0x6
+    278e:	06 00 00 00 
+    2792:	0f 29 84 24 b0 00 00 	movaps XMMWORD PTR [rsp+0xb0],xmm0
+    2799:	00 
+    279a:	0f 29 84 24 a0 00 00 	movaps XMMWORD PTR [rsp+0xa0],xmm0
+    27a1:	00 
+    27a2:	0f 29 84 24 90 00 00 	movaps XMMWORD PTR [rsp+0x90],xmm0
+    27a9:	00 
+    27aa:	c7 84 24 90 00 00 00 	mov    DWORD PTR [rsp+0x90],0x2
+    27b1:	02 00 00 00 
+    27b5:	4c 89 bc 24 98 00 00 	mov    QWORD PTR [rsp+0x98],r15
+    27bc:	00 
+    27bd:	4c 89 bc 24 a0 00 00 	mov    QWORD PTR [rsp+0xa0],r15
+    27c4:	00 
+    27c5:	4c 89 a4 24 b0 00 00 	mov    QWORD PTR [rsp+0xb0],r12
+    27cc:	00 
+    27cd:	c7 84 24 b8 00 00 00 	mov    DWORD PTR [rsp+0xb8],0x6
+    27d4:	06 00 00 00 
+    27d8:	0f 29 84 24 e0 00 00 	movaps XMMWORD PTR [rsp+0xe0],xmm0
+    27df:	00 
+    27e0:	0f 29 84 24 d0 00 00 	movaps XMMWORD PTR [rsp+0xd0],xmm0
+    27e7:	00 
+    27e8:	0f 29 84 24 c0 00 00 	movaps XMMWORD PTR [rsp+0xc0],xmm0
+    27ef:	00 
+    27f0:	c7 84 24 c0 00 00 00 	mov    DWORD PTR [rsp+0xc0],0x2
+    27f7:	02 00 00 00 
+    27fb:	4c 89 bc 24 c8 00 00 	mov    QWORD PTR [rsp+0xc8],r15
+    2802:	00 
+    2803:	4c 89 bc 24 d0 00 00 	mov    QWORD PTR [rsp+0xd0],r15
+    280a:	00 
+    280b:	4c 89 a4 24 e0 00 00 	mov    QWORD PTR [rsp+0xe0],r12
+    2812:	00 
+    2813:	c7 84 24 e8 00 00 00 	mov    DWORD PTR [rsp+0xe8],0x6
+    281a:	06 00 00 00 
+    281e:	0f 29 84 24 10 01 00 	movaps XMMWORD PTR [rsp+0x110],xmm0
+    2825:	00 
+    2826:	0f 29 84 24 00 01 00 	movaps XMMWORD PTR [rsp+0x100],xmm0
+    282d:	00 
+    282e:	0f 29 84 24 f0 00 00 	movaps XMMWORD PTR [rsp+0xf0],xmm0
+    2835:	00 
+    2836:	c7 84 24 f0 00 00 00 	mov    DWORD PTR [rsp+0xf0],0x2
+    283d:	02 00 00 00 
+    2841:	4c 89 bc 24 f8 00 00 	mov    QWORD PTR [rsp+0xf8],r15
+    2848:	00 
+    2849:	4c 89 bc 24 00 01 00 	mov    QWORD PTR [rsp+0x100],r15
+    2850:	00 
+    2851:	4c 89 a4 24 10 01 00 	mov    QWORD PTR [rsp+0x110],r12
+    2858:	00 
+    2859:	c7 84 24 18 01 00 00 	mov    DWORD PTR [rsp+0x118],0x6
+    2860:	06 00 00 00 
+    2864:	0f 29 84 24 40 01 00 	movaps XMMWORD PTR [rsp+0x140],xmm0
+    286b:	00 
+    286c:	0f 29 84 24 30 01 00 	movaps XMMWORD PTR [rsp+0x130],xmm0
+    2873:	00 
+    2874:	0f 29 84 24 20 01 00 	movaps XMMWORD PTR [rsp+0x120],xmm0
+    287b:	00 
+    287c:	c7 84 24 20 01 00 00 	mov    DWORD PTR [rsp+0x120],0x2
+    2883:	02 00 00 00 
+    2887:	4c 89 bc 24 28 01 00 	mov    QWORD PTR [rsp+0x128],r15
+    288e:	00 
+    288f:	4c 89 bc 24 30 01 00 	mov    QWORD PTR [rsp+0x130],r15
+    2896:	00 
+    2897:	4c 89 a4 24 40 01 00 	mov    QWORD PTR [rsp+0x140],r12
+    289e:	00 
+    289f:	c7 84 24 48 01 00 00 	mov    DWORD PTR [rsp+0x148],0x6
+    28a6:	06 00 00 00 
+    28aa:	0f 11 44 24 08       	movups XMMWORD PTR [rsp+0x8],xmm0
+    28af:	0f 11 44 24 18       	movups XMMWORD PTR [rsp+0x18],xmm0
+    28b4:	0f 11 44 24 28       	movups XMMWORD PTR [rsp+0x28],xmm0
+    28b9:	0f 11 44 24 48       	movups XMMWORD PTR [rsp+0x48],xmm0
+    28be:	0f 11 44 24 38       	movups XMMWORD PTR [rsp+0x38],xmm0
+    28c3:	48 8d 05 36 29 00 00 	lea    rax,[rip+0x2936]        # 5200 <memcpy@plt+0x2310>
+    28ca:	48 89 04 24          	mov    QWORD PTR [rsp],rax
+    28ce:	48 8d 05 7b 03 00 00 	lea    rax,[rip+0x37b]        # 2c50 <proofmark_library_init@@Base+0xa40>
+    28d5:	48 89 44 24 10       	mov    QWORD PTR [rsp+0x10],rax
+    28da:	48 8d 05 af 04 00 00 	lea    rax,[rip+0x4af]        # 2d90 <proofmark_library_init@@Base+0xb80>
+    28e1:	48 89 44 24 18       	mov    QWORD PTR [rsp+0x18],rax
+    28e6:	c7 44 24 20 01 00 00 	mov    DWORD PTR [rsp+0x20],0x1
+    28ed:	00 
+    28ee:	c6 44 24 24 01       	mov    BYTE PTR [rsp+0x24],0x1
+    28f3:	4c 89 74 24 28       	mov    QWORD PTR [rsp+0x28],r14
+    28f8:	c7 84 24 50 01 00 00 	mov    DWORD PTR [rsp+0x150],0x2
+    28ff:	02 00 00 00 
+    2903:	c7 44 24 34 05 00 00 	mov    DWORD PTR [rsp+0x34],0x5
+    290a:	00 
+    290b:	4c 89 6c 24 38       	mov    QWORD PTR [rsp+0x38],r13
+    2910:	48 89 6c 24 40       	mov    QWORD PTR [rsp+0x40],rbp
+    2915:	48 8b 3d a4 27 00 00 	mov    rdi,QWORD PTR [rip+0x27a4]        # 50c0 <memcpy@plt+0x21d0>
+    291c:	49 89 e6             	mov    r14,rsp
+    291f:	48 89 de             	mov    rsi,rbx
+    2922:	4c 89 f2             	mov    rdx,r14
+    2925:	ff 15 a5 27 00 00    	call   QWORD PTR [rip+0x27a5]        # 50d0 <memcpy@plt+0x21e0>
+    292b:	0f 57 c0             	xorps  xmm0,xmm0
+    292e:	0f 29 04 24          	movaps XMMWORD PTR [rsp],xmm0
+    2932:	0f 29 44 24 10       	movaps XMMWORD PTR [rsp+0x10],xmm0
+    2937:	0f 29 44 24 20       	movaps XMMWORD PTR [rsp+0x20],xmm0
+    293c:	4c 89 7c 24 08       	mov    QWORD PTR [rsp+0x8],r15
+    2941:	4c 89 7c 24 10       	mov    QWORD PTR [rsp+0x10],r15
+    2946:	4c 89 64 24 20       	mov    QWORD PTR [rsp+0x20],r12
+    294b:	c7 44 24 28 06 00 00 	mov    DWORD PTR [rsp+0x28],0x6
+    2952:	00 
+    2953:	0f 11 44 24 68       	movups XMMWORD PTR [rsp+0x68],xmm0
+    2958:	0f 11 44 24 78       	movups XMMWORD PTR [rsp+0x78],xmm0
+    295d:	0f 11 84 24 88 00 00 	movups XMMWORD PTR [rsp+0x88],xmm0
+    2964:	00 
+    2965:	0f 11 84 24 a8 00 00 	movups XMMWORD PTR [rsp+0xa8],xmm0
+    296c:	00 
+    296d:	0f 11 84 24 98 00 00 	movups XMMWORD PTR [rsp+0x98],xmm0
+    2974:	00 
+    2975:	48 8d 05 c4 28 00 00 	lea    rax,[rip+0x28c4]        # 5240 <memcpy@plt+0x2350>
+    297c:	48 89 44 24 60       	mov    QWORD PTR [rsp+0x60],rax
+    2981:	48 8d 05 d8 04 00 00 	lea    rax,[rip+0x4d8]        # 2e60 <proofmark_library_init@@Base+0xc50>
+    2988:	48 89 44 24 70       	mov    QWORD PTR [rsp+0x70],rax
+    298d:	48 8d 05 0c 05 00 00 	lea    rax,[rip+0x50c]        # 2ea0 <proofmark_library_init@@Base+0xc90>
+    2994:	48 89 44 24 78       	mov    QWORD PTR [rsp+0x78],rax
+    2999:	c7 84 24 80 00 00 00 	mov    DWORD PTR [rsp+0x80],0x1
+    29a0:	01 00 00 00 
+    29a4:	c6 84 24 84 00 00 00 	mov    BYTE PTR [rsp+0x84],0x1
+    29ab:	01 
+    29ac:	4c 89 b4 24 88 00 00 	mov    QWORD PTR [rsp+0x88],r14
+    29b3:	00 
+    29b4:	c7 04 24 04 00 00 00 	mov    DWORD PTR [rsp],0x4
+    29bb:	0f 11 84 24 94 00 00 	movups XMMWORD PTR [rsp+0x94],xmm0
+    29c2:	00 
+    29c3:	c7 84 24 a4 00 00 00 	mov    DWORD PTR [rsp+0xa4],0x0
+    29ca:	00 00 00 00 
+    29ce:	48 8b 3d eb 26 00 00 	mov    rdi,QWORD PTR [rip+0x26eb]        # 50c0 <memcpy@plt+0x21d0>
+    29d5:	48 8d 54 24 60       	lea    rdx,[rsp+0x60]
+    29da:	48 89 de             	mov    rsi,rbx
+    29dd:	ff 15 ed 26 00 00    	call   QWORD PTR [rip+0x26ed]        # 50d0 <memcpy@plt+0x21e0>
+    29e3:	48 81 c4 48 02 00 00 	add    rsp,0x248
+    29ea:	5b                   	pop    rbx
+    29eb:	41 5c                	pop    r12
+    29ed:	41 5d                	pop    r13
+    29ef:	41 5e                	pop    r14
+    29f1:	41 5f                	pop    r15
+    29f3:	5d                   	pop    rbp
+    29f4:	c3                   	ret
+    29f5:	cc                   	int3
+    29f6:	cc                   	int3
+    29f7:	cc                   	int3
+    29f8:	cc                   	int3
+    29f9:	cc                   	int3
+    29fa:	cc                   	int3
+    29fb:	cc                   	int3
+    29fc:	cc                   	int3
+    29fd:	cc                   	int3
+    29fe:	cc                   	int3
+    29ff:	cc                   	int3
+    2a00:	c3                   	ret
+    2a01:	cc                   	int3
+    2a02:	cc                   	int3
+    2a03:	cc                   	int3
+    2a04:	cc                   	int3
+    2a05:	cc                   	int3
+    2a06:	cc                   	int3
+    2a07:	cc                   	int3
+    2a08:	cc                   	int3
+    2a09:	cc                   	int3
+    2a0a:	cc                   	int3
+    2a0b:	cc                   	int3
+    2a0c:	cc                   	int3
+    2a0d:	cc                   	int3
+    2a0e:	cc                   	int3
+    2a0f:	cc                   	int3
+    2a10:	41 56                	push   r14
+    2a12:	53                   	push   rbx
+    2a13:	50                   	push   rax
+    2a14:	48 8d 3d 65 27 00 00 	lea    rdi,[rip+0x2765]        # 5180 <memcpy@plt+0x2290>
+    2a1b:	ff 15 b7 26 00 00    	call   QWORD PTR [rip+0x26b7]        # 50d8 <memcpy@plt+0x21e8>
+    2a21:	48 89 c3             	mov    rbx,rax
+    2a24:	bf 84 00 00 00       	mov    edi,0x84
+    2a29:	ff 15 d1 26 00 00    	call   QWORD PTR [rip+0x26d1]        # 5100 <memcpy@plt+0x2210>
+    2a2f:	49 89 c6             	mov    r14,rax
+    2a32:	0f 57 c0             	xorps  xmm0,xmm0
+    2a35:	0f 11 00             	movups XMMWORD PTR [rax],xmm0
+    2a38:	0f 11 40 10          	movups XMMWORD PTR [rax+0x10],xmm0
+    2a3c:	0f 11 40 20          	movups XMMWORD PTR [rax+0x20],xmm0
+    2a40:	0f 11 40 30          	movups XMMWORD PTR [rax+0x30],xmm0
+    2a44:	0f 11 40 40          	movups XMMWORD PTR [rax+0x40],xmm0
+    2a48:	0f 11 40 50          	movups XMMWORD PTR [rax+0x50],xmm0
+    2a4c:	0f 11 40 60          	movups XMMWORD PTR [rax+0x60],xmm0
+    2a50:	0f 11 40 70          	movups XMMWORD PTR [rax+0x70],xmm0
+    2a54:	c7 80 80 00 00 00 00 	mov    DWORD PTR [rax+0x80],0x0
+    2a5b:	00 00 00 
+    2a5e:	48 8d 35 db 26 00 00 	lea    rsi,[rip+0x26db]        # 5140 <memcpy@plt+0x2250>
+    2a65:	48 89 df             	mov    rdi,rbx
+    2a68:	48 89 c2             	mov    rdx,rax
+    2a6b:	ff 15 6f 26 00 00    	call   QWORD PTR [rip+0x266f]        # 50e0 <memcpy@plt+0x21f0>
+    2a71:	48 8b 35 48 26 00 00 	mov    rsi,QWORD PTR [rip+0x2648]        # 50c0 <memcpy@plt+0x21d0>
+    2a78:	48 8d 0d 99 dd ff ff 	lea    rcx,[rip+0xffffffffffffdd99]        # 818 <proofmark_library_init@@Base-0x19f8>
+    2a7f:	48 89 df             	mov    rdi,rbx
+    2a82:	4c 89 f2             	mov    rdx,r14
+    2a85:	ff 15 5d 26 00 00    	call   QWORD PTR [rip+0x265d]        # 50e8 <memcpy@plt+0x21f8>
+    2a8b:	48 89 d8             	mov    rax,rbx
+    2a8e:	48 83 c4 08          	add    rsp,0x8
+    2a92:	5b                   	pop    rbx
+    2a93:	41 5e                	pop    r14
+    2a95:	c3                   	ret
+    2a96:	cc                   	int3
+    2a97:	cc                   	int3
+    2a98:	cc                   	int3
+    2a99:	cc                   	int3
+    2a9a:	cc                   	int3
+    2a9b:	cc                   	int3
+    2a9c:	cc                   	int3
+    2a9d:	cc                   	int3
+    2a9e:	cc                   	int3
+    2a9f:	cc                   	int3
+    2aa0:	48 85 f6             	test   rsi,rsi
+    2aa3:	74 09                	je     2aae <proofmark_library_init@@Base+0x89e>
+    2aa5:	48 89 f7             	mov    rdi,rsi
+    2aa8:	ff 25 5a 26 00 00    	jmp    QWORD PTR [rip+0x265a]        # 5108 <memcpy@plt+0x2218>
+    2aae:	c3                   	ret
+    2aaf:	cc                   	int3
+    2ab0:	41 57                	push   r15
+    2ab2:	41 56                	push   r14
+    2ab4:	53                   	push   rbx
+    2ab5:	48 83 ec 40          	sub    rsp,0x40
+    2ab9:	4c 89 cb             	mov    rbx,r9
+    2abc:	4d 89 c6             	mov    r14,r8
+    2abf:	49 89 d7             	mov    r15,rdx
+    2ac2:	48 8b 32             	mov    rsi,QWORD PTR [rdx]
+    2ac5:	48 8d 7c 24 10       	lea    rdi,[rsp+0x10]
+    2aca:	ff 15 60 26 00 00    	call   QWORD PTR [rip+0x2660]        # 5130 <memcpy@plt+0x2240>
+    2ad0:	48 8d 7c 24 18       	lea    rdi,[rsp+0x18]
+    2ad5:	49 8b 77 08          	mov    rsi,QWORD PTR [r15+0x8]
+    2ad9:	ff 15 51 26 00 00    	call   QWORD PTR [rip+0x2651]        # 5130 <memcpy@plt+0x2240>
+    2adf:	48 8d 7c 24 20       	lea    rdi,[rsp+0x20]
+    2ae4:	49 8b 77 10          	mov    rsi,QWORD PTR [r15+0x10]
+    2ae8:	ff 15 42 26 00 00    	call   QWORD PTR [rip+0x2642]        # 5130 <memcpy@plt+0x2240>
+    2aee:	48 8d 7c 24 28       	lea    rdi,[rsp+0x28]
+    2af3:	49 8b 77 18          	mov    rsi,QWORD PTR [r15+0x18]
+    2af7:	ff 15 33 26 00 00    	call   QWORD PTR [rip+0x2633]        # 5130 <memcpy@plt+0x2240>
+    2afd:	48 8b 44 24 10       	mov    rax,QWORD PTR [rsp+0x10]
+    2b02:	88 04 24             	mov    BYTE PTR [rsp],al
+    2b05:	88 64 24 01          	mov    BYTE PTR [rsp+0x1],ah
+    2b09:	89 c1                	mov    ecx,eax
+    2b0b:	c1 e9 10             	shr    ecx,0x10
+    2b0e:	88 4c 24 02          	mov    BYTE PTR [rsp+0x2],cl
+    2b12:	c1 e8 18             	shr    eax,0x18
+    2b15:	88 44 24 03          	mov    BYTE PTR [rsp+0x3],al
+    2b19:	48 8b 44 24 18       	mov    rax,QWORD PTR [rsp+0x18]
+    2b1e:	88 44 24 04          	mov    BYTE PTR [rsp+0x4],al
+    2b22:	88 64 24 05          	mov    BYTE PTR [rsp+0x5],ah
+    2b26:	89 c1                	mov    ecx,eax
+    2b28:	c1 e9 10             	shr    ecx,0x10
+    2b2b:	88 4c 24 06          	mov    BYTE PTR [rsp+0x6],cl
+    2b2f:	c1 e8 18             	shr    eax,0x18
+    2b32:	88 44 24 07          	mov    BYTE PTR [rsp+0x7],al
+    2b36:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+    2b3b:	88 44 24 08          	mov    BYTE PTR [rsp+0x8],al
+    2b3f:	88 64 24 09          	mov    BYTE PTR [rsp+0x9],ah
+    2b43:	89 c1                	mov    ecx,eax
+    2b45:	c1 e9 10             	shr    ecx,0x10
+    2b48:	88 4c 24 0a          	mov    BYTE PTR [rsp+0xa],cl
+    2b4c:	c1 e8 18             	shr    eax,0x18
+    2b4f:	88 44 24 0b          	mov    BYTE PTR [rsp+0xb],al
+    2b53:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+    2b58:	88 44 24 0c          	mov    BYTE PTR [rsp+0xc],al
+    2b5c:	88 64 24 0d          	mov    BYTE PTR [rsp+0xd],ah
+    2b60:	89 c1                	mov    ecx,eax
+    2b62:	c1 e9 10             	shr    ecx,0x10
+    2b65:	88 4c 24 0e          	mov    BYTE PTR [rsp+0xe],cl
+    2b69:	c1 e8 18             	shr    eax,0x18
+    2b6c:	88 44 24 0f          	mov    BYTE PTR [rsp+0xf],al
+    2b70:	48 89 e7             	mov    rdi,rsp
+    2b73:	be 10 00 00 00       	mov    esi,0x10
+    2b78:	e8 93 f0 ff ff       	call   1c10 <proofmark_library_init@@Base-0x600>
+    2b7d:	89 c0                	mov    eax,eax
+    2b7f:	48 89 44 24 38       	mov    QWORD PTR [rsp+0x38],rax
+    2b84:	48 8d 74 24 38       	lea    rsi,[rsp+0x38]
+    2b89:	4c 89 f7             	mov    rdi,r14
+    2b8c:	ff 15 8e 25 00 00    	call   QWORD PTR [rip+0x258e]        # 5120 <memcpy@plt+0x2230>
+    2b92:	48 85 db             	test   rbx,rbx
+    2b95:	74 06                	je     2b9d <proofmark_library_init@@Base+0x98d>
+    2b97:	c7 03 00 00 00 00    	mov    DWORD PTR [rbx],0x0
+    2b9d:	48 83 c4 40          	add    rsp,0x40
+    2ba1:	5b                   	pop    rbx
+    2ba2:	41 5e                	pop    r14
+    2ba4:	41 5f                	pop    r15
+    2ba6:	c3                   	ret
+    2ba7:	cc                   	int3
+    2ba8:	cc                   	int3
+    2ba9:	cc                   	int3
+    2baa:	cc                   	int3
+    2bab:	cc                   	int3
+    2bac:	cc                   	int3
+    2bad:	cc                   	int3
+    2bae:	cc                   	int3
+    2baf:	cc                   	int3
+    2bb0:	41 56                	push   r14
+    2bb2:	53                   	push   rbx
+    2bb3:	48 83 ec 18          	sub    rsp,0x18
+    2bb7:	49 89 ce             	mov    r14,rcx
+    2bba:	48 8b 02             	mov    rax,QWORD PTR [rdx]
+    2bbd:	48 8b 4a 08          	mov    rcx,QWORD PTR [rdx+0x8]
+    2bc1:	48 8b 00             	mov    rax,QWORD PTR [rax]
+    2bc4:	48 8b 19             	mov    rbx,QWORD PTR [rcx]
+    2bc7:	48 8b 4a 10          	mov    rcx,QWORD PTR [rdx+0x10]
+    2bcb:	48 8b 09             	mov    rcx,QWORD PTR [rcx]
+    2bce:	48 8b 52 18          	mov    rdx,QWORD PTR [rdx+0x18]
+    2bd2:	48 8b 12             	mov    rdx,QWORD PTR [rdx]
+    2bd5:	88 04 24             	mov    BYTE PTR [rsp],al
+    2bd8:	88 64 24 01          	mov    BYTE PTR [rsp+0x1],ah
+    2bdc:	89 c6                	mov    esi,eax
+    2bde:	c1 ee 10             	shr    esi,0x10
+    2be1:	40 88 74 24 02       	mov    BYTE PTR [rsp+0x2],sil
+    2be6:	c1 e8 18             	shr    eax,0x18
+    2be9:	88 44 24 03          	mov    BYTE PTR [rsp+0x3],al
+    2bed:	88 5c 24 04          	mov    BYTE PTR [rsp+0x4],bl
+    2bf1:	88 7c 24 05          	mov    BYTE PTR [rsp+0x5],bh
+    2bf5:	89 d8                	mov    eax,ebx
+    2bf7:	c1 e8 10             	shr    eax,0x10
+    2bfa:	88 44 24 06          	mov    BYTE PTR [rsp+0x6],al
+    2bfe:	c1 eb 18             	shr    ebx,0x18
+    2c01:	88 5c 24 07          	mov    BYTE PTR [rsp+0x7],bl
+    2c05:	88 4c 24 08          	mov    BYTE PTR [rsp+0x8],cl
+    2c09:	88 6c 24 09          	mov    BYTE PTR [rsp+0x9],ch
+    2c0d:	89 c8                	mov    eax,ecx
+    2c0f:	c1 e8 10             	shr    eax,0x10
+    2c12:	88 44 24 0a          	mov    BYTE PTR [rsp+0xa],al
+    2c16:	c1 e9 18             	shr    ecx,0x18
+    2c19:	88 4c 24 0b          	mov    BYTE PTR [rsp+0xb],cl
+    2c1d:	88 54 24 0c          	mov    BYTE PTR [rsp+0xc],dl
+    2c21:	88 74 24 0d          	mov    BYTE PTR [rsp+0xd],dh
+    2c25:	89 d0                	mov    eax,edx
+    2c27:	c1 e8 10             	shr    eax,0x10
+    2c2a:	88 44 24 0e          	mov    BYTE PTR [rsp+0xe],al
+    2c2e:	c1 ea 18             	shr    edx,0x18
+    2c31:	88 54 24 0f          	mov    BYTE PTR [rsp+0xf],dl
+    2c35:	48 89 e7             	mov    rdi,rsp
+    2c38:	be 10 00 00 00       	mov    esi,0x10
+    2c3d:	e8 ce ef ff ff       	call   1c10 <proofmark_library_init@@Base-0x600>
+    2c42:	89 c0                	mov    eax,eax
+    2c44:	49 89 06             	mov    QWORD PTR [r14],rax
+    2c47:	48 83 c4 18          	add    rsp,0x18
+    2c4b:	5b                   	pop    rbx
+    2c4c:	41 5e                	pop    r14
+    2c4e:	c3                   	ret
+    2c4f:	cc                   	int3
+    2c50:	41 57                	push   r15
+    2c52:	41 56                	push   r14
+    2c54:	41 54                	push   r12
+    2c56:	53                   	push   rbx
+    2c57:	48 83 ec 48          	sub    rsp,0x48
+    2c5b:	4c 89 cb             	mov    rbx,r9
+    2c5e:	4d 89 c6             	mov    r14,r8
+    2c61:	49 89 d4             	mov    r12,rdx
+    2c64:	49 89 f7             	mov    r15,rsi
+    2c67:	48 8b 32             	mov    rsi,QWORD PTR [rdx]
+    2c6a:	48 8d 7c 24 10       	lea    rdi,[rsp+0x10]
+    2c6f:	ff 15 bb 24 00 00    	call   QWORD PTR [rip+0x24bb]        # 5130 <memcpy@plt+0x2240>
+    2c75:	48 8d 7c 24 18       	lea    rdi,[rsp+0x18]
+    2c7a:	49 8b 74 24 08       	mov    rsi,QWORD PTR [r12+0x8]
+    2c7f:	ff 15 ab 24 00 00    	call   QWORD PTR [rip+0x24ab]        # 5130 <memcpy@plt+0x2240>
+    2c85:	48 8d 7c 24 20       	lea    rdi,[rsp+0x20]
+    2c8a:	49 8b 74 24 10       	mov    rsi,QWORD PTR [r12+0x10]
+    2c8f:	ff 15 9b 24 00 00    	call   QWORD PTR [rip+0x249b]        # 5130 <memcpy@plt+0x2240>
+    2c95:	48 8d 7c 24 28       	lea    rdi,[rsp+0x28]
+    2c9a:	49 8b 74 24 18       	mov    rsi,QWORD PTR [r12+0x18]
+    2c9f:	ff 15 8b 24 00 00    	call   QWORD PTR [rip+0x248b]        # 5130 <memcpy@plt+0x2240>
+    2ca5:	48 8d 7c 24 30       	lea    rdi,[rsp+0x30]
+    2caa:	49 8b 74 24 20       	mov    rsi,QWORD PTR [r12+0x20]
+    2caf:	ff 15 7b 24 00 00    	call   QWORD PTR [rip+0x247b]        # 5130 <memcpy@plt+0x2240>
+    2cb5:	48 8b 44 24 10       	mov    rax,QWORD PTR [rsp+0x10]
+    2cba:	88 04 24             	mov    BYTE PTR [rsp],al
+    2cbd:	88 64 24 01          	mov    BYTE PTR [rsp+0x1],ah
+    2cc1:	89 c1                	mov    ecx,eax
+    2cc3:	c1 e9 10             	shr    ecx,0x10
+    2cc6:	88 4c 24 02          	mov    BYTE PTR [rsp+0x2],cl
+    2cca:	c1 e8 18             	shr    eax,0x18
+    2ccd:	88 44 24 03          	mov    BYTE PTR [rsp+0x3],al
+    2cd1:	48 8b 44 24 18       	mov    rax,QWORD PTR [rsp+0x18]
+    2cd6:	88 44 24 04          	mov    BYTE PTR [rsp+0x4],al
+    2cda:	88 64 24 05          	mov    BYTE PTR [rsp+0x5],ah
+    2cde:	89 c1                	mov    ecx,eax
+    2ce0:	c1 e9 10             	shr    ecx,0x10
+    2ce3:	88 4c 24 06          	mov    BYTE PTR [rsp+0x6],cl
+    2ce7:	c1 e8 18             	shr    eax,0x18
+    2cea:	88 44 24 07          	mov    BYTE PTR [rsp+0x7],al
+    2cee:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+    2cf3:	88 44 24 08          	mov    BYTE PTR [rsp+0x8],al
+    2cf7:	88 64 24 09          	mov    BYTE PTR [rsp+0x9],ah
+    2cfb:	89 c1                	mov    ecx,eax
+    2cfd:	c1 e9 10             	shr    ecx,0x10
+    2d00:	88 4c 24 0a          	mov    BYTE PTR [rsp+0xa],cl
+    2d04:	c1 e8 18             	shr    eax,0x18
+    2d07:	88 44 24 0b          	mov    BYTE PTR [rsp+0xb],al
+    2d0b:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+    2d10:	88 44 24 0c          	mov    BYTE PTR [rsp+0xc],al
+    2d14:	88 64 24 0d          	mov    BYTE PTR [rsp+0xd],ah
+    2d18:	89 c1                	mov    ecx,eax
+    2d1a:	c1 e9 10             	shr    ecx,0x10
+    2d1d:	88 4c 24 0e          	mov    BYTE PTR [rsp+0xe],cl
+    2d21:	c1 e8 18             	shr    eax,0x18
+    2d24:	88 44 24 0f          	mov    BYTE PTR [rsp+0xf],al
+    2d28:	41 c6 07 00          	mov    BYTE PTR [r15],0x0
+    2d2c:	8b 54 24 30          	mov    edx,DWORD PTR [rsp+0x30]
+    2d30:	48 89 e7             	mov    rdi,rsp
+    2d33:	be 10 00 00 00       	mov    esi,0x10
+    2d38:	4c 89 f9             	mov    rcx,r15
+    2d3b:	41 b8 80 00 00 00    	mov    r8d,0x80
+    2d41:	e8 8a f3 ff ff       	call   20d0 <proofmark_library_init@@Base-0x140>
+    2d46:	41 89 87 80 00 00 00 	mov    DWORD PTR [r15+0x80],eax
+    2d4d:	83 f8 02             	cmp    eax,0x2
+    2d50:	74 04                	je     2d56 <proofmark_library_init@@Base+0xb46>
+    2d52:	41 c6 07 00          	mov    BYTE PTR [r15],0x0
+    2d56:	48 98                	cdqe
+    2d58:	48 89 44 24 40       	mov    QWORD PTR [rsp+0x40],rax
+    2d5d:	48 8d 74 24 40       	lea    rsi,[rsp+0x40]
+    2d62:	4c 89 f7             	mov    rdi,r14
+    2d65:	ff 15 b5 23 00 00    	call   QWORD PTR [rip+0x23b5]        # 5120 <memcpy@plt+0x2230>
+    2d6b:	48 85 db             	test   rbx,rbx
+    2d6e:	74 06                	je     2d76 <proofmark_library_init@@Base+0xb66>
+    2d70:	c7 03 00 00 00 00    	mov    DWORD PTR [rbx],0x0
+    2d76:	48 83 c4 48          	add    rsp,0x48
+    2d7a:	5b                   	pop    rbx
+    2d7b:	41 5c                	pop    r12
+    2d7d:	41 5e                	pop    r14
+    2d7f:	41 5f                	pop    r15
+    2d81:	c3                   	ret
+    2d82:	cc                   	int3
+    2d83:	cc                   	int3
+    2d84:	cc                   	int3
+    2d85:	cc                   	int3
+    2d86:	cc                   	int3
+    2d87:	cc                   	int3
+    2d88:	cc                   	int3
+    2d89:	cc                   	int3
+    2d8a:	cc                   	int3
+    2d8b:	cc                   	int3
+    2d8c:	cc                   	int3
+    2d8d:	cc                   	int3
+    2d8e:	cc                   	int3
+    2d8f:	cc                   	int3
+    2d90:	41 57                	push   r15
+    2d92:	41 56                	push   r14
+    2d94:	53                   	push   rbx
+    2d95:	48 83 ec 10          	sub    rsp,0x10
+    2d99:	49 89 cf             	mov    r15,rcx
+    2d9c:	48 89 d7             	mov    rdi,rdx
+    2d9f:	49 89 f6             	mov    r14,rsi
+    2da2:	48 8b 02             	mov    rax,QWORD PTR [rdx]
+    2da5:	48 8b 4a 08          	mov    rcx,QWORD PTR [rdx+0x8]
+    2da9:	48 8b 00             	mov    rax,QWORD PTR [rax]
+    2dac:	48 8b 19             	mov    rbx,QWORD PTR [rcx]
+    2daf:	48 8b 4a 10          	mov    rcx,QWORD PTR [rdx+0x10]
+    2db3:	48 8b 09             	mov    rcx,QWORD PTR [rcx]
+    2db6:	48 8b 52 18          	mov    rdx,QWORD PTR [rdx+0x18]
+    2dba:	48 8b 12             	mov    rdx,QWORD PTR [rdx]
+    2dbd:	88 04 24             	mov    BYTE PTR [rsp],al
+    2dc0:	88 64 24 01          	mov    BYTE PTR [rsp+0x1],ah
+    2dc4:	89 c6                	mov    esi,eax
+    2dc6:	c1 ee 10             	shr    esi,0x10
+    2dc9:	40 88 74 24 02       	mov    BYTE PTR [rsp+0x2],sil
+    2dce:	c1 e8 18             	shr    eax,0x18
+    2dd1:	88 44 24 03          	mov    BYTE PTR [rsp+0x3],al
+    2dd5:	88 5c 24 04          	mov    BYTE PTR [rsp+0x4],bl
+    2dd9:	88 7c 24 05          	mov    BYTE PTR [rsp+0x5],bh
+    2ddd:	89 d8                	mov    eax,ebx
+    2ddf:	c1 e8 10             	shr    eax,0x10
+    2de2:	88 44 24 06          	mov    BYTE PTR [rsp+0x6],al
+    2de6:	c1 eb 18             	shr    ebx,0x18
+    2de9:	88 5c 24 07          	mov    BYTE PTR [rsp+0x7],bl
+    2ded:	88 4c 24 08          	mov    BYTE PTR [rsp+0x8],cl
+    2df1:	88 6c 24 09          	mov    BYTE PTR [rsp+0x9],ch
+    2df5:	89 c8                	mov    eax,ecx
+    2df7:	c1 e8 10             	shr    eax,0x10
+    2dfa:	88 44 24 0a          	mov    BYTE PTR [rsp+0xa],al
+    2dfe:	c1 e9 18             	shr    ecx,0x18
+    2e01:	88 4c 24 0b          	mov    BYTE PTR [rsp+0xb],cl
+    2e05:	88 54 24 0c          	mov    BYTE PTR [rsp+0xc],dl
+    2e09:	88 74 24 0d          	mov    BYTE PTR [rsp+0xd],dh
+    2e0d:	89 d0                	mov    eax,edx
+    2e0f:	c1 e8 10             	shr    eax,0x10
+    2e12:	88 44 24 0e          	mov    BYTE PTR [rsp+0xe],al
+    2e16:	c1 ea 18             	shr    edx,0x18
+    2e19:	88 54 24 0f          	mov    BYTE PTR [rsp+0xf],dl
+    2e1d:	48 8b 47 20          	mov    rax,QWORD PTR [rdi+0x20]
+    2e21:	8b 10                	mov    edx,DWORD PTR [rax]
+    2e23:	41 c6 06 00          	mov    BYTE PTR [r14],0x0
+    2e27:	48 89 e7             	mov    rdi,rsp
+    2e2a:	be 10 00 00 00       	mov    esi,0x10
+    2e2f:	4c 89 f1             	mov    rcx,r14
+    2e32:	41 b8 80 00 00 00    	mov    r8d,0x80
+    2e38:	e8 93 f2 ff ff       	call   20d0 <proofmark_library_init@@Base-0x140>
+    2e3d:	41 89 86 80 00 00 00 	mov    DWORD PTR [r14+0x80],eax
+    2e44:	83 f8 02             	cmp    eax,0x2
+    2e47:	74 04                	je     2e4d <proofmark_library_init@@Base+0xc3d>
+    2e49:	41 c6 06 00          	mov    BYTE PTR [r14],0x0
+    2e4d:	48 98                	cdqe
+    2e4f:	49 89 07             	mov    QWORD PTR [r15],rax
+    2e52:	48 83 c4 10          	add    rsp,0x10
+    2e56:	5b                   	pop    rbx
+    2e57:	41 5e                	pop    r14
+    2e59:	41 5f                	pop    r15
+    2e5b:	c3                   	ret
+    2e5c:	cc                   	int3
+    2e5d:	cc                   	int3
+    2e5e:	cc                   	int3
+    2e5f:	cc                   	int3
+    2e60:	41 57                	push   r15
+    2e62:	41 56                	push   r14
+    2e64:	53                   	push   rbx
+    2e65:	48 83 ec 10          	sub    rsp,0x10
+    2e69:	4c 89 cb             	mov    rbx,r9
+    2e6c:	4d 89 c6             	mov    r14,r8
+    2e6f:	49 89 e7             	mov    r15,rsp
+    2e72:	4c 89 ff             	mov    rdi,r15
+    2e75:	ff 15 7d 22 00 00    	call   QWORD PTR [rip+0x227d]        # 50f8 <memcpy@plt+0x2208>
+    2e7b:	4c 89 f7             	mov    rdi,r14
+    2e7e:	4c 89 fe             	mov    rsi,r15
+    2e81:	ff 15 a1 22 00 00    	call   QWORD PTR [rip+0x22a1]        # 5128 <memcpy@plt+0x2238>
+    2e87:	48 85 db             	test   rbx,rbx
+    2e8a:	74 06                	je     2e92 <proofmark_library_init@@Base+0xc82>
+    2e8c:	c7 03 00 00 00 00    	mov    DWORD PTR [rbx],0x0
+    2e92:	48 83 c4 10          	add    rsp,0x10
+    2e96:	5b                   	pop    rbx
+    2e97:	41 5e                	pop    r14
+    2e99:	41 5f                	pop    r15
+    2e9b:	c3                   	ret
+    2e9c:	cc                   	int3
+    2e9d:	cc                   	int3
+    2e9e:	cc                   	int3
+    2e9f:	cc                   	int3
+    2ea0:	48 8b 05 51 22 00 00 	mov    rax,QWORD PTR [rip+0x2251]        # 50f8 <memcpy@plt+0x2208>
+    2ea7:	48 89 cf             	mov    rdi,rcx
+    2eaa:	ff e0                	jmp    rax
+
+Disassembly of section .plt:
+
+0000000000002eb0 <__cxa_finalize@plt-0x10>:
+    2eb0:	ff 35 da 11 00 00    	push   QWORD PTR [rip+0x11da]        # 4090 <memcpy@plt+0x11a0>
+    2eb6:	ff 25 dc 11 00 00    	jmp    QWORD PTR [rip+0x11dc]        # 4098 <memcpy@plt+0x11a8>
+    2ebc:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+
+0000000000002ec0 <__cxa_finalize@plt>:
+    2ec0:	ff 25 da 11 00 00    	jmp    QWORD PTR [rip+0x11da]        # 40a0 <memcpy@plt+0x11b0>
+    2ec6:	68 00 00 00 00       	push   0x0
+    2ecb:	e9 e0 ff ff ff       	jmp    2eb0 <proofmark_library_init@@Base+0xca0>
+
+0000000000002ed0 <__cxa_atexit@plt>:
+    2ed0:	ff 25 d2 11 00 00    	jmp    QWORD PTR [rip+0x11d2]        # 40a8 <memcpy@plt+0x11b8>
+    2ed6:	68 01 00 00 00       	push   0x1
+    2edb:	e9 d0 ff ff ff       	jmp    2eb0 <proofmark_library_init@@Base+0xca0>
+
+0000000000002ee0 <__register_atfork@plt>:
+    2ee0:	ff 25 ca 11 00 00    	jmp    QWORD PTR [rip+0x11ca]        # 40b0 <memcpy@plt+0x11c0>
+    2ee6:	68 02 00 00 00       	push   0x2
+    2eeb:	e9 c0 ff ff ff       	jmp    2eb0 <proofmark_library_init@@Base+0xca0>
+
+0000000000002ef0 <memcpy@plt>:
+    2ef0:	ff 25 c2 11 00 00    	jmp    QWORD PTR [rip+0x11c2]        # 40b8 <memcpy@plt+0x11c8>
+    2ef6:	68 03 00 00 00       	push   0x3
+    2efb:	e9 b0 ff ff ff       	jmp    2eb0 <proofmark_library_init@@Base+0xca0>

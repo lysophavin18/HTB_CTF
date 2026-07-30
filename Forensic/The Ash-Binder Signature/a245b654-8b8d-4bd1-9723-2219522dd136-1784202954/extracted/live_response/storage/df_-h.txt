@@ -1,0 +1,8 @@
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          19G  6.2G   12G  36% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+/dev/sda1        19G  6.2G   12G  36% /srv/AshShare
+tmpfs           987M     0  987M   0% /proc/acpi
+tmpfs           987M     0  987M   0% /proc/asound
+tmpfs           987M     0  987M   0% /sys/firmware

@@ -1,0 +1,92 @@
+
+challenge_core_unpacked.dll:     file format pei-x86-64
+
+Characteristics 0x2022
+	executable
+	large address aware
+	DLL
+
+Time/Date		Tue Jul 21 19:55:42 2026
+Magic			020b	(PE32+)
+MajorLinkerVersion	14
+MinorLinkerVersion	38
+SizeOfCode		0000000000033000
+SizeOfInitializedData	0000000000001000
+SizeOfUninitializedData	000000000003f000
+AddressOfEntryPoint	0000000000001000
+BaseOfCode		0000000000040000
+ImageBase		0000000180000000
+SectionAlignment	00001000
+FileAlignment		00000200
+MajorOSystemVersion	6
+MinorOSystemVersion	0
+MajorImageVersion	0
+MinorImageVersion	0
+MajorSubsystemVersion	6
+MinorSubsystemVersion	0
+Win32Version		00000000
+SizeOfImage		00074000
+SizeOfHeaders		00000400
+CheckSum		00000000
+Subsystem		00000002	(Windows GUI)
+DllCharacteristics	00000160
+					HIGH_ENTROPY_VA
+					DYNAMIC_BASE
+					NX_COMPAT
+SizeOfStackReserve	0000000000100000
+SizeOfStackCommit	0000000000001000
+SizeOfHeapReserve	0000000000100000
+SizeOfHeapCommit	0000000000001000
+LoaderFlags		00000000
+NumberOfRvaAndSizes	00000010
+
+The Data Directory
+Entry 0 00000000000730c4 00000084 Export Directory [.edata (or where ever we found it)]
+Entry 1 0000000000073000 000000c4 Import Directory [parts of .idata]
+Entry 2 0000000000000000 00000000 Resource Directory [.rsrc]
+Entry 3 000000000006c000 00002c64 Exception Directory [.pdata]
+Entry 4 0000000000000000 00000000 Security Directory
+Entry 5 0000000000073148 00000020 Base Relocation Directory [.reloc]
+Entry 6 0000000000000000 00000000 Debug Directory
+Entry 7 0000000000000000 00000000 Description Directory
+Entry 8 0000000000000000 00000000 Special Directory
+Entry 9 00000000000724d0 00000028 Thread Storage Directory [.tls]
+Entry a 0000000000072518 00000140 Load Configuration Directory
+Entry b 0000000000000000 00000000 Bound Import Directory
+Entry c 0000000000000000 00000000 Import Address Table Directory
+Entry d 0000000000000000 00000000 Delay Import Directory
+Entry e 0000000000000000 00000000 CLR Runtime Header
+Entry f 0000000000000000 00000000 Reserved
+
+There is an import table in .slt2 at 0x180073000
+
+The Import Tables (interpreted .slt2 section contents)
+ vma:            Hint    Time      Forward  DLL       First
+                 Table   Stamp     Chain    Name      Thunk
+ 00073000	0c4e15ff 09480000 480974c0 83480389 d6eb08c3
+
+There is an export table in .slt2 at 0x1800730c4
+
+The Export Tables (interpreted .slt2 section contents)
+
+Export Flags 			e908244c
+Time/Date stamp 		fffb0778
+Major/Minor 			0/0
+Name 				00000000fb4724f8(outside .edata section)
+Ordinal Base 			28671
+Number in:
+	Export Address Table 		fb472518
+	[Name Pointer/Ordinal] Table	00006fff
+Table Addresses
+	Export Address Table 		00000000fb46a2b8
+	Name Pointer Table 		0000000000006fff
+	Ordinal Table 			0000000000000000
+
+Export Address Table -- Ordinal Base 28671
+	          Ordinal  Address  Type
+	Invalid Export Address Table rva (0xfb46a2b8) or entry count (0xfb472518)
+
+[Ordinal/Name Pointer] Table -- Ordinal Base 28671
+	          Ordinal   Hint Name
+	Invalid Name Pointer Table rva (0x6fff) or entry count (0x6fff)
+

@@ -1,0 +1,14 @@
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/1/exe -> /usr/bin/python3.13
+lrwxrwxrwx 1 kingmaelor crownspire 0 May 22 18:54 /proc/100/exe
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/103/exe -> /usr/bin/dash
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/2052/exe -> /usr/bin/dash
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/23/exe -> /usr/sbin/apache2
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/24/exe
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/27/exe
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/7/exe -> /usr/bin/dash
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/8/exe -> /usr/sbin/sshd
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/80/exe -> /usr/bin/bash
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/86/exe
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/94/exe
+lrwxrwxrwx 1 kingmaelor crownspire 0 May 22 18:54 /proc/95/exe
+lrwxrwxrwx 1 kingmaelor crownspire 0 May 22 18:54 /proc/99/exe

@@ -1,0 +1,16 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          80  0.1  0.1   4752  3972 pts/0    Ss   18:54   0:00 bash
+root         103  1.5  0.1   3228  2428 pts/0    S+   18:54   0:00  \_ /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+root        1456  0.0  0.0   3228  1780 pts/0    S+   18:54   0:00      \_ /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+root        1568  0.0  0.1   6392  3768 pts/0    R+   18:54   0:00          \_ ps auxwwwf
+root           1  0.2  1.5  39296 30900 ?        Ss   18:53   0:00 /usr/bin/python3 /usr/bin/supervisord -n
+root           7  0.0  0.0   2672  1836 ?        S    18:53   0:00 /bin/sh /usr/sbin/apache2ctl -D FOREGROUND
+root          23  0.0  0.2   6912  5612 ?        S    18:53   0:00  \_ /usr/sbin/apache2 -D FOREGROUND
+www-data      24  0.0  0.2 754300  5740 ?        Sl   18:53   0:00      \_ /usr/sbin/apache2 -D FOREGROUND
+www-data      27  0.0  0.2 754300  5740 ?        Sl   18:53   0:00      \_ /usr/sbin/apache2 -D FOREGROUND
+root           8  0.0  0.3  11768  8044 ?        S    18:53   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root          86  0.0  0.6  19744 12852 ?        Ss   18:54   0:00  \_ sshd-session: kingmaelor [priv]
+kingmae+      94  0.0  0.3  19852  7576 ?        S    18:54   0:00      \_ sshd-session: kingmaelor@pts/1
+kingmae+      95  0.0  0.2   6220  5608 pts/1    Ss+  18:54   0:00          \_ -bash
+kingmae+      99  2.4  0.1   2800  2128 pts/1    S    18:54   0:00              \_ /srv/AshShare/linux_sys_updater
+kingmae+     100  1.3  1.1  29652 22972 pts/1    S    18:54   0:00                  \_ /srv/AshShare/linux_sys_updater

@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "$2b$10$RcMWmPRvWdlBqsHow90b7Oj2F/IxYPCeIioUjK5D3YsZnpLFj4Iy2",
+      "role": "ledgermaster",
+      "verified": true,
+      "apiKey": null,
+      "drawsId": null
+    },
+    {
+      "username": "bot",
+      "password": "$2b$10$9/qS2VeXSXCCn84gmBoHRuvQRGWlew9xwC2SYG6ylJdgaX1mU8vGC",
+      "role": "warden",
+      "verified": true,
+      "apiKey": "5dfe41df2b67",
+      "drawsId": null
+    },
+    {
+      "username": "testbroker",
+      "password": "$2b$10$NjLdrQq95N8jPRN48rfn9Ol8/3ogOdbZQIaFuIovIdL9ncTgKcvc2",
+      "role": "broker",
+      "verified": true,
+      "apiKey": "41fde25184f7",
+      "drawsId": null
+    }
+  ],
+  "convoys": []
+}

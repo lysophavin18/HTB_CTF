@@ -1,0 +1,16 @@
+F S UID          PID    PPID  C PRI  NI ADDR SZ WCHAN  STIME TTY          TIME CMD
+4 S root           1       0  0  80   0 -  9824 do_sys 18:53 ?        00:00:00 /usr/bin/python3 /usr/bin/supervisord -n
+4 S root           7       1  0  80   0 -   668 do_wai 18:53 ?        00:00:00 /bin/sh /usr/sbin/apache2ctl -D FOREGROUND
+4 S root           8       1  0  80   0 -  2942 do_sys 18:53 ?        00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+4 S root          23       7  0  80   0 -  1728 do_sel 18:53 ?        00:00:00 /usr/sbin/apache2 -D FOREGROUND
+5 S www-data      24      23  0  80   0 - 188575 -     18:53 ?        00:00:00 /usr/sbin/apache2 -D FOREGROUND
+5 S www-data      27      23  0  80   0 - 188575 -     18:53 ?        00:00:00 /usr/sbin/apache2 -D FOREGROUND
+4 S root          80       0  0  80   0 -  1188 do_wai 18:54 pts/0    00:00:00 bash
+4 S root          86       8  0  80   0 -  4936 -      18:54 ?        00:00:00 sshd-session: kingmaelor [priv]
+5 S kingmae+      94      86  0  80   0 -  4963 -      18:54 ?        00:00:00 sshd-session: kingmaelor@pts/1
+4 S kingmae+      95      94  0  80   0 -  1555 -      18:54 pts/1    00:00:00 -bash
+4 S kingmae+      99      95  2  80   0 -   700 -      18:54 pts/1    00:00:00 /srv/AshShare/linux_sys_updater
+4 S kingmae+     100      99  1  80   0 -  7413 -      18:54 pts/1    00:00:00 /srv/AshShare/linux_sys_updater
+4 S root         103      80  1  80   0 -   807 do_wai 18:54 pts/0    00:00:00 /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+5 S root        1456     103  0  80   0 -   807 do_wai 18:54 pts/0    00:00:00 /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+4 R root        1682    1456  0  80   0 -  1610 -      18:54 pts/0    00:00:00 ps -efl

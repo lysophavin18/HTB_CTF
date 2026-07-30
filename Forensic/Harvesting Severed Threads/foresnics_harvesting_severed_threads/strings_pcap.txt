@@ -1,0 +1,150 @@
+     28 AMD Ryzen 9 7940HS w/ Radeon 780M Graphics (with SSE4.2)
+     88 Linux 7.1.1-2-cachyos
+    116 Dumpcap (Wireshark) 4.7.1
+    172 vboxnet0	
+    192 Linux 7.1.1-2-cachyos
+    322 in-addr
+    360 tlymN
+    554 in-addr
+    578 dev-seal-forge-02
+    596 local
+    706 in-addr
+    730 dev-seal-forge-02
+    748 local
+   1089 :M-SEARCH * HTTP/1.1
+   1111 HOST: 239.255.255.250:1900
+   1139 MAN: "ssdp:discover"
+   1161 MX: 1
+   1168 ST: urn:dial-multiscreen-org:service:dial:1
+   1303 _spotify-connect
+   1325 local
+   1443 _spotify-connect
+   1465 local
+   1550 SpotUdp0
+   1709 (c%w)
+   2407 vsTxr&
+   2551 UG5Wr!
+   2584 BirXxR
+   2736 zE,=J
+   3126 NmK:[1
+   3928 7HN/{
+   4436 iCs5x
+   4699 _M%B\
+   4709 :Utlm
+   5222 iNN~)B
+   6336 <KuSj|
+   6857 H0rkC
+   6896 >->(X2;/
+   7077 L5:5/
+   7100 6b*XH
+   7440 6"9pk
+   7848 xqt;Y
+   8655 52h'wYkF
+   8824 ,apL'.
+   8885 5oZhw[[
+   9890 DiPcF
+  10337 ~;cpU
+  10430 ,ss)f
+  10596 U7>Re
+  10855 r,JC5
+  11113 QK31QW
+  11199 Q>D'uK7
+  11395 AU?+K8
+  11436 J|Z}'
+  11679 )Mi{wO
+  12102 cZg9I
+  12392 otcQ1
+  12579 nw}Me_~\
+  12665 asI!s
+  12776 <&Leq9}kd,
+  13016 9is75NU
+  13308 $aWNr
+  13751 0qoWi
+  13789 6+]nRAI
+  14098 PDDoX
+  14232 f$tLF'aI
+  14296 O43R- 
+  14486 -x+Fa
+  14757 w}@J0e
+  15090 o',_9D
+  15169 3x}]l
+  16015 ia|n<
+  16045 ^:	J(R
+  16266 NmA^S+
+  16398 Kk'@N`~\
+  16560 AJp)r8
+  16668 (e8-5
+  17370 SgJFP5
+  18412 y81b&<
+  18982 RdjBL
+  19016 C4EHd
+  19269 QD>tv
+  19339 +l{S!>E
+  19385 KM]jgQ{
+  19707 Fh	|_
+  20127 KC>]a
+  20298 h_If~
+  20345 AD}4L\0
+  20693 selo0
+  21158 'M%V7
+  21421 ^u=GR
+  21472 -h6xs
+  22267 X!EJc
+  22321 u\xPx>
+  22337 !1oBP
+  22343 pw=$x
+  23094 YXut,
+  23411 \,R{T
+  23502 mUWb.+~
+  23657 -bY}R
+  23692 z@4&g
+  23961 Yi^ci
+  24312 #37CO
+  24617 ^'Eja:
+  24776 pS`r$Kg
+  25002 &$2X4
+  25520 kv.-^
+  25787 AJLAD
+  25910 a"#__
+  25956 `[XwXR
+  26187 Lo3A+Z
+  26649 `)GY0
+  26770 	R 3_J
+  26999 ,Sew[
+  27025 }^G,3
+  27520 r^pxn
+  27563 }B^_]C
+  27635 HG,$1
+  27868 tn\_*|03
+  27926 8O!C>pa
+  28341 CI.SM
+  28469 "=W0n
+  28884 ZD?MI
+  29005 0JZ#K
+  29219 96L=\F
+  29241 *(wZj
+  29389 Q?PZ;}A>
+  29676 GR(cR
+  29943 em3n\*$
+  30073 ]iqr9
+  30234 k2.:=`.
+  30779 QJA,;
+  30810 kv*0YBx
+  31774 -+!{E
+  32319 MAI2cn*Im6
+  32532 #LLng
+  33034 Y !#)@
+  33543 C=Bku
+  33652 ?MEVr
+  33745 ;?|'=m
+  33831 TNQ")
+  34671 	H-zU
+  34789 vw|sc*
+  35082 73sD8
+  35250 eI@Hi
+  35658 mP5Qw
+  35713 bn*'3
+  35742 %?:6No
+  35877 R 8)p
+  36398 J4{nF
+  36972 Counters provided by dumpcap

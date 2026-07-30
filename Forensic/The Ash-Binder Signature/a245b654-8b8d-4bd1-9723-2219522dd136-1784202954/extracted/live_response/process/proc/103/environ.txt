@@ -1,0 +1,11 @@
+PYTHONUNBUFFERED=1
+HOSTNAME=ash-wbsrv03
+PWD=/opt/uac
+HOME=/root
+LANG=C.UTF-8
+TERM=xterm-256color
+SHLVL=1
+LC_ALL=C.UTF-8
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+DEBIAN_FRONTEND=noninteractive
+OLDPWD=/opt

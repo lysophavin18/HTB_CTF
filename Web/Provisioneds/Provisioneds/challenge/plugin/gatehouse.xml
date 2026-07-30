@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="system" method="upgrade">
+	<name>plg_system_gatehouse</name>
+	<author>Crownspire Operations</author>
+	<creationDate>2026-06</creationDate>
+	<copyright>Crownspire Operations</copyright>
+	<license>GPL-2.0-or-later</license>
+	<version>1.0.0</version>
+	<description>Eastreach Provision Office for posting public monthly supply notices.</description>
+	<namespace path="src">Joomla\Plugin\System\Gatehouse</namespace>
+	<files>
+		<folder plugin="gatehouse">services</folder>
+		<folder>src</folder>
+		<folder>media</folder>
+	</files>
+</extension>

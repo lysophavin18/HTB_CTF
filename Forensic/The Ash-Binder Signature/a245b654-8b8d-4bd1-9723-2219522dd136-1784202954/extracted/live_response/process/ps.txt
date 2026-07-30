@@ -1,0 +1,5 @@
+    PID TTY          TIME CMD
+     80 pts/0    00:00:00 bash
+    103 pts/0    00:00:00 uac
+   1456 pts/0    00:00:00 uac
+   1492 pts/0    00:00:00 ps

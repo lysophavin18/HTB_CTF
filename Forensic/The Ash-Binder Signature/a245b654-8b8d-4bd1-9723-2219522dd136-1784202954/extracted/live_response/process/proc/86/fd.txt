@@ -1,0 +1,13 @@
+total 0
+dr-x------ 2 root root 10 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:54 ..
+lr-x------ 1 root root 64 May 22 18:54 0
+lrwx------ 1 root root 64 May 22 18:54 1
+lrwx------ 1 root root 64 May 22 18:54 2
+lrwx------ 1 root root 64 May 22 18:54 3
+lrwx------ 1 root root 64 May 22 18:54 4
+lrwx------ 1 root root 64 May 22 18:54 5
+lrwx------ 1 root root 64 May 22 18:54 6
+lrwx------ 1 root root 64 May 22 18:54 7
+lrwx------ 1 root root 64 May 22 18:54 8
+lrwx------ 1 root root 64 May 22 18:54 9

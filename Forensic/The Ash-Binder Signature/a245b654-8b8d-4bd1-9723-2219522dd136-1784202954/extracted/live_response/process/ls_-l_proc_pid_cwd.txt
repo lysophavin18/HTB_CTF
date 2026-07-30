@@ -1,0 +1,14 @@
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/1/cwd -> /opt
+lrwxrwxrwx 1 kingmaelor crownspire 0 May 22 18:54 /proc/100/cwd
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/103/cwd -> /opt/uac
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/2052/cwd -> /opt/uac
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/23/cwd -> /opt
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/24/cwd
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/27/cwd
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/7/cwd -> /opt
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/8/cwd -> /
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/80/cwd -> /opt
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/86/cwd
+lrwxrwxrwx 1 root       root       0 May 22 18:54 /proc/94/cwd
+lrwxrwxrwx 1 kingmaelor crownspire 0 May 22 18:54 /proc/95/cwd
+lrwxrwxrwx 1 kingmaelor crownspire 0 May 22 18:54 /proc/99/cwd

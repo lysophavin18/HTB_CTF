@@ -1,0 +1,567 @@
+!This program cannot be run in DOS mode.
+@.fptable
+WATAUAVAWH
+0A_A^A]A\_
+WATAUAVAWH
+0A_A^A]A\_
+UVWATAUAVAWH
+A_A^A]A\_^]
+l$ VWAVH
+l$ VWAVH
+@SUVWATAVAWH
+0A_A^A\_^][
+@SUVWATAVAWH
+0A_A^A\_^][
+@SUVWATAVAWH
+0A_A^A\_^][
+@SUVWATAVAWH
+0A_A^A\_^][
+\$ UVWAVAWH
+ A_A^_^]
+@SUVWATAVAWH
+0A_A^A\_^][
+@SUVWATAVAWH
+@A_A^A\_^][
+@SUVWATAVAWH
+0A_A^A\_^][
+D$HH9D$8s
+VWATAVAWH
+A_A^A\_^
+WATAUAVAWH
+ A_A^A]A\_
+UVWATAUAVAWH
+A_A^A]A\_^]
+@SUVWAVH
+@USVWAVAWH
+A_A^_^[]
+t$ WAVAWH
+t$ WAVAWH
+USVWATAUAVAWH
+A_A^A]A\_^[]
+USVWATAUAVAWH
+A_A^A]A\_^[]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+t$ WATAUAVAWH
+ A_A^A]A\_
+WATAUAVAWH
+ A_A^A]A\_
+WATAUAVAWH
+ A_A^A]A\_
+l$ VWAVH
+UVWAVAWH
+t$ WATAUAVAWH
+ A_A^A]A\_
+WATAUAVAWH
+A_A^A]A\_
+x ATAVAWH
+WATAUAVAWH
+A_A^A]A\_
+9I9}(tgH
+9I9}(tgH
+UVWATAUAVAWH
+`A_A^A]A\_^]
+UVWATAUAVAWH
+`A_A^A]A\_^]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+UVWATAUAVAWH
+A_A^A]A\_^]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+x ATAVAWH
+x ATAVAWH
+9h@u(D93t#D9
+@SVWATAUAVAWH
+pA_A^A]A\_^[
+@SVWATAUAVAWH
+A_A^A]A\_^[
+SVWATAUAVAWH
+0A_A^A]A\_^[
+SVWATAUAVAWH
+A_A^A]A\_^[
+UVWATAUAVAWH
+ A_A^A]A\_^]
+UVWATAUAVAWH
+ A_A^A]A\_^]
+WATAUAVAWH
+ A_A^A]A\_
+@USVWATAVAWH
+A_A^A\_^[]
+WATAUAVAWH
+0A_A^A]A\_
+<htl<jt\<lt4<tt$<wt
+UWATAVAWH
+A_A^A\_]
+t$ UWAUAVAWH
+A_A^A]_]
+s WATAUAVAWH
+L$v8\$vt*8Y
+T$v8\$vt?8Z
+A_A^A]A\_
+SUVWATAVAWH
+A_A^A\_^][
+D81u`L9r
+f9)u4H9j
+x ATAVAWH
+< t;<	t7
+UVWAVAWH
+0A_A^_^]
+UVWATAUAVAWH
+A_A^A]A\_^]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+9Cu,fD9y
+t$XfD9+t#
+WATAUAVAWH
+0A_A^A]A\_
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+H9D$HtTH
+UVWATAUAVAWH
+A_A^A]A\_^]
+t$ WATAUAVAWH
+gfffffffH
+A_A^A]A\_
+{ AUAVAWH
+x ATAVAWH
+L$ VWAVH
+fD94H}aD
+@SUVWATAVAWH
+@A_A^A\_^][
+t$ WATAUAVAWH
+0A_A^A]A\_
+t$ WATAUAVAWH
+ A_A^A]A\_
+@USVWATAUAVAWH
+xA_A^A]A\_^[]
+@SUVWATAVAWH
+A_A^A\_^][
+@UATAUAVAWH
+e0A_A^A]A\]
+@UATAUAVAWH
+A_A^A]A\]
+t$ WATAUAVAWH
+A_A^A]A\_
+fD91u_L9r
+UVWATAUAVAWH
+PA_A^A]A\_^]
+WATAUAVAWH
+0A_A^A]A\_
+@USVWATAUAVH
+A^A]A\_^[]
+l$ VWATAVAWH
+L$&8\$&t,8Y
+A_A^A\_^
+L$ VWAVH
+UATAUAVAWH
+A_A^A]A\]
+WATAUAVAWH
+A_A^A]A\_
+UATAUAVAWH
+A_A^A]A\]
+t}f91txH
+x ATAVAWH
+WATAUAVAWH
+0A_A^A]A\_
+tSf91tNH
+tZ;|$0tM
+@USVWATAVAWH
+tzfD9 ttH
+tQfD9 tK
+@A_A^A\_^[]
+USVWATAVAWH
+A_A^A\_^[]
+UVWATAUAVAWH
+@A_A^A]A\_^]
+ATAUAVAWH
+A_A^A]A\
+UVWATAUAVAWH
+fB9<I}1L
+A_A^A]A\_^]
+VWATAVAW
+A_A^A\_^
+VATAUAVAWH
+0A_A^A]A\^
+@USVWATAUAVAWH
+hA_A^A]A\_^[]
+Unknown exception
+bad array new length
+string too long
+iostream
+iostream stream error
+unknown error
+bad cast
+bad locale name
+ios_base::badbit set
+ios_base::failbit set
+ios_base::eofbit set
+directory_entry::file_size
+directory_iterator::operator++
+current_path()
+             
+invalid string position
+Bbad allocation
+address family not supported
+address in use
+address not available
+already connected
+argument list too long
+argument out of domain
+bad address
+bad file descriptor
+bad message
+broken pipe
+connection aborted
+connection already in progress
+connection refused
+connection reset
+cross device link
+destination address required
+device or resource busy
+directory not empty
+executable format error
+file exists
+file too large
+filename too long
+function not supported
+host unreachable
+identifier removed
+illegal byte sequence
+inappropriate io control operation
+interrupted
+invalid argument
+invalid seek
+io error
+is a directory
+message size
+network down
+network reset
+network unreachable
+no buffer space
+no child process
+no lock available
+no message available
+no message
+no protocol option
+no space on device
+no stream resources
+no such device or address
+no such device
+no such file or directory
+no such process
+not a directory
+not a socket
+not a stream
+not connected
+not enough memory
+not supported
+operation canceled
+operation in progress
+operation not permitted
+operation not supported
+operation would block
+owner dead
+permission denied
+protocol error
+protocol not supported
+read only file system
+resource deadlock would occur
+resource unavailable try again
+result out of range
+state not recoverable
+stream timeout
+text file busy
+timed out
+too many files open in system
+too many files open
+too many links
+too many symbolic link levels
+value too large
+wrong protocol type
+unknown error
+0123456789abcdefghijklmnopqrstuvwxyz
+0123456789abcdefghijklmnopqrstuvwxyz
+bad exception
+__based(
+__stdcall
+__thiscall
+__fastcall
+__vectorcall
+__preserve_none
+__clrcall
+__swift_1
+__swift_2
+__swift_3
+__restrict
+__unaligned
+restrict(
+operator
+`vftable'
+`vbtable'
+`typeof'
+`local static guard'
+`string'
+`vbase destructor'
+`vector deleting destructor'
+`default constructor closure'
+`scalar deleting destructor'
+`vector constructor iterator'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`virtual displacement map'
+`eh vector constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`copy constructor closure'
+`udt returning'
+`local vftable'
+`local vftable constructor closure'
+ delete[]
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`managed vector constructor iterator'
+`managed vector destructor iterator'
+`eh vector copy constructor iterator'
+`eh vector vbase copy constructor iterator'
+`dynamic initializer for '
+`dynamic atexit destructor for '
+`vector copy constructor iterator'
+`vector vbase copy constructor iterator'
+`managed vector copy constructor iterator'
+`local static thread guard'
+operator "" 
+operator co_await
+operator<=>
+ Type Descriptor'
+ Base Class Descriptor at (
+ Base Class Array'
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
+`anonymous namespace'
+FlsAlloc
+FlsGetValue
+FlsSetValue
+InitializeCriticalSectionEx
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+CorExitProcess
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+Wednesday
+Thursday
+Saturday
+February
+September
+November
+December
+MM/dd/yy
+dddd, MMMM dd, yyyy
+HH:mm:ss
+_nextafter
+NAN(SNAN)
+nan(snan)
+NAN(IND)
+nan(ind)
+AreFileApisANSI
+CompareStringEx
+EnumSystemLocalesEx
+FlsGetValue2
+GetDateFormatEx
+GetLocaleInfoEx
+GetTimeFormatEx
+GetUserDefaultLocaleName
+IsValidLocaleName
+LCMapStringEx
+LCIDToLocaleName
+LocaleNameToLCID
+AppPolicyGetProcessTerminationMethod
+BC?>6t9^	c:>
+V6E>`"(5
+.text$di
+.text$mn
+.text$mn$00
+.text$mn$21
+.text$yd
+.idata$5
+.CRT$XCA
+.CRT$XCC
+.CRT$XCL
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIC
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPX
+.CRT$XPXA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata$00
+.rdata$r
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata$x
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data$rs
+.fptable
+.rsrc$01
+.rsrc$02
+ListDirectory.dll
+ListDirectoryConstructor
+LocalFree
+FormatMessageA
+GetLocaleInfoEx
+WideCharToMultiByte
+GetCurrentDirectoryW
+CreateFileW
+FindClose
+FindFirstFileW
+FindFirstFileExW
+FindNextFileW
+GetFileAttributesExW
+AreFileApisANSI
+CloseHandle
+GetLastError
+GetModuleHandleW
+GetProcAddress
+GetFileInformationByHandleEx
+MultiByteToWideChar
+EnterCriticalSection
+LeaveCriticalSection
+InitializeCriticalSectionEx
+DeleteCriticalSection
+EncodePointer
+DecodePointer
+LCMapStringEx
+GetStringTypeW
+GetCPInfo
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+IsDebuggerPresent
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetStartupInfoW
+IsProcessorFeaturePresent
+GetCurrentProcess
+TerminateProcess
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+InitializeSListHead
+RtlPcToFileHeader
+RaiseException
+RtlUnwindEx
+InterlockedFlushSList
+SetLastError
+InitializeCriticalSectionAndSpinCount
+TlsAlloc
+TlsGetValue
+TlsSetValue
+FreeLibrary
+LoadLibraryExW
+ExitProcess
+GetModuleHandleExW
+GetModuleFileNameW
+HeapAlloc
+HeapFree
+GetStdHandle
+GetFileType
+FlsAlloc
+FlsGetValue
+FlsSetValue
+VirtualProtect
+LCMapStringW
+GetLocaleInfoW
+IsValidLocale
+GetUserDefaultLCID
+EnumSystemLocalesW
+HeapReAlloc
+IsValidCodePage
+GetOEMCP
+GetCommandLineA
+GetCommandLineW
+GetEnvironmentStringsW
+FreeEnvironmentStringsW
+GetProcessHeap
+SetFilePointerEx
+SetStdHandle
+HeapSize
+FlushFileBuffers
+WriteFile
+GetConsoleOutputCP
+GetConsoleMode
+WriteConsoleW
+KERNEL32.dll
+                          
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+                          
+                        
+        
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+.?AVexception@std@@
+.?AVbad_array_new_length@std@@
+.?AVbad_alloc@std@@
+.?AVruntime_error@std@@
+.?AVsystem_error@std@@
+.?AV_System_error@std@@
+.?AVbad_cast@std@@
+.?AVfailure@ios_base@std@@
+.?AVfilesystem_error@filesystem@std@@
+.?AVlogic_error@std@@
+.?AVlength_error@std@@
+.?AVout_of_range@std@@
+.?AVbad_exception@std@@
+.?AVios_base@std@@
+.?AV?$_Iosb@H@std@@
+.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_istream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AVerror_category@std@@
+.?AV_Generic_error_category@std@@
+.?AV_Iostream_error_category2@std@@
+.?AV_System_error_category@std@@
+.?AV_Ref_count_base@std@@
+.?AV_Facet_base@std@@
+.?AVfacet@locale@std@@
+.?AU_Crt_new_delete@std@@
+.?AUctype_base@std@@
+.?AV?$ctype@D@std@@
+.?AVModuleCmd@@
+.?AVListDirectory@@
+.?AV?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AV?$_Ref_count_obj2@U_Dir_enum_impl@filesystem@std@@@std@@
+.?AV?$numpunct@D@std@@
+.?AV_Locimp@locale@std@@
+.?AVtype_info@@
+C:\Windows\Temp\so.exe
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>

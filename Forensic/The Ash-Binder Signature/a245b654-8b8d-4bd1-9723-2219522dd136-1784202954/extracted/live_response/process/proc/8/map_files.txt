@@ -1,0 +1,43 @@
+total 0
+dr-x------ 2 root root  0 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:53 ..
+lr-------- 1 root root 64 May 22 18:54 55874c186000-55874c18f000 -> /usr/sbin/sshd
+lr-------- 1 root root 64 May 22 18:54 55874c18f000-55874c1da000 -> /usr/sbin/sshd
+lr-------- 1 root root 64 May 22 18:54 55874c1da000-55874c20d000 -> /usr/sbin/sshd
+lr-------- 1 root root 64 May 22 18:54 55874c20d000-55874c210000 -> /usr/sbin/sshd
+lr-------- 1 root root 64 May 22 18:54 55874c210000-55874c211000 -> /usr/sbin/sshd
+lr-------- 1 root root 64 May 22 18:54 7f170b6a7000-7f170b6ac000 -> /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+lr-------- 1 root root 64 May 22 18:54 7f170b6ac000-7f170b75b000 -> /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+lr-------- 1 root root 64 May 22 18:54 7f170b75b000-7f170b76f000 -> /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+lr-------- 1 root root 64 May 22 18:54 7f170b76f000-7f170b770000 -> /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+lr-------- 1 root root 64 May 22 18:54 7f170b770000-7f170b771000 -> /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+lr-------- 1 root root 64 May 22 18:54 7f170b771000-7f170b774000 -> /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+lr-------- 1 root root 64 May 22 18:54 7f170b774000-7f170b788000 -> /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+lr-------- 1 root root 64 May 22 18:54 7f170b788000-7f170b78f000 -> /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+lr-------- 1 root root 64 May 22 18:54 7f170b78f000-7f170b790000 -> /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+lr-------- 1 root root 64 May 22 18:54 7f170b790000-7f170b791000 -> /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+lr-------- 1 root root 64 May 22 18:54 7f170b793000-7f170b796000 -> /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0
+lr-------- 1 root root 64 May 22 18:54 7f170b796000-7f170b811000 -> /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0
+lr-------- 1 root root 64 May 22 18:54 7f170b811000-7f170b840000 -> /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0
+lr-------- 1 root root 64 May 22 18:54 7f170b840000-7f170b841000 -> /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0
+lr-------- 1 root root 64 May 22 18:54 7f170b841000-7f170b842000 -> /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0
+lr-------- 1 root root 64 May 22 18:54 7f170b842000-7f170b86a000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f170b86a000-7f170b9cd000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f170b9cd000-7f170ba23000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f170ba23000-7f170ba27000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f170ba27000-7f170ba29000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f170ba36000-7f170bb2d000 -> /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+lr-------- 1 root root 64 May 22 18:54 7f170bb2d000-7f170beb0000 -> /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+lr-------- 1 root root 64 May 22 18:54 7f170beb0000-7f170bfe7000 -> /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+lr-------- 1 root root 64 May 22 18:54 7f170bfe7000-7f170c06a000 -> /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+lr-------- 1 root root 64 May 22 18:54 7f170c06a000-7f170c06d000 -> /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+lr-------- 1 root root 64 May 22 18:54 7f170c070000-7f170c077000 -> /usr/lib/x86_64-linux-gnu/libselinux.so.1
+lr-------- 1 root root 64 May 22 18:54 7f170c077000-7f170c097000 -> /usr/lib/x86_64-linux-gnu/libselinux.so.1
+lr-------- 1 root root 64 May 22 18:54 7f170c097000-7f170c0a0000 -> /usr/lib/x86_64-linux-gnu/libselinux.so.1
+lr-------- 1 root root 64 May 22 18:54 7f170c0a0000-7f170c0a1000 -> /usr/lib/x86_64-linux-gnu/libselinux.so.1
+lr-------- 1 root root 64 May 22 18:54 7f170c0a1000-7f170c0a2000 -> /usr/lib/x86_64-linux-gnu/libselinux.so.1
+lr-------- 1 root root 64 May 22 18:54 7f170c0af000-7f170c0b0000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f170c0b0000-7f170c0d8000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f170c0d8000-7f170c0e3000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f170c0e3000-7f170c0e5000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f170c0e5000-7f170c0e6000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2

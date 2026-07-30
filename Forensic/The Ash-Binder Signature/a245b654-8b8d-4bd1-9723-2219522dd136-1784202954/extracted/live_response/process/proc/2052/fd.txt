@@ -1,0 +1,7 @@
+total 0
+dr-x------ 2 root root  4 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:54 ..
+lr-x------ 1 root root 64 May 22 18:54 0 -> pipe:[139328]
+lrwx------ 1 root root 64 May 22 18:54 1 -> /dev/pts/0
+lrwx------ 1 root root 64 May 22 18:54 11 -> /dev/pts/0
+lrwx------ 1 root root 64 May 22 18:54 2 -> /dev/pts/0

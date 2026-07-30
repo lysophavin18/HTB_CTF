@@ -1,0 +1,11 @@
+/usr/share/man/man1
+/usr/share/man/man8
+/usr/share/man/man7
+/usr/share/man/man5
+/var/mail
+/var/tmp
+/srv/AshShare
+/dev/shm
+/dev/mqueue
+/tmp
+/run/lock

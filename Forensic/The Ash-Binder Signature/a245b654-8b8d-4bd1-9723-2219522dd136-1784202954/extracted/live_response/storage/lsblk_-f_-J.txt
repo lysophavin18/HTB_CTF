@@ -1,0 +1,57 @@
+{
+   "blockdevices": [
+      {
+         "name": "sda",
+         "fstype": null,
+         "fsver": null,
+         "label": null,
+         "uuid": null,
+         "fsavail": null,
+         "fsuse%": null,
+         "mountpoints": [],
+         "children": [
+            {
+               "name": "sda1",
+               "fstype": null,
+               "fsver": null,
+               "label": null,
+               "uuid": null,
+               "fsavail": "11.4G",
+               "fsuse%": "33%",
+               "mountpoints": [
+                   "/etc/hosts", "/etc/hostname", "/etc/resolv.conf", "/tmp/uac_output", "/srv/AshShare"
+               ]
+            },{
+               "name": "sda2",
+               "fstype": null,
+               "fsver": null,
+               "label": null,
+               "uuid": null,
+               "fsavail": null,
+               "fsuse%": null,
+               "mountpoints": []
+            },{
+               "name": "sda5",
+               "fstype": null,
+               "fsver": null,
+               "label": null,
+               "uuid": null,
+               "fsavail": null,
+               "fsuse%": null,
+               "mountpoints": [
+                   "[SWAP]"
+               ]
+            }
+         ]
+      },{
+         "name": "sr0",
+         "fstype": null,
+         "fsver": null,
+         "label": null,
+         "uuid": null,
+         "fsavail": null,
+         "fsuse%": null,
+         "mountpoints": []
+      }
+   ]
+}

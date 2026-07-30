@@ -1,0 +1,4 @@
+CROSSING RELEASE RECORD
+Batch: CROSSING-7A3F
+Authorized by: Stormbound Coalition Ferry Office
+HTB{ferry_crossing_dock_seal_828ec8fe7b0237437fe185e23802dead}

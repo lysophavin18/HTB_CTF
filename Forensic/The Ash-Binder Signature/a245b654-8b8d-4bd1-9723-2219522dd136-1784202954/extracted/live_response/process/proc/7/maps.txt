@@ -1,0 +1,24 @@
+555abf4cd000-555abf4d1000 r--p 00000000 00:2e 271185                     /usr/bin/dash
+555abf4d1000-555abf4e5000 r-xp 00004000 00:2e 271185                     /usr/bin/dash
+555abf4e5000-555abf4eb000 r--p 00018000 00:2e 271185                     /usr/bin/dash
+555abf4eb000-555abf4ed000 r--p 0001d000 00:2e 271185                     /usr/bin/dash
+555abf4ed000-555abf4ee000 rw-p 0001f000 00:2e 271185                     /usr/bin/dash
+555abf4ee000-555abf4f0000 rw-p 00000000 00:00 0 
+555adcd93000-555adcdb4000 rw-p 00000000 00:00 0                          [heap]
+7f9c893c5000-7f9c893c8000 rw-p 00000000 00:00 0 
+7f9c893c8000-7f9c893f0000 r--p 00000000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f9c893f0000-7f9c89553000 r-xp 00028000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f9c89553000-7f9c895a9000 r--p 0018b000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f9c895a9000-7f9c895ad000 r--p 001e0000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f9c895ad000-7f9c895af000 rw-p 001e4000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f9c895af000-7f9c895bc000 rw-p 00000000 00:00 0 
+7f9c895bf000-7f9c895c1000 rw-p 00000000 00:00 0 
+7f9c895c1000-7f9c895c5000 r--p 00000000 00:00 0                          [vvar]
+7f9c895c5000-7f9c895c7000 r-xp 00000000 00:00 0                          [vdso]
+7f9c895c7000-7f9c895c8000 r--p 00000000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f9c895c8000-7f9c895f0000 r-xp 00001000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f9c895f0000-7f9c895fb000 r--p 00029000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f9c895fb000-7f9c895fd000 r--p 00034000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f9c895fd000-7f9c895fe000 rw-p 00036000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f9c895fe000-7f9c895ff000 rw-p 00000000 00:00 0 
+7fff611d6000-7fff611f7000 rw-p 00000000 00:00 0                          [stack]

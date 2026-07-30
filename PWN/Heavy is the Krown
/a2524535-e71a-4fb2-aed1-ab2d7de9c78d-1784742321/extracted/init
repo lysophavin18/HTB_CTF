@@ -1,0 +1,41 @@
+#!/bin/sh
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t tmpfs -o noexec,nodev,nosuid tmpfs /tmp
+echo 2 > /proc/sys/kernel/kptr_restrict
+echo 1 > /proc/sys/kernel/dmesg_restrict
+echo 1 > /proc/sys/kernel/panic_on_oops
+mknod /dev/ttyS0 c 4 64
+insmod /lib/modules/krown.ko
+chmod -R 000 /sys/module/krown/sections/
+sleep 1
+major=$(grep krown /proc/devices | awk '{print $1}')
+mknod /dev/krown c $major 0
+chmod 666 /dev/krown
+cat << 'BANNER'
+
+            .-=-=-=-=-=-=-=-=-=-=-=-.
+          .'                         '.
+         /   .-=-.           .-=-.     \
+        /   /     \         /     \     \
+       |   |   o   |       |   o   |    |
+        \   \     /         \     /     /
+         \   `-=-'           `-=-'     /
+          '.                         .'
+            '-=-=-=-=-=-=-=-=-=-=-=-'
+                 ||     ||     ||
+                 ||     ||     ||
+                 ||     ||     ||
+            =========================
+
+  The Brine Signet lies shattered beneath the waves.
+  Astrael has vanished into the upper storms.
+  Only the Salt Crown remains -- heavy with the weight
+  of a kingdom that drowns in its own blood.
+
+  When the Seal broke, the Realm bled.
+  The Cinderbound guard what remains.
+  And the sea... the sea remembers everything.
+
+BANNER
+exec setsid /bin/cttyhack setuidgid 65534 /bin/sh

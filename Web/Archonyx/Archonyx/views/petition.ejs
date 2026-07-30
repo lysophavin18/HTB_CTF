@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File a Delay Report</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-petition">
+  <nav class="nav">
+    <a href="/ledger" class="nav-logo">Eastreach Convoy Ledger</a>
+    <div class="nav-r">
+      <a href="/ledger" class="nav-link">Ledger Floor</a>
+      <a href="/depart" class="nav-link nav-link-danger">Depart</a>
+    </div>
+  </nav>
+
+  <div class="page-center">
+    <div class="petition-card">
+      <div class="page-title">File a Delay Report</div>
+      <p class="page-sub">Submit your convoy dispute to the Ledger Warden for review.</p>
+
+      <% if (typeof success !== 'undefined') { %>
+        <div class="alert alert-ok"><%= success %></div>
+      <% } %>
+      <% if (typeof error !== 'undefined') { %>
+        <div class="alert alert-err"><%= error %></div>
+      <% } %>
+
+      <form method="POST" action="/report">
+        <div class="petition-form-group">
+          <label>Details of the delay or dispute</label>
+          <textarea name="body" rows="5" placeholder="Set out your convoy matter in full…" required></textarea>
+        </div>
+        <div class="petition-form-group">
+          <label>Convoy record link (optional)</label>
+          <input type="url" name="url" placeholder="https://…">
+        </div>
+        <button type="submit" class="btn btn-gold btn-w">File Report</button>
+      </form>
+    </div>
+  </div>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

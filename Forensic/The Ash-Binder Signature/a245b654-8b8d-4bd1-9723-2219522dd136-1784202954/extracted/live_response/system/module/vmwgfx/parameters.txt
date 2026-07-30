@@ -1,0 +1,7 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 7 root root    0 May 22 18:27 ..
+-rw------- 1 root root 4096 May 22 18:27 assume_16bpp
+-rw------- 1 root root 4096 May 22 18:27 force_coherent
+-rw------- 1 root root 4096 May 22 18:27 restrict_dma_mask
+-rw------- 1 root root 4096 May 22 18:27 restrict_iommu

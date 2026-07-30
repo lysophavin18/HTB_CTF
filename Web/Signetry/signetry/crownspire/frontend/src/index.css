@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #0a0b0e;
+  color: #d9cdb4;
+  font-family: 'EB Garamond', Georgia, serif;
+}
+#root { min-height: 100vh; }

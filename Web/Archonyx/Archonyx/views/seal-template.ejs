@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ledgermaster — Clearance Seal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-chief">
+
+  <div class="page-center">
+    <div class="editor-wrap">
+
+      <div class="page-title">Clearance Seal</div>
+      <p class="page-sub">Design the seal stamped on every cleared convoy manifest before it is pushed to the ports and dockmasters across the coast.</p>
+
+      <form id="editor" method="POST" action="/ledgermaster/render">
+        <div class="editor-grid">
+          <div class="editor-panel">
+            <div class="editor-panel-label">
+              Seal Design
+              <span class="editor-info-btn">ⓘ
+                <span class="editor-tooltip">Target <code>#preview-badge</code> and children:<br>.cert-header · .cert-glyph · .cert-auth-name<br>.cert-mark-area · .cert-status · .cert-meta<br><br>Less variables &amp; nesting supported.</span>
+              </span>
+            </div>
+            <textarea name="css" placeholder="/* Design the clearance seal… */"></textarea>
+          </div>
+          <div class="editor-panel">
+            <div class="editor-panel-label">Cast Seal</div>
+            <pre id="output"></pre>
+          </div>
+        </div>
+
+        <div class="editor-actions">
+          <button type="submit" class="btn btn-gold">Cast Seal</button>
+          <button type="button" class="btn btn-ghost" disabled id="btn-apply">Push to Ports</button>
+        </div>
+      </form>
+
+      <div class="record-back">
+        <a href="/ledger" class="nav-link">< Return to Ledger Floor ></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cert-modal" id="cert-modal">
+    <div class="cert-modal-backdrop" id="cert-backdrop"></div>
+    <div class="cert-modal-body">
+      <button class="cert-modal-close" id="cert-close">✕</button>
+      <div class="cert-modal-label">Port Distribution Preview</div>
+      <div id="preview-badge" class="cert-card">
+        <div class="cert-header">
+          <span class="cert-glyph">⚓</span>
+          <div class="cert-authority">
+            <span class="cert-auth-name">House Veyr &amp; Co.</span>
+            <span class="cert-auth-sub">Ledger Authority · Coast Clearance</span>
+          </div>
+        </div>
+        <div class="cert-mark-area">
+          <div class="cert-mark-inner">[ Cargo Seal ]</div>
+        </div>
+        <div class="cert-footer">
+          <div class="cert-status">CLEARED</div>
+          <div class="cert-meta">Cleared 20260530 · Pushed to Ports</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <style id="preview-style"></style>
+
+  <script nonce="<%= nonce %>">
+  document.getElementById('editor').addEventListener('submit', function(e) {
+    e.preventDefault();
+    fetch('/ledgermaster/render', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ css: document.querySelector('textarea[name=css]').value })
+    })
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      var out = document.getElementById('output');
+      if (d.error) {
+        out.textContent = 'Could not cast the seal. Check the design and try again.';
+      } else {
+        out.textContent = d.data;
+        document.getElementById('preview-style').textContent = d.data;
+        document.getElementById('cert-modal').classList.add('open');
+      }
+    });
+  });
+
+  function closeModal() { document.getElementById('cert-modal').classList.remove('open'); }
+  document.getElementById('cert-close').addEventListener('click', closeModal);
+  document.getElementById('cert-backdrop').addEventListener('click', closeModal);
+  </script>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

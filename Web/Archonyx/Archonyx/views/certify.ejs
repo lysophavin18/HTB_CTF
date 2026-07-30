@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Broker Clearance</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-certify">
+
+  <div class="page-center">
+    <div class="certify-pg-wrap">
+      <div class="certify-pg-ornament">— ⚓ —</div>
+      <div class="certify-pg-title">Broker Clearance</div>
+      <p class="certify-pg-sub">Brokers awaiting the Ledgermaster's clearance before they may trade on the Ledger.</p>
+
+      <% if (pending && pending.length > 0) { %>
+      <div class="certify-list" id="certify-list">
+        <% pending.forEach(function(h) { %>
+        <div class="certify-row" id="row-<%= h.username %>">
+          <span class="certify-name"><%= h.username %></span>
+          <span class="certify-role"><%= h.role %></span>
+          <button class="certify-btn btn btn-gold" data-username="<%= h.username %>">Clear</button>
+        </div>
+        <% }); %>
+      </div>
+      <% } %>
+
+      <div class="record-back">
+        <a href="/ledger" class="nav-link">< Return to Ledger Floor ></a>
+      </div>
+    </div>
+  </div>
+
+  <script nonce="<%= nonce %>">
+  document.querySelectorAll('.certify-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var username = btn.dataset.username;
+      btn.disabled = true;
+      fetch('/ledgermaster/brokers/' + username + '/clear', { method: 'POST', credentials: 'include' })
+        .then(function(r) { return r.json(); })
+        .then(function(d) {
+          if (d.data) {
+            var row = document.getElementById('row-' + username);
+            if (row) { row.style.opacity = '0'; setTimeout(function() { row.remove(); }, 300); }
+          } else {
+            btn.disabled = false;
+          }
+        })
+        .catch(function() { btn.disabled = false; });
+    });
+  });
+  </script>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[configuration]
+entry_symbol = "saltcrown_library_init"
+compatibility_minimum = "4.7"
+reloadable = false
+
+[libraries]
+android.arm64.debug    = "res://native/libashvault.android.template_debug.arm64.so"
+android.arm64.release  = "res://native/libashvault.android.template_release.arm64.so"
+android.x86_64.debug   = "res://native/libashvault.android.template_debug.x86_64.so"
+android.x86_64.release = "res://native/libashvault.android.template_release.x86_64.so"
+windows.x86_64.debug   = "res://native/libashvault.windows.template_debug.x86_64.dll"
+windows.x86_64.release = "res://native/libashvault.windows.template_debug.x86_64.dll"

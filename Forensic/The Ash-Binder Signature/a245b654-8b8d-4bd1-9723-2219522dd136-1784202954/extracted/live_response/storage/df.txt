@@ -1,0 +1,8 @@
+Filesystem     1K-blocks    Used Available Use% Mounted on
+overlay         19353424 6428784  11916208  36% /
+tmpfs              65536       0     65536   0% /dev
+shm                65536       0     65536   0% /dev/shm
+/dev/sda1       19353424 6428784  11916208  36% /srv/AshShare
+tmpfs            1010652       0   1010652   0% /proc/acpi
+tmpfs            1010652       0   1010652   0% /proc/asound
+tmpfs            1010652       0   1010652   0% /sys/firmware

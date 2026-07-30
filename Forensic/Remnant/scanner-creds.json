@@ -1,0 +1,13 @@
+{
+    "Credentials": {
+        "AccessKeyId": "ASIAWLLKX5X9BVSWR8R6",
+        "SecretAccessKey": "ukhOSX5mYfx2gnECIMa1uKmUKIrnsnNXQ87HTu7d",
+        "SessionToken": "nTgcACPNGUAE08zvZbHPQNl9eunBtcxAY9yUUXxSO8Xi4tVUPmNDXKYhyHFqsmFuyMartmrTNUFXpJlkD2o0Z6JfaP8AEWFY3uI5iP131LMFyocgcJaJB7jrlO2WHx4FUVT285HGQKwwFBbzlpJrFxnJfiLS0nb8ycaLLXLGYyOIOGRMgjKS7zeA4VPKKfWl4GJVWB6P",
+        "Expiration": "2026-07-28T05:59:03.317719+00:00"
+    },
+    "AssumedRoleUser": {
+        "AssumedRoleId": "AROA3ZLJKYDK291PWJD0:ferry-scan",
+        "Arn": "arn:aws:sts::584729103648:assumed-role/ferry-crossing-scanner/ferry-scan"
+    },
+    "PackedPolicySize": 0
+}

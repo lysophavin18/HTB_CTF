@@ -1,0 +1,17 @@
+SUPERVISOR_GROUP_NAME=apache2
+HOSTNAME=ash-wbsrv03
+PYTHONUNBUFFERED=1
+LC_CTYPE=C.UTF-8
+APACHE_RUN_DIR=/var/run/apache2
+APACHE_PID_FILE=/var/run/apache2/apache2.pid
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+APACHE_LOCK_DIR=/var/lock/apache2
+LANG=C
+SUPERVISOR_ENABLED=1
+DEBIAN_FRONTEND=noninteractive
+APACHE_RUN_USER=www-data
+APACHE_RUN_GROUP=www-data
+APACHE_LOG_DIR=/var/log/apache2
+SUPERVISOR_SERVER_URL=unix:///var/run/supervisor.sock
+SUPERVISOR_PROCESS_NAME=apache2
+PWD=/opt

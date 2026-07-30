@@ -1,0 +1,166 @@
+ 264016 reset_session
+ 264056 submit_event
+ 264072 get_public_state
+ 316072 get_slice
+ 316088 get_slicec
+ 316104 get_slice_count
+ 316624 get_extension
+ 316640 get_basename
+ 316920 get_base_dir
+ 316936 get_file
+ 317080 validate_node_name
+ 317104 validate_filename
+ 317984 Condition "!_get_alloc_size_checked(p_size, &alloc_size)" is true. Returning: ERR_OUT_OF_MEMORY
+ 318664 get_class
+ 318712 get_instance_id
+ 319344 get_parent_class
+ 319768 godot::ClassDB::get_virtual_func
+ 319944 godot::ClassDB::get_instance_binding_callbacks
+ 321392 get_name
+ 321424 get_godot_version
+ 321520 godot::internal::load_gdextension_interface
+ 321568 Unable to load GDExtension interface function get_godot_version()
+ 322416 get_native_struct_size
+ 322448 Unable to load GDExtension interface function get_native_struct_size()
+ 323144 variant_set_named
+ 323168 Unable to load GDExtension interface function variant_set_named()
+ 323240 variant_set_keyed
+ 323264 Unable to load GDExtension interface function variant_set_keyed()
+ 323336 variant_set_indexed
+ 323360 Unable to load GDExtension interface function variant_set_indexed()
+ 323512 variant_get_named
+ 323536 Unable to load GDExtension interface function variant_get_named()
+ 323608 variant_get_keyed
+ 323632 Unable to load GDExtension interface function variant_get_keyed()
+ 323704 variant_get_indexed
+ 323728 Unable to load GDExtension interface function variant_get_indexed()
+ 324648 variant_get_type
+ 324672 Unable to load GDExtension interface function variant_get_type()
+ 325024 variant_get_type_name
+ 325056 Unable to load GDExtension interface function variant_get_type_name()
+ 325344 get_variant_from_type_constructor
+ 325392 Unable to load GDExtension interface function get_variant_from_type_constructor()
+ 325480 get_variant_to_type_constructor
+ 325520 Unable to load GDExtension interface function get_variant_to_type_constructor()
+ 325600 variant_get_ptr_operator_evaluator
+ 325648 Unable to load GDExtension interface function variant_get_ptr_operator_evaluator()
+ 325736 variant_get_ptr_builtin_method
+ 325776 Unable to load GDExtension interface function variant_get_ptr_builtin_method()
+ 325856 variant_get_ptr_constructor
+ 325888 Unable to load GDExtension interface function variant_get_ptr_constructor()
+ 325968 variant_get_ptr_destructor
+ 326000 Unable to load GDExtension interface function variant_get_ptr_destructor()
+ 326184 variant_get_ptr_setter
+ 326208 Unable to load GDExtension interface function variant_get_ptr_setter()
+ 326280 variant_get_ptr_getter
+ 326304 Unable to load GDExtension interface function variant_get_ptr_getter()
+ 326376 variant_get_ptr_indexed_setter
+ 326416 Unable to load GDExtension interface function variant_get_ptr_indexed_setter()
+ 326496 variant_get_ptr_indexed_getter
+ 326528 Unable to load GDExtension interface function variant_get_ptr_indexed_getter()
+ 326608 variant_get_ptr_keyed_setter
+ 326640 Unable to load GDExtension interface function variant_get_ptr_keyed_setter()
+ 326720 variant_get_ptr_keyed_getter
+ 326752 Unable to load GDExtension interface function variant_get_ptr_keyed_getter()
+ 326832 variant_get_ptr_keyed_checker
+ 326864 Unable to load GDExtension interface function variant_get_ptr_keyed_checker()
+ 326944 variant_get_constant_value
+ 326976 Unable to load GDExtension interface function variant_get_constant_value()
+ 327056 variant_get_ptr_utility_function
+ 327104 Unable to load GDExtension interface function variant_get_ptr_utility_function()
+ 329888 file_access_get_buffer
+ 329920 Unable to load GDExtension interface function file_access_get_buffer()
+ 333040 array_set_typed
+ 333056 Unable to load GDExtension interface function array_set_typed()
+ 333648 global_get_singleton
+ 333680 Unable to load GDExtension interface function global_get_singleton()
+ 333752 object_get_instance_binding
+ 333792 Unable to load GDExtension interface function object_get_instance_binding()
+ 333872 object_set_instance_binding
+ 333904 Unable to load GDExtension interface function object_set_instance_binding()
+ 333984 object_set_instance
+ 334016 Unable to load GDExtension interface function object_set_instance()
+ 334088 object_get_class_name
+ 334112 Unable to load GDExtension interface function object_get_class_name()
+ 334264 object_get_instance_from_id
+ 334304 Unable to load GDExtension interface function object_get_instance_from_id()
+ 334384 object_get_instance_id
+ 334416 Unable to load GDExtension interface function object_get_instance_id()
+ 334488 ref_get_object
+ 334504 Unable to load GDExtension interface function ref_get_object()
+ 334568 ref_set_object
+ 334584 Unable to load GDExtension interface function ref_set_object()
+ 334864 classdb_get_method_bind
+ 334896 Unable to load GDExtension interface function classdb_get_method_bind()
+ 334968 classdb_get_class_tag
+ 334992 Unable to load GDExtension interface function classdb_get_class_tag()
+ 336200 get_library_path
+ 336224 Unable to load GDExtension interface function get_library_path()
+ 337432 object_get_script_instance
+ 337472 Unable to load GDExtension interface function object_get_script_instance()
+ 337656 callable_custom_get_userdata
+ 337696 Unable to load GDExtension interface function callable_custom_get_userdata()
+ 339472 editor_help_load_xml_from_utf8_chars
+ 339520 Unable to load GDExtension interface function editor_help_load_xml_from_utf8_chars()
+ 339608 editor_help_load_xml_from_utf8_chars_and_len
+ 339664 Unable to load GDExtension interface function editor_help_load_xml_from_utf8_chars_and_len()
+ 339760 variant_get_object_instance_id
+ 339792 Unable to load GDExtension interface function variant_get_object_instance_id()
+ 339872 variant_get_ptr_internal_getter
+ 339904 Unable to load GDExtension interface function variant_get_ptr_internal_getter()
+ 339984 dictionary_set_typed
+ 340016 Unable to load GDExtension interface function dictionary_set_typed()
+ 340344 get_godot_version2
+ 340368 Unable to load GDExtension interface function get_godot_version2()
+ 340440 object_set_script_instance
+ 340480 Unable to load GDExtension interface function object_set_script_instance()
+ 340696 editor_register_get_classes_used_callback
+ 340752 Unable to load GDExtension interface function editor_register_get_classes_used_callback()
+ 341200 variant_get_type_by_name
+ 341232 Unable to load GDExtension interface function variant_get_type_by_name()
+ 342319 Cget_width
+ 342336 get_height
+ 342368 get_format
+ 342440 get_pixel
+ 342456 set_pixel
+ 342495 ?get_string_from_ascii
+ 342520 get_string_from_utf8
+ 342544 get_string_from_utf16
+ 342568 get_string_from_utf32
+ 342592 get_string_from_wchar
+ 342616 get_string_from_multibyte_char
+ 343312 get_name_count
+ 343328 get_subname_count
+ 343352 get_subname
+ 343368 get_concatenated_names
+ 343392 get_concatenated_subnames
+ 343424 get_as_property_path
+ 343688 get_typed_builtin
+ 343712 get_typed_class_name
+ 343736 get_typed_script
+ 343848 get_object
+ 343864 get_object_id
+ 343880 get_method
+ 343896 get_argument_count
+ 343920 get_bound_arguments_count
+ 343952 get_bound_arguments
+ 343976 get_unbound_arguments_count
+ 344096 get_or_add
+ 344192 get_typed_key_builtin
+ 344216 get_typed_value_builtin
+ 344240 get_typed_key_class_name
+ 344272 get_typed_value_class_name
+ 344304 get_typed_key_script
+ 344328 get_typed_value_script
+ 344375 ?get_id
+ 344384 get_connections
+ 362228 March
+ 421440 .?AVChallengeCore@godot@@
+ 421488 .?AV?$MethodBindTR@VChallengeCore@godot@@H$$V@godot@@
+ 421568 .?AV?$MethodBindTR@VChallengeCore@godot@@HHHH@godot@@
+ 421648 .?AV?$MethodBindTRC@VChallengeCore@godot@@VPackedInt32Array@2@$$V@godot@@
+ 421744 .?AV?$MethodBindTR@VChallengeCore@godot@@HAEBV?$Ref@VImage@godot@@@2@@godot@@
+ 436768 Z:\home\kali\Documents\CNCC-2026\HTB_CTF\GamePw\The Salt Crown\The Salt Crown.exe
+ 462857 RtlUnwindEx
+ 463316 RtlVirtualUnwind
+ 471286 challenge_core.windows.template_release.x86_64.dll

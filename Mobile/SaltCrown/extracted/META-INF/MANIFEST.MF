@@ -1,0 +1,1690 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: Zy5/mZFmguOpFa3l8HwCTkR+XflZdyiP/BDhoMZd+G0=
+
+Name: DebugProbesKt.bin
+SHA-256-Digest: FYoZ65SqLz4vRZ22nuECdsc7lF3Wxfj8Ijzy2F4rXjM=
+
+Name: assets/.godot/exported/133200997/export-4a24720ee5e787dbe30abc63
+ 4fa3679d-Main.scn
+SHA-256-Digest: RGkF7hOauIw39m9z6ZdiPVIPrz/BCnaEOkdWvyHqbcU=
+
+Name: assets/.godot/extension_list.cfg
+SHA-256-Digest: D71/i7v8qJ9WP29nxKgDBIq3ICieC1OdtW8QJTiLUEA=
+
+Name: assets/.godot/global_script_class_cache.cfg
+SHA-256-Digest: 9hqnrTCXAi1qnREMo/c/p7s0jsLPmm58lSNXTcdfWhY=
+
+Name: assets/.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b
+ .ctex
+SHA-256-Digest: AWoV6yf+CaCBsa+Ak0xqhV8rdwUUSRK/NR44orPvTIo=
+
+Name: assets/.godot/mono/publish/arm64/.dotnet-publish-manifest
+SHA-256-Digest: F8wc/G0u+eUKetBFp2FGUa7SO4Hh+10O6nZ+SOYhttY=
+
+Name: assets/.godot/mono/publish/arm64/GodotSharp.dll
+SHA-256-Digest: wJtKG+ai1W/71Jku5uXvDPQG1JuZYg2lxGLaJhx/eH4=
+
+Name: assets/.godot/mono/publish/arm64/Microsoft.CSharp.dll
+SHA-256-Digest: 8Yycw4HYLOiwEVX/C40F27pmL0z3NRApUFTvtTrgqcs=
+
+Name: assets/.godot/mono/publish/arm64/Microsoft.VisualBasic.Core.dll
+SHA-256-Digest: Bzt83UVoC4MnDVs+Yq7cEE4TOjwusDRgNbmU5/45O2s=
+
+Name: assets/.godot/mono/publish/arm64/Microsoft.VisualBasic.dll
+SHA-256-Digest: PTP8REKZkykLjNSiHMQ1OE/sfIr8984ZDJtW5HgThuY=
+
+Name: assets/.godot/mono/publish/arm64/Microsoft.Win32.Primitives.dll
+SHA-256-Digest: VPkWd3LJAIXms6gAwPQM/qNLEjWY9yqSyMHCcvv+44Q=
+
+Name: assets/.godot/mono/publish/arm64/Microsoft.Win32.Registry.dll
+SHA-256-Digest: KbcNdB/TXPypPGMySfx5RJUBC5r3UUkNOjZDofm7j3w=
+
+Name: assets/.godot/mono/publish/arm64/SaltCrown.deps.json
+SHA-256-Digest: i9QJjoWg5jpkOj40EJd3ZqBKfN6FkFcbMzPqvOjFr40=
+
+Name: assets/.godot/mono/publish/arm64/SaltCrown.dll
+SHA-256-Digest: e8Squm8O8TkXzanKqi9v8/6fQn/asxCdqC0PeTiIZCQ=
+
+Name: assets/.godot/mono/publish/arm64/SaltCrown.runtimeconfig.json
+SHA-256-Digest: edo8BKc/xktYf0q9BTEKkh5nkBYmZGEgWX8h+h2NWwo=
+
+Name: assets/.godot/mono/publish/arm64/System.AppContext.dll
+SHA-256-Digest: 9zJWva1Qed/lr2xp2LN1OY2q4D3ueg4V0Xxbe4vFSDk=
+
+Name: assets/.godot/mono/publish/arm64/System.Buffers.dll
+SHA-256-Digest: ueZaS/VCV3czdhIusxxMZhlCfloDO0SeBEuf6rK8YKw=
+
+Name: assets/.godot/mono/publish/arm64/System.Collections.Concurrent.d
+ ll
+SHA-256-Digest: aXMz9IQ6Y3UlEPZrGy60XyTon34P/9CUOzoncxv6pgo=
+
+Name: assets/.godot/mono/publish/arm64/System.Collections.Immutable.dl
+ l
+SHA-256-Digest: Tp63G2KSqoFAgLHZHSloBBDaM7y+RZHbRIaufa66aAY=
+
+Name: assets/.godot/mono/publish/arm64/System.Collections.NonGeneric.d
+ ll
+SHA-256-Digest: q1SNvtvzFraVEqtVL6M7sR+4fz4cPcrI3tJKYvM78Z4=
+
+Name: assets/.godot/mono/publish/arm64/System.Collections.Specialized.
+ dll
+SHA-256-Digest: 79loR//XsKH2j/NcqkFE2wAV7PkJ9jxf/YgmnQMYdRE=
+
+Name: assets/.godot/mono/publish/arm64/System.Collections.dll
+SHA-256-Digest: 2U6RmOLWy/TCumSlmN/HxRLFmRJOo+HnBMyfbj0QU6U=
+
+Name: assets/.godot/mono/publish/arm64/System.ComponentModel.Annotatio
+ ns.dll
+SHA-256-Digest: XxWi3MHb8X0TnulMeE32Gx7mgdf//Y6z5XdPG5zVh8s=
+
+Name: assets/.godot/mono/publish/arm64/System.ComponentModel.DataAnnot
+ ations.dll
+SHA-256-Digest: VxTiKy1rfewsOdjZukN4N8WPxxY255riu9doJ2rVcGA=
+
+Name: assets/.godot/mono/publish/arm64/System.ComponentModel.EventBase
+ dAsync.dll
+SHA-256-Digest: t1ixU9eNdZRLzUqk7OKqQLlsu7MBJzAwZRoitsLlqDA=
+
+Name: assets/.godot/mono/publish/arm64/System.ComponentModel.Primitive
+ s.dll
+SHA-256-Digest: 0wF3hQXdnB/Zk6spdpxd1c85LRbDnvTXJHeSOT+/nD4=
+
+Name: assets/.godot/mono/publish/arm64/System.ComponentModel.TypeConve
+ rter.dll
+SHA-256-Digest: SeLnE5BSqpuRIKWyN6Fo0j+jtqTcz0SkSN6bwXqnh+0=
+
+Name: assets/.godot/mono/publish/arm64/System.ComponentModel.dll
+SHA-256-Digest: mQzgn3alm+B5eAQ5MKwnB0ADq+oQGRR7U+WYBkFC13Y=
+
+Name: assets/.godot/mono/publish/arm64/System.Configuration.dll
+SHA-256-Digest: JWBVE302MuEk+mUf1IWYNBKc+ZeRtWo8QYCWVRCIcPQ=
+
+Name: assets/.godot/mono/publish/arm64/System.Console.dll
+SHA-256-Digest: 4DIRScYluRa/d4zpGpOsUONnJ+XFnisdrspWEn9Ui2s=
+
+Name: assets/.godot/mono/publish/arm64/System.Core.dll
+SHA-256-Digest: ko2XfF4leVYPQkkNK8um1xgJPARQMjsSFaEEikEXTkI=
+
+Name: assets/.godot/mono/publish/arm64/System.Data.Common.dll
+SHA-256-Digest: 7QZ+cu+GJXfbqNKBab13KpZ0p/nFlM3587ioLTUo7q8=
+
+Name: assets/.godot/mono/publish/arm64/System.Data.DataSetExtensions.d
+ ll
+SHA-256-Digest: UEqCudjuqHtCRodNVHlsEoAjxJ0zK6xwcyVKqmEGg+c=
+
+Name: assets/.godot/mono/publish/arm64/System.Data.dll
+SHA-256-Digest: tSKLWmODAkF1+e3r3xIodnXMr5c5W6C11R5LgqYe0Jc=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.Contracts.dl
+ l
+SHA-256-Digest: XAFjMKI6b/1l40FHulfzquo7b8Lq2PWN4gqnp8DHnho=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.Debug.dll
+SHA-256-Digest: q8lUav0GZXiReD8K9P/VUlQM8gZDigDArxvYv5NmPl0=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.DiagnosticSo
+ urce.dll
+SHA-256-Digest: gd0aGSW/RSMCm1HCI1u0B07ggStnf4SJzE3nMTbSlaw=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.FileVersionI
+ nfo.dll
+SHA-256-Digest: 7u83IVeINT6Lriuti7wetytFFw9Jd4WTy2sgeoVrIRU=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.Process.dll
+SHA-256-Digest: p9Qv9deNUPf5qrIibXfNb4uhbqPvF2W/oCz5zyL8C/U=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.StackTrace.d
+ ll
+SHA-256-Digest: X49HKhtwO5kIhkKGOCHD3bsD73QgSPkJppKVrsWCj3w=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.TextWriterTr
+ aceListener.dll
+SHA-256-Digest: H2Gtc3lfPf8ayIuoSUNwscVzgGLCd2/a3N5ceTKXugU=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.Tools.dll
+SHA-256-Digest: gz7yUUF50Xguv3bJ87G0OaT/Wta9VGuhOYPoNfaHeaw=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.TraceSource.
+ dll
+SHA-256-Digest: 2nlPKiZik9K87kXNwge+wndWHMMNgJnBWT1y5/P8Kgk=
+
+Name: assets/.godot/mono/publish/arm64/System.Diagnostics.Tracing.dll
+SHA-256-Digest: 5p6NBRLgCzmx2a2PaRJ9q+x56cvy579G8kKh16dkQ8c=
+
+Name: assets/.godot/mono/publish/arm64/System.Drawing.Primitives.dll
+SHA-256-Digest: iS6Wpmt1tELmxmPhWXaxmWEzzfrtAMmHYTp51lDgYgs=
+
+Name: assets/.godot/mono/publish/arm64/System.Drawing.dll
+SHA-256-Digest: soKB9slTrFJPb38hwSBW5V67zuKtK4uaBHa5HVlOpEY=
+
+Name: assets/.godot/mono/publish/arm64/System.Dynamic.Runtime.dll
+SHA-256-Digest: Mrn4YH3l1eFMbHGyfWa/Bfg/2+9gaK5FLy94KB35Ibo=
+
+Name: assets/.godot/mono/publish/arm64/System.Formats.Asn1.dll
+SHA-256-Digest: PJOoDuZgMC91vOSoqHLE8IIkEo90+QWEPPFpq5x19A4=
+
+Name: assets/.godot/mono/publish/arm64/System.Formats.Tar.dll
+SHA-256-Digest: an9SKvm7Gyrh5ukAnd4VVPx2+/3UtDCAZQm9kIFKq6w=
+
+Name: assets/.godot/mono/publish/arm64/System.Globalization.Calendars.
+ dll
+SHA-256-Digest: iC+QdQ9xHzY7HUI6Q2/wdZ+IolLjS+Z0tfO+4HAmHCw=
+
+Name: assets/.godot/mono/publish/arm64/System.Globalization.Extensions
+ .dll
+SHA-256-Digest: jJWg5Y6EqikiOUXns6/dvcs5w2X8lbeGw1C7UmTaB2I=
+
+Name: assets/.godot/mono/publish/arm64/System.Globalization.dll
+SHA-256-Digest: 1XALvsRosxJeV880TLzzDMwxcSQs3fdINMhj0slJgyQ=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.Compression.Brotli.dl
+ l
+SHA-256-Digest: R7YcPI+55GP/uPUwbNy3xTAEdMsxcE6YHieI5aRU7CI=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.Compression.FileSyste
+ m.dll
+SHA-256-Digest: IspXu84sERvLkYTWEBN9qcLDiwn9RkJyvnhtEsb7Os4=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.Compression.ZipFile.d
+ ll
+SHA-256-Digest: 5o6gQTTe0sNVRdF42hSjfx59qs+MmziVCFSG+c0Lwbo=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.Compression.dll
+SHA-256-Digest: tFyIBTUqWk/snYJ8LXx2S9hU20U7ILrXOBP59djiH9s=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.FileSystem.AccessCont
+ rol.dll
+SHA-256-Digest: m+SO+DsWFhuH3QHHZxHDJX95nGiiibDExVStsZocyKg=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.FileSystem.DriveInfo.
+ dll
+SHA-256-Digest: l5CwBNbCFxHuWEXCvNX3uANB63lEGrF41wl4o4091A4=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.FileSystem.Primitives
+ .dll
+SHA-256-Digest: 6+2YW2348pcp6uAVe4ZwwcRqZTT3iFqQzRTvhR8cLj8=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.FileSystem.Watcher.dl
+ l
+SHA-256-Digest: dzlaZTY6goAwwAYnjSreLzAm1OyyXtYxZqskNMfx0Tc=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.FileSystem.dll
+SHA-256-Digest: 7nuBNDTAl2+pPMdNl68wxPVx0KsUbTMK70zAtLUJ0Ts=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.IsolatedStorage.dll
+SHA-256-Digest: iojRoA6iuqDmN7yCG1zbGtsjwMZrqm+Rt2ArfnNwOyo=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.MemoryMappedFiles.dll
+SHA-256-Digest: 4x62Xd/CSO4jZ3kG5pEyV6WLRte/IuFFAwV576qXYQI=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.Pipelines.dll
+SHA-256-Digest: mPY4G273g1pAGN1aE9xOcKABEZj/LrvVx1mJ+nOLGCA=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.Pipes.AccessControl.d
+ ll
+SHA-256-Digest: JoBcVsjoeR0MD3d8ROAqs4ASOPnCaiwI0XYYQp2N5YE=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.Pipes.dll
+SHA-256-Digest: +UOfBnppqYq+kcUJFEIGjBkGZ7wlrnsYISiUaMja8Pg=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.UnmanagedMemoryStream
+ .dll
+SHA-256-Digest: y8A9y1NC4efDDvGviQSl70TbNIR+58Xddtg2Vye7ta0=
+
+Name: assets/.godot/mono/publish/arm64/System.IO.dll
+SHA-256-Digest: AIy1vp/7EeM32rVLFDQIjWWKAubHJOKPu7uzET/jZHE=
+
+Name: assets/.godot/mono/publish/arm64/System.Linq.Expressions.dll
+SHA-256-Digest: BTEqCGNxMEpjlpvHcD9vKojgOHjJkpMUzUUE2CGwjBw=
+
+Name: assets/.godot/mono/publish/arm64/System.Linq.Parallel.dll
+SHA-256-Digest: l9ENAWP4Fd+l64xFtxZ/L52+tQe40dLDsik2fEq29Mk=
+
+Name: assets/.godot/mono/publish/arm64/System.Linq.Queryable.dll
+SHA-256-Digest: UHpdhs58UYt/x8DAgO7CtiDFHQB0viRsMR1Jocqjqkc=
+
+Name: assets/.godot/mono/publish/arm64/System.Linq.dll
+SHA-256-Digest: +FNK8s5d8654PIgEbAuXqzGTuKnkPsmFbTz85iypLdU=
+
+Name: assets/.godot/mono/publish/arm64/System.Memory.dll
+SHA-256-Digest: GLgYLc1A1t/5dWAB5SIYLMIU2c0QueFcIccsTsQghaY=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Http.Json.dll
+SHA-256-Digest: WpMscHIcwjhO8hkmFUPGo2New8LcUwBzH126vkspVGw=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Http.dll
+SHA-256-Digest: 2hlM7PqcGMZhX2EBiTiG4OchFJMQznY7W1DuNEoJ5Wc=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.HttpListener.dll
+SHA-256-Digest: n4C9gjf+AD7Pq4ebEVENOJ2L91yGMf5nYedChIPTBF0=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Mail.dll
+SHA-256-Digest: zBBQtVnwq5M5M6OY+Zr6cRghhWnYMnZbjiXdJ3sTFv8=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.NameResolution.dll
+SHA-256-Digest: dtyn0znqwl+0rmL2AqAPY7CLPBZMwsQea2z4RLj7Uk4=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.NetworkInformation.d
+ ll
+SHA-256-Digest: 2kx6OcZe6yW/eXmZM5T3y2Cdv+hZfmvYZHy4DuCuYho=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Ping.dll
+SHA-256-Digest: ZOC8r4mCUj01OuLc19iyQtT0DsRDUjBJ406C3sfweho=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Primitives.dll
+SHA-256-Digest: Zn9u2k438nTHE9TpyUDSxRAj8aEZ0dEtiGUKq8H56UY=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Quic.dll
+SHA-256-Digest: 9n7CxdwayMPPfkIJXubfJQr5cmLB3WMCSTU3jT8lprY=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Requests.dll
+SHA-256-Digest: ax651i9Qwc4Pzv3bCv2BMD7Ct5BfLdETGWO15I3ZdNw=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Security.dll
+SHA-256-Digest: g/OFUbnaDUzeEira3JwV35IUw8m6cCIqzVLdUy0FRGI=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.ServicePoint.dll
+SHA-256-Digest: siq1+OBlGJ8fts9bsHl++a0BH1648mSSAg7lNTT3FcA=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.Sockets.dll
+SHA-256-Digest: a/AJRK2Ds36GWkjAUBgW9nt5hWJS2Ji5Xh2bzSILkjw=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.WebClient.dll
+SHA-256-Digest: cV1g3vwRnh+ku6IDQA0j/8TN7M5tmNX1SIvc6o8yJII=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.WebHeaderCollection.
+ dll
+SHA-256-Digest: 1rNqZ5LJbhRYBRCZKch+PrYp41j/gOKAzzd/Uk0h+w8=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.WebProxy.dll
+SHA-256-Digest: BoAcbfJ9vGs9ZQarEBs0ZK+iAmIFHKHx1Cg8VP8tNUM=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.WebSockets.Client.dl
+ l
+SHA-256-Digest: nonwmH5XdF5T+i1X47VeaLFFlGYh6i/PgWAZjss63po=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.WebSockets.dll
+SHA-256-Digest: tDyzGw3O8SR14WqL0f7QSBXuEQqPachb6O6xa5WODDw=
+
+Name: assets/.godot/mono/publish/arm64/System.Net.dll
+SHA-256-Digest: I7Qf4x3lWKRHj1XBVqT7zdCBMdB+CkLcb4BaEyj+jog=
+
+Name: assets/.godot/mono/publish/arm64/System.Numerics.Vectors.dll
+SHA-256-Digest: Bd+C5MG1FE5AY+UYyaQCmj0isz5Fa8B6CC7sst/Stmg=
+
+Name: assets/.godot/mono/publish/arm64/System.Numerics.dll
+SHA-256-Digest: iaVdokNBeu8cFt282wa9mCrkWFBTWNiiKuc0PlCOSaI=
+
+Name: assets/.godot/mono/publish/arm64/System.ObjectModel.dll
+SHA-256-Digest: BDyp7PvyGoBQf6t0MNBXl18lxkZNzSgaN+lM5Be3EVk=
+
+Name: assets/.godot/mono/publish/arm64/System.Private.CoreLib.dll
+SHA-256-Digest: 9C/uFoOxw9BTPxXqC9gH1IUF9rBenWehHPHsGNIDWDU=
+
+Name: assets/.godot/mono/publish/arm64/System.Private.DataContractSeri
+ alization.dll
+SHA-256-Digest: mAgjBne5t52vt1251v96R4zAePvYFKmuGE4Bk3Yc+ZE=
+
+Name: assets/.godot/mono/publish/arm64/System.Private.Uri.dll
+SHA-256-Digest: /t6WPVtJU1e6NDhxnqVMdFmtz7s1FhL5FDBZwRihjko=
+
+Name: assets/.godot/mono/publish/arm64/System.Private.Xml.Linq.dll
+SHA-256-Digest: YiDoThRQJoEDrw8rDwHrwfTmEVN2mDNe46lqiHoZpaA=
+
+Name: assets/.godot/mono/publish/arm64/System.Private.Xml.dll
+SHA-256-Digest: 1L2qKkzG+YIt1GxO68T/MUQbBRjNWEf3rhPyBdi0I2M=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.DispatchProxy
+ .dll
+SHA-256-Digest: BBhvS6t+8FTFmPLC6jWzkucQl/HCZz3BiCPrNcyI+HY=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.Emit.ILGenera
+ tion.dll
+SHA-256-Digest: +A1bXT0t5kdY991RTevPazB0edXBc1SDzWzcFElpOPY=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.Emit.Lightwei
+ ght.dll
+SHA-256-Digest: zfHUOiiEFmyoaBpJJRTn1vECCNAIGbcj9cpZQIeyrSs=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.Emit.dll
+SHA-256-Digest: n7PdQrOTx69SVm9uogPJnJz3DsNmGN7bG3m6tbVHX/U=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.Extensions.dl
+ l
+SHA-256-Digest: WU/VOBJX+bPV3PlfRJNHg0ReOsyGe5uHn8jAmAd+UpY=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.Metadata.dll
+SHA-256-Digest: cDGFU4638zBKmtS5GSR2ib8fb/a5ZWKd9WgFNPIxcbg=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.Primitives.dl
+ l
+SHA-256-Digest: +vFVt/7DK8QDAN0ADAiS7U9ebSxOLouyk7Ul+3eyPDk=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.TypeExtension
+ s.dll
+SHA-256-Digest: 3cxeFqLKv+r/6h54EPuK7dtrDu9cwHNoy5X7w51huTs=
+
+Name: assets/.godot/mono/publish/arm64/System.Reflection.dll
+SHA-256-Digest: vGLCfkElJqMHgYQbGt6deg+krvbu/getYvalmsD3X5o=
+
+Name: assets/.godot/mono/publish/arm64/System.Resources.Reader.dll
+SHA-256-Digest: M5SAkoqIB0McVLvKU1ztj2aRRikJxHIqqZcw7MU3kJg=
+
+Name: assets/.godot/mono/publish/arm64/System.Resources.ResourceManage
+ r.dll
+SHA-256-Digest: qjV9UQQu2jq5YC/OPVqleHd55MX3mlSymf1D/f3IMZ4=
+
+Name: assets/.godot/mono/publish/arm64/System.Resources.Writer.dll
+SHA-256-Digest: ROSELx3ivBQ6H58va2+0Dm2WIxFtKCR02XjgpuTHIQg=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.CompilerServices
+ .Unsafe.dll
+SHA-256-Digest: 3pVFkhr6QQ7wn8r+DLTNyU7lEl9E6GEVjSq2+wWfj6k=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.CompilerServices
+ .VisualC.dll
+SHA-256-Digest: ZLofhkm2IJOjtXaYe8FmhU72eDi9MewH3YM5ko9D0nE=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Extensions.dll
+SHA-256-Digest: DTb1PP3Rq62RyAwUgB6wccO2Nyi2HAI3KYdZOzaJGA4=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Handles.dll
+SHA-256-Digest: wpkn6qVO2Uw1x7VA1VCff8QDxGVsO4OPxFZSZ1Ezhd8=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.InteropServices.
+ JavaScript.dll
+SHA-256-Digest: BOO/QSbXR4jT34v9HYAJ1Xlo0MLx341wn3Abvpj4LCM=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.InteropServices.
+ RuntimeInformation.dll
+SHA-256-Digest: Q0HLH8YFxqiTxMyg6gmaCqLReKfyNROXXD/swFgMpIo=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.InteropServices.
+ dll
+SHA-256-Digest: yU1omL6RAPG7Qxe8pYtnP4X79qPoU9WOaSEzqT1k+mc=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Intrinsics.dll
+SHA-256-Digest: +XiBspnIYn5BN6WV20aS+HHVyR7e6UPN/0dilDFwnHQ=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Loader.dll
+SHA-256-Digest: yMz/4iDQBQSbTExZDclxfcILH9YyYiThtTcNkMytNKI=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Numerics.dll
+SHA-256-Digest: x0zJD5RzPwyBXq4XIn42YwrxD/8Zv902VUP9pv4gHIo=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Serialization.Fo
+ rmatters.dll
+SHA-256-Digest: BwpwTVW66AnPypct/QOZ3GBFikQUyT8+FIq0HnlsNn0=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Serialization.Js
+ on.dll
+SHA-256-Digest: E4oo5bdyBWbT2TN2ET86DRujYYOYaRqUoJzTpNTD4rw=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Serialization.Pr
+ imitives.dll
+SHA-256-Digest: sDOY49uOQG7n1AurgE/qqz38pccP0hSMll4wN7TjYOA=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Serialization.Xm
+ l.dll
+SHA-256-Digest: Z9mczx1xVfvzD3MRdpAkK+UPxhPvXqotlpUt/mDdSsM=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.Serialization.dl
+ l
+SHA-256-Digest: clrSR7foVZAmMW4BABf5wlXOBp3m4saz2badeXgDQrY=
+
+Name: assets/.godot/mono/publish/arm64/System.Runtime.dll
+SHA-256-Digest: ePTwj/CrPpKXiiDE88SNzh3OYpxZCgDhyvWXGBaZBCs=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.AccessControl.d
+ ll
+SHA-256-Digest: oVmO3Jx6eWzmLGJuDwznAWFnUTYEwIiK1R4wyXuSzeI=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Claims.dll
+SHA-256-Digest: 9UJuL9oUiHCMXEzzCjfCPIZoHkfbbptdcdK1d6fmNhw=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.Al
+ gorithms.dll
+SHA-256-Digest: 67LIKEPLbFZk+9CZNmSwSudOZnfNTOeA3QUEMO4jlko=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.Cn
+ g.dll
+SHA-256-Digest: NbZjmJap0pSjDmQXgytfYGs6GaFwY2aQwoyeMHzRsR4=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.Cs
+ p.dll
+SHA-256-Digest: D/KH1CHpQBhzAhdgmpl85S8KQfHSf4rY8UnQFpZdz1Y=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.En
+ coding.dll
+SHA-256-Digest: yUFSxrB2N+1Ng+BbOrBVMEwLC/YO2QIJ0xgEEtkH+oo=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.Op
+ enSsl.dll
+SHA-256-Digest: 19KNPUbSbqwjKCknxvL+/60IKiExymOwNH/OD7LNT18=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.Pr
+ imitives.dll
+SHA-256-Digest: UIA6pGqmPwnFcP+Sct+rwbAeKVyV+aiAcZv45JLD1zE=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.X5
+ 09Certificates.dll
+SHA-256-Digest: 7frpXVzjMnAiEz4cimUimhblFbKwcSNRZpEAaahYptU=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Cryptography.dl
+ l
+SHA-256-Digest: MdSmNyExbQRVEM/26i8qpNfvuZV0tP0m+cpDnfmEznI=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Principal.Windo
+ ws.dll
+SHA-256-Digest: iqVu+GsbRwlX3Qr18LeSo5qK5bNiZeDrlcIh7LOC79s=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.Principal.dll
+SHA-256-Digest: MF+b70Nwn4mL4ZiKsHNlUztN0CTqyV4SN8FKAaNxj4o=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.SecureString.dl
+ l
+SHA-256-Digest: t+hyry2O00G/vzMK+Qrs19+mLB+zNkz/sUajK/UCmx4=
+
+Name: assets/.godot/mono/publish/arm64/System.Security.dll
+SHA-256-Digest: gGJewlOf286MXaBMfe5K8rGAkR8M1zDyAuOqQY1gX60=
+
+Name: assets/.godot/mono/publish/arm64/System.ServiceModel.Web.dll
+SHA-256-Digest: vRTTpSkj1zwKxWmu78c6Uo7uDRujV/NIQwJeOUXPjHY=
+
+Name: assets/.godot/mono/publish/arm64/System.ServiceProcess.dll
+SHA-256-Digest: EAbTFaXwmdpWwGfvR5l4VByXimnFED49JRgKqtyK8n8=
+
+Name: assets/.godot/mono/publish/arm64/System.Text.Encoding.CodePages.
+ dll
+SHA-256-Digest: qO1Oql8nH0M/yZ0NtRIod+cXEgX4jrp/K9bqPd0E6PI=
+
+Name: assets/.godot/mono/publish/arm64/System.Text.Encoding.Extensions
+ .dll
+SHA-256-Digest: Lqp8ht5YKjBGuMGuRisu0VmBGay0tdmdsr8wAL2olm8=
+
+Name: assets/.godot/mono/publish/arm64/System.Text.Encoding.dll
+SHA-256-Digest: aA5/wbYpE9VJKOrWHGia2rUfmTr3oyzYaa7szwxFGDE=
+
+Name: assets/.godot/mono/publish/arm64/System.Text.Encodings.Web.dll
+SHA-256-Digest: aW2dpC5xyLt/fQ915ygjV6CDFYKfpyr6Evop+HUPsGw=
+
+Name: assets/.godot/mono/publish/arm64/System.Text.Json.dll
+SHA-256-Digest: Lr94xTMzSxG2F6d6dk3BcFDc3IUItgdhQ87j30Efudo=
+
+Name: assets/.godot/mono/publish/arm64/System.Text.RegularExpressions.
+ dll
+SHA-256-Digest: tPkI/tR/au6Ie8QMxmgoC9KJW8mPwQXmmbIn6+k16t4=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Channels.dll
+SHA-256-Digest: rKEs1u7mhfNHYg8Dl/1xshlMyETnYt95WXT1i3hZz6Y=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Overlapped.dll
+SHA-256-Digest: 221vlUB64DIayXJ4fiSqysicSDXzeYiMhLV9atL9mGY=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Tasks.Dataflow
+ .dll
+SHA-256-Digest: e/W4IA9irfGLp8ENCvNYqgrhu/VSvGTsM78i+Oo5oGI=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Tasks.Extensio
+ ns.dll
+SHA-256-Digest: BfJUAudaYrpc8hv6kQnLk9gCSwlNNSf2kt6hZcB3PYU=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Tasks.Parallel
+ .dll
+SHA-256-Digest: k1HG+PJ95B1KHScUC55ZMoTHIYd3Y/nc9KY/8FPAqLw=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Tasks.dll
+SHA-256-Digest: KO0whGtVaWWBonQbo2pZwAwMd6nwQiG2a25KbYnIEXc=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Thread.dll
+SHA-256-Digest: B5dMapsNV7M2WieBpFRrVpxTKHNjFPY93v7o8uod3gI=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.ThreadPool.dll
+SHA-256-Digest: olsJzggZKwOnvkqz1XknvTgWYN00q4m/nANs26ZsmGk=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.Timer.dll
+SHA-256-Digest: EFFQl6+g77z66OzV21VK1b0A0B0T9Goow4p2XAmp3cM=
+
+Name: assets/.godot/mono/publish/arm64/System.Threading.dll
+SHA-256-Digest: Ki+yMenizlMZ6W+DvxrjRyqZqHLdBoVCjTnyFXUMnsQ=
+
+Name: assets/.godot/mono/publish/arm64/System.Transactions.Local.dll
+SHA-256-Digest: pgXjbPod9/f17PqZe28LzVE8ZCR68veh8609v8vC/js=
+
+Name: assets/.godot/mono/publish/arm64/System.Transactions.dll
+SHA-256-Digest: wID4y/MXzfx+2aiAd3cdaYgLehiLL3SJrYFzcpJbB8A=
+
+Name: assets/.godot/mono/publish/arm64/System.ValueTuple.dll
+SHA-256-Digest: cXAj9yeAcOUpA+jFVKCixcqY+yCuzxbvq6dP41JrMMU=
+
+Name: assets/.godot/mono/publish/arm64/System.Web.HttpUtility.dll
+SHA-256-Digest: sNFpB8z7/OU8d0PERWthvOM6Xe4Yt6CXdHzsV7YpBgA=
+
+Name: assets/.godot/mono/publish/arm64/System.Web.dll
+SHA-256-Digest: 1xhLD6+f9W+7uEJKAL2UogkeYd9EqFO37S2UBw656aQ=
+
+Name: assets/.godot/mono/publish/arm64/System.Windows.dll
+SHA-256-Digest: e1Sb0m9fCt4tJkSLkCPbrPMTh/g2qTINpCjvFDcmNLA=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.Linq.dll
+SHA-256-Digest: K/XDPiEpeQ5D6glr0Hk0pw3PTGfJzQVShaCzswF18z8=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.ReaderWriter.dll
+SHA-256-Digest: CAL0IjK+prn10D16U5lB3ZLljjudL7VHS1BrbhmyOiQ=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.Serialization.dll
+SHA-256-Digest: CxXuMFxwPYtmo7phCoieKodXrwTuUWMZ1kk1F619BEw=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.XDocument.dll
+SHA-256-Digest: rEKngGWFercXbWZddmvnMDrzOjeeno5A+BGddzGNWvk=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.XPath.XDocument.dll
+SHA-256-Digest: 7Nw7ydK3y63HcF8D76MOpZqFG2EmFHMy68LIFNK7QTc=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.XPath.dll
+SHA-256-Digest: ot7SyJUCwSAt9X5VZF5db3rXPTaofD3CgU56XMCohqs=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.XmlDocument.dll
+SHA-256-Digest: icUzHWVPDHbEpWWrnJ4Xv+7kO2928LuyNjo83YUW9sU=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.XmlSerializer.dll
+SHA-256-Digest: w4hLU/kJanvGqon3Wjwm6U6cGSsGPPDvTiAuiWklfgY=
+
+Name: assets/.godot/mono/publish/arm64/System.Xml.dll
+SHA-256-Digest: BGimLu5GyArCpsBwFgvTInZAgXztbo6iBpa2EY+XI+c=
+
+Name: assets/.godot/mono/publish/arm64/System.dll
+SHA-256-Digest: 7llwF6rwqj7okcH+SUQEA3e+goJj5uH07ouBsz4bU2A=
+
+Name: assets/.godot/mono/publish/arm64/WindowsBase.dll
+SHA-256-Digest: FQsPFMEuIWW3lh7tjiPCVXr+YDyouh6heRXWrhsvSyI=
+
+Name: assets/.godot/mono/publish/arm64/libSystem.Security.Cryptography
+ .Native.Android.jar
+SHA-256-Digest: F17TGIIlQYqsOm2ZIZpMyFJfX78CEXXkZkAre8Hcx7s=
+
+Name: assets/.godot/mono/publish/arm64/mscorlib.dll
+SHA-256-Digest: zsRNUEn0MJCndUE+Zfr5OMDjY2BFC/Wgxr9kVrOO4f4=
+
+Name: assets/.godot/mono/publish/arm64/netstandard.dll
+SHA-256-Digest: 6YQAA8ykTA/i3q+0yFZSdxXMlhLoutV8d5iiZ3+dcwQ=
+
+Name: assets/.godot/mono/publish/x86_64/.dotnet-publish-manifest
+SHA-256-Digest: I3e157/mliEbh6I5XstgrVKCjWf9YWtLbtLXIv+/1Hs=
+
+Name: assets/.godot/mono/publish/x86_64/GodotSharp.dll
+SHA-256-Digest: wJtKG+ai1W/71Jku5uXvDPQG1JuZYg2lxGLaJhx/eH4=
+
+Name: assets/.godot/mono/publish/x86_64/Microsoft.CSharp.dll
+SHA-256-Digest: 8Yycw4HYLOiwEVX/C40F27pmL0z3NRApUFTvtTrgqcs=
+
+Name: assets/.godot/mono/publish/x86_64/Microsoft.VisualBasic.Core.dll
+SHA-256-Digest: Bzt83UVoC4MnDVs+Yq7cEE4TOjwusDRgNbmU5/45O2s=
+
+Name: assets/.godot/mono/publish/x86_64/Microsoft.VisualBasic.dll
+SHA-256-Digest: PTP8REKZkykLjNSiHMQ1OE/sfIr8984ZDJtW5HgThuY=
+
+Name: assets/.godot/mono/publish/x86_64/Microsoft.Win32.Primitives.dll
+SHA-256-Digest: VPkWd3LJAIXms6gAwPQM/qNLEjWY9yqSyMHCcvv+44Q=
+
+Name: assets/.godot/mono/publish/x86_64/Microsoft.Win32.Registry.dll
+SHA-256-Digest: KbcNdB/TXPypPGMySfx5RJUBC5r3UUkNOjZDofm7j3w=
+
+Name: assets/.godot/mono/publish/x86_64/SaltCrown.deps.json
+SHA-256-Digest: U3JqENFR027qBiJUcy8ZvOhA+DDmpA0iaQATj4m7rQY=
+
+Name: assets/.godot/mono/publish/x86_64/SaltCrown.dll
+SHA-256-Digest: 2Ch2r2qaGW3pTNpvtz5gRjeXKshGkTacu5rlM74+qjo=
+
+Name: assets/.godot/mono/publish/x86_64/SaltCrown.runtimeconfig.json
+SHA-256-Digest: edo8BKc/xktYf0q9BTEKkh5nkBYmZGEgWX8h+h2NWwo=
+
+Name: assets/.godot/mono/publish/x86_64/System.AppContext.dll
+SHA-256-Digest: 9zJWva1Qed/lr2xp2LN1OY2q4D3ueg4V0Xxbe4vFSDk=
+
+Name: assets/.godot/mono/publish/x86_64/System.Buffers.dll
+SHA-256-Digest: ueZaS/VCV3czdhIusxxMZhlCfloDO0SeBEuf6rK8YKw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Collections.Concurrent.
+ dll
+SHA-256-Digest: aXMz9IQ6Y3UlEPZrGy60XyTon34P/9CUOzoncxv6pgo=
+
+Name: assets/.godot/mono/publish/x86_64/System.Collections.Immutable.d
+ ll
+SHA-256-Digest: Tp63G2KSqoFAgLHZHSloBBDaM7y+RZHbRIaufa66aAY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Collections.NonGeneric.
+ dll
+SHA-256-Digest: q1SNvtvzFraVEqtVL6M7sR+4fz4cPcrI3tJKYvM78Z4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Collections.Specialized
+ .dll
+SHA-256-Digest: 79loR//XsKH2j/NcqkFE2wAV7PkJ9jxf/YgmnQMYdRE=
+
+Name: assets/.godot/mono/publish/x86_64/System.Collections.dll
+SHA-256-Digest: 2U6RmOLWy/TCumSlmN/HxRLFmRJOo+HnBMyfbj0QU6U=
+
+Name: assets/.godot/mono/publish/x86_64/System.ComponentModel.Annotati
+ ons.dll
+SHA-256-Digest: XxWi3MHb8X0TnulMeE32Gx7mgdf//Y6z5XdPG5zVh8s=
+
+Name: assets/.godot/mono/publish/x86_64/System.ComponentModel.DataAnno
+ tations.dll
+SHA-256-Digest: VxTiKy1rfewsOdjZukN4N8WPxxY255riu9doJ2rVcGA=
+
+Name: assets/.godot/mono/publish/x86_64/System.ComponentModel.EventBas
+ edAsync.dll
+SHA-256-Digest: t1ixU9eNdZRLzUqk7OKqQLlsu7MBJzAwZRoitsLlqDA=
+
+Name: assets/.godot/mono/publish/x86_64/System.ComponentModel.Primitiv
+ es.dll
+SHA-256-Digest: 0wF3hQXdnB/Zk6spdpxd1c85LRbDnvTXJHeSOT+/nD4=
+
+Name: assets/.godot/mono/publish/x86_64/System.ComponentModel.TypeConv
+ erter.dll
+SHA-256-Digest: SeLnE5BSqpuRIKWyN6Fo0j+jtqTcz0SkSN6bwXqnh+0=
+
+Name: assets/.godot/mono/publish/x86_64/System.ComponentModel.dll
+SHA-256-Digest: mQzgn3alm+B5eAQ5MKwnB0ADq+oQGRR7U+WYBkFC13Y=
+
+Name: assets/.godot/mono/publish/x86_64/System.Configuration.dll
+SHA-256-Digest: JWBVE302MuEk+mUf1IWYNBKc+ZeRtWo8QYCWVRCIcPQ=
+
+Name: assets/.godot/mono/publish/x86_64/System.Console.dll
+SHA-256-Digest: 4DIRScYluRa/d4zpGpOsUONnJ+XFnisdrspWEn9Ui2s=
+
+Name: assets/.godot/mono/publish/x86_64/System.Core.dll
+SHA-256-Digest: ko2XfF4leVYPQkkNK8um1xgJPARQMjsSFaEEikEXTkI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Data.Common.dll
+SHA-256-Digest: 7QZ+cu+GJXfbqNKBab13KpZ0p/nFlM3587ioLTUo7q8=
+
+Name: assets/.godot/mono/publish/x86_64/System.Data.DataSetExtensions.
+ dll
+SHA-256-Digest: UEqCudjuqHtCRodNVHlsEoAjxJ0zK6xwcyVKqmEGg+c=
+
+Name: assets/.godot/mono/publish/x86_64/System.Data.dll
+SHA-256-Digest: tSKLWmODAkF1+e3r3xIodnXMr5c5W6C11R5LgqYe0Jc=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.Contracts.d
+ ll
+SHA-256-Digest: XAFjMKI6b/1l40FHulfzquo7b8Lq2PWN4gqnp8DHnho=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.Debug.dll
+SHA-256-Digest: q8lUav0GZXiReD8K9P/VUlQM8gZDigDArxvYv5NmPl0=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.DiagnosticS
+ ource.dll
+SHA-256-Digest: gd0aGSW/RSMCm1HCI1u0B07ggStnf4SJzE3nMTbSlaw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.FileVersion
+ Info.dll
+SHA-256-Digest: 7u83IVeINT6Lriuti7wetytFFw9Jd4WTy2sgeoVrIRU=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.Process.dll
+SHA-256-Digest: p9Qv9deNUPf5qrIibXfNb4uhbqPvF2W/oCz5zyL8C/U=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.StackTrace.
+ dll
+SHA-256-Digest: X49HKhtwO5kIhkKGOCHD3bsD73QgSPkJppKVrsWCj3w=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.TextWriterT
+ raceListener.dll
+SHA-256-Digest: H2Gtc3lfPf8ayIuoSUNwscVzgGLCd2/a3N5ceTKXugU=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.Tools.dll
+SHA-256-Digest: gz7yUUF50Xguv3bJ87G0OaT/Wta9VGuhOYPoNfaHeaw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.TraceSource
+ .dll
+SHA-256-Digest: 2nlPKiZik9K87kXNwge+wndWHMMNgJnBWT1y5/P8Kgk=
+
+Name: assets/.godot/mono/publish/x86_64/System.Diagnostics.Tracing.dll
+SHA-256-Digest: 5p6NBRLgCzmx2a2PaRJ9q+x56cvy579G8kKh16dkQ8c=
+
+Name: assets/.godot/mono/publish/x86_64/System.Drawing.Primitives.dll
+SHA-256-Digest: iS6Wpmt1tELmxmPhWXaxmWEzzfrtAMmHYTp51lDgYgs=
+
+Name: assets/.godot/mono/publish/x86_64/System.Drawing.dll
+SHA-256-Digest: soKB9slTrFJPb38hwSBW5V67zuKtK4uaBHa5HVlOpEY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Dynamic.Runtime.dll
+SHA-256-Digest: Mrn4YH3l1eFMbHGyfWa/Bfg/2+9gaK5FLy94KB35Ibo=
+
+Name: assets/.godot/mono/publish/x86_64/System.Formats.Asn1.dll
+SHA-256-Digest: PJOoDuZgMC91vOSoqHLE8IIkEo90+QWEPPFpq5x19A4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Formats.Tar.dll
+SHA-256-Digest: an9SKvm7Gyrh5ukAnd4VVPx2+/3UtDCAZQm9kIFKq6w=
+
+Name: assets/.godot/mono/publish/x86_64/System.Globalization.Calendars
+ .dll
+SHA-256-Digest: iC+QdQ9xHzY7HUI6Q2/wdZ+IolLjS+Z0tfO+4HAmHCw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Globalization.Extension
+ s.dll
+SHA-256-Digest: jJWg5Y6EqikiOUXns6/dvcs5w2X8lbeGw1C7UmTaB2I=
+
+Name: assets/.godot/mono/publish/x86_64/System.Globalization.dll
+SHA-256-Digest: 1XALvsRosxJeV880TLzzDMwxcSQs3fdINMhj0slJgyQ=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.Compression.Brotli.d
+ ll
+SHA-256-Digest: R7YcPI+55GP/uPUwbNy3xTAEdMsxcE6YHieI5aRU7CI=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.Compression.FileSyst
+ em.dll
+SHA-256-Digest: IspXu84sERvLkYTWEBN9qcLDiwn9RkJyvnhtEsb7Os4=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.Compression.ZipFile.
+ dll
+SHA-256-Digest: 5o6gQTTe0sNVRdF42hSjfx59qs+MmziVCFSG+c0Lwbo=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.Compression.dll
+SHA-256-Digest: tFyIBTUqWk/snYJ8LXx2S9hU20U7ILrXOBP59djiH9s=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.FileSystem.AccessCon
+ trol.dll
+SHA-256-Digest: m+SO+DsWFhuH3QHHZxHDJX95nGiiibDExVStsZocyKg=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.FileSystem.DriveInfo
+ .dll
+SHA-256-Digest: l5CwBNbCFxHuWEXCvNX3uANB63lEGrF41wl4o4091A4=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.FileSystem.Primitive
+ s.dll
+SHA-256-Digest: 6+2YW2348pcp6uAVe4ZwwcRqZTT3iFqQzRTvhR8cLj8=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.FileSystem.Watcher.d
+ ll
+SHA-256-Digest: dzlaZTY6goAwwAYnjSreLzAm1OyyXtYxZqskNMfx0Tc=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.FileSystem.dll
+SHA-256-Digest: 7nuBNDTAl2+pPMdNl68wxPVx0KsUbTMK70zAtLUJ0Ts=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.IsolatedStorage.dll
+SHA-256-Digest: iojRoA6iuqDmN7yCG1zbGtsjwMZrqm+Rt2ArfnNwOyo=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.MemoryMappedFiles.dl
+ l
+SHA-256-Digest: 4x62Xd/CSO4jZ3kG5pEyV6WLRte/IuFFAwV576qXYQI=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.Pipelines.dll
+SHA-256-Digest: mPY4G273g1pAGN1aE9xOcKABEZj/LrvVx1mJ+nOLGCA=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.Pipes.AccessControl.
+ dll
+SHA-256-Digest: JoBcVsjoeR0MD3d8ROAqs4ASOPnCaiwI0XYYQp2N5YE=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.Pipes.dll
+SHA-256-Digest: +UOfBnppqYq+kcUJFEIGjBkGZ7wlrnsYISiUaMja8Pg=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.UnmanagedMemoryStrea
+ m.dll
+SHA-256-Digest: y8A9y1NC4efDDvGviQSl70TbNIR+58Xddtg2Vye7ta0=
+
+Name: assets/.godot/mono/publish/x86_64/System.IO.dll
+SHA-256-Digest: AIy1vp/7EeM32rVLFDQIjWWKAubHJOKPu7uzET/jZHE=
+
+Name: assets/.godot/mono/publish/x86_64/System.Linq.Expressions.dll
+SHA-256-Digest: BTEqCGNxMEpjlpvHcD9vKojgOHjJkpMUzUUE2CGwjBw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Linq.Parallel.dll
+SHA-256-Digest: l9ENAWP4Fd+l64xFtxZ/L52+tQe40dLDsik2fEq29Mk=
+
+Name: assets/.godot/mono/publish/x86_64/System.Linq.Queryable.dll
+SHA-256-Digest: UHpdhs58UYt/x8DAgO7CtiDFHQB0viRsMR1Jocqjqkc=
+
+Name: assets/.godot/mono/publish/x86_64/System.Linq.dll
+SHA-256-Digest: +FNK8s5d8654PIgEbAuXqzGTuKnkPsmFbTz85iypLdU=
+
+Name: assets/.godot/mono/publish/x86_64/System.Memory.dll
+SHA-256-Digest: GLgYLc1A1t/5dWAB5SIYLMIU2c0QueFcIccsTsQghaY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Http.Json.dll
+SHA-256-Digest: WpMscHIcwjhO8hkmFUPGo2New8LcUwBzH126vkspVGw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Http.dll
+SHA-256-Digest: 2hlM7PqcGMZhX2EBiTiG4OchFJMQznY7W1DuNEoJ5Wc=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.HttpListener.dll
+SHA-256-Digest: n4C9gjf+AD7Pq4ebEVENOJ2L91yGMf5nYedChIPTBF0=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Mail.dll
+SHA-256-Digest: zBBQtVnwq5M5M6OY+Zr6cRghhWnYMnZbjiXdJ3sTFv8=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.NameResolution.dll
+SHA-256-Digest: dtyn0znqwl+0rmL2AqAPY7CLPBZMwsQea2z4RLj7Uk4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.NetworkInformation.
+ dll
+SHA-256-Digest: 2kx6OcZe6yW/eXmZM5T3y2Cdv+hZfmvYZHy4DuCuYho=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Ping.dll
+SHA-256-Digest: ZOC8r4mCUj01OuLc19iyQtT0DsRDUjBJ406C3sfweho=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Primitives.dll
+SHA-256-Digest: Zn9u2k438nTHE9TpyUDSxRAj8aEZ0dEtiGUKq8H56UY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Quic.dll
+SHA-256-Digest: 9n7CxdwayMPPfkIJXubfJQr5cmLB3WMCSTU3jT8lprY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Requests.dll
+SHA-256-Digest: ax651i9Qwc4Pzv3bCv2BMD7Ct5BfLdETGWO15I3ZdNw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Security.dll
+SHA-256-Digest: g/OFUbnaDUzeEira3JwV35IUw8m6cCIqzVLdUy0FRGI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.ServicePoint.dll
+SHA-256-Digest: siq1+OBlGJ8fts9bsHl++a0BH1648mSSAg7lNTT3FcA=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.Sockets.dll
+SHA-256-Digest: a/AJRK2Ds36GWkjAUBgW9nt5hWJS2Ji5Xh2bzSILkjw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.WebClient.dll
+SHA-256-Digest: cV1g3vwRnh+ku6IDQA0j/8TN7M5tmNX1SIvc6o8yJII=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.WebHeaderCollection
+ .dll
+SHA-256-Digest: 1rNqZ5LJbhRYBRCZKch+PrYp41j/gOKAzzd/Uk0h+w8=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.WebProxy.dll
+SHA-256-Digest: BoAcbfJ9vGs9ZQarEBs0ZK+iAmIFHKHx1Cg8VP8tNUM=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.WebSockets.Client.d
+ ll
+SHA-256-Digest: nonwmH5XdF5T+i1X47VeaLFFlGYh6i/PgWAZjss63po=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.WebSockets.dll
+SHA-256-Digest: tDyzGw3O8SR14WqL0f7QSBXuEQqPachb6O6xa5WODDw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Net.dll
+SHA-256-Digest: I7Qf4x3lWKRHj1XBVqT7zdCBMdB+CkLcb4BaEyj+jog=
+
+Name: assets/.godot/mono/publish/x86_64/System.Numerics.Vectors.dll
+SHA-256-Digest: Bd+C5MG1FE5AY+UYyaQCmj0isz5Fa8B6CC7sst/Stmg=
+
+Name: assets/.godot/mono/publish/x86_64/System.Numerics.dll
+SHA-256-Digest: iaVdokNBeu8cFt282wa9mCrkWFBTWNiiKuc0PlCOSaI=
+
+Name: assets/.godot/mono/publish/x86_64/System.ObjectModel.dll
+SHA-256-Digest: BDyp7PvyGoBQf6t0MNBXl18lxkZNzSgaN+lM5Be3EVk=
+
+Name: assets/.godot/mono/publish/x86_64/System.Private.CoreLib.dll
+SHA-256-Digest: tA9O/dqP6YjpvxKh2Gia+sQ/BWXC3ssGpvxeU6FdvRA=
+
+Name: assets/.godot/mono/publish/x86_64/System.Private.DataContractSer
+ ialization.dll
+SHA-256-Digest: mAgjBne5t52vt1251v96R4zAePvYFKmuGE4Bk3Yc+ZE=
+
+Name: assets/.godot/mono/publish/x86_64/System.Private.Uri.dll
+SHA-256-Digest: /t6WPVtJU1e6NDhxnqVMdFmtz7s1FhL5FDBZwRihjko=
+
+Name: assets/.godot/mono/publish/x86_64/System.Private.Xml.Linq.dll
+SHA-256-Digest: YiDoThRQJoEDrw8rDwHrwfTmEVN2mDNe46lqiHoZpaA=
+
+Name: assets/.godot/mono/publish/x86_64/System.Private.Xml.dll
+SHA-256-Digest: 1L2qKkzG+YIt1GxO68T/MUQbBRjNWEf3rhPyBdi0I2M=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.DispatchProx
+ y.dll
+SHA-256-Digest: BBhvS6t+8FTFmPLC6jWzkucQl/HCZz3BiCPrNcyI+HY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.Emit.ILGener
+ ation.dll
+SHA-256-Digest: +A1bXT0t5kdY991RTevPazB0edXBc1SDzWzcFElpOPY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.Emit.Lightwe
+ ight.dll
+SHA-256-Digest: zfHUOiiEFmyoaBpJJRTn1vECCNAIGbcj9cpZQIeyrSs=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.Emit.dll
+SHA-256-Digest: n7PdQrOTx69SVm9uogPJnJz3DsNmGN7bG3m6tbVHX/U=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.Extensions.d
+ ll
+SHA-256-Digest: WU/VOBJX+bPV3PlfRJNHg0ReOsyGe5uHn8jAmAd+UpY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.Metadata.dll
+SHA-256-Digest: cDGFU4638zBKmtS5GSR2ib8fb/a5ZWKd9WgFNPIxcbg=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.Primitives.d
+ ll
+SHA-256-Digest: +vFVt/7DK8QDAN0ADAiS7U9ebSxOLouyk7Ul+3eyPDk=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.TypeExtensio
+ ns.dll
+SHA-256-Digest: 3cxeFqLKv+r/6h54EPuK7dtrDu9cwHNoy5X7w51huTs=
+
+Name: assets/.godot/mono/publish/x86_64/System.Reflection.dll
+SHA-256-Digest: vGLCfkElJqMHgYQbGt6deg+krvbu/getYvalmsD3X5o=
+
+Name: assets/.godot/mono/publish/x86_64/System.Resources.Reader.dll
+SHA-256-Digest: M5SAkoqIB0McVLvKU1ztj2aRRikJxHIqqZcw7MU3kJg=
+
+Name: assets/.godot/mono/publish/x86_64/System.Resources.ResourceManag
+ er.dll
+SHA-256-Digest: qjV9UQQu2jq5YC/OPVqleHd55MX3mlSymf1D/f3IMZ4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Resources.Writer.dll
+SHA-256-Digest: ROSELx3ivBQ6H58va2+0Dm2WIxFtKCR02XjgpuTHIQg=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.CompilerService
+ s.Unsafe.dll
+SHA-256-Digest: 3pVFkhr6QQ7wn8r+DLTNyU7lEl9E6GEVjSq2+wWfj6k=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.CompilerService
+ s.VisualC.dll
+SHA-256-Digest: ZLofhkm2IJOjtXaYe8FmhU72eDi9MewH3YM5ko9D0nE=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Extensions.dll
+SHA-256-Digest: DTb1PP3Rq62RyAwUgB6wccO2Nyi2HAI3KYdZOzaJGA4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Handles.dll
+SHA-256-Digest: wpkn6qVO2Uw1x7VA1VCff8QDxGVsO4OPxFZSZ1Ezhd8=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.InteropServices
+ .JavaScript.dll
+SHA-256-Digest: BOO/QSbXR4jT34v9HYAJ1Xlo0MLx341wn3Abvpj4LCM=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.InteropServices
+ .RuntimeInformation.dll
+SHA-256-Digest: Q0HLH8YFxqiTxMyg6gmaCqLReKfyNROXXD/swFgMpIo=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.InteropServices
+ .dll
+SHA-256-Digest: yU1omL6RAPG7Qxe8pYtnP4X79qPoU9WOaSEzqT1k+mc=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Intrinsics.dll
+SHA-256-Digest: +XiBspnIYn5BN6WV20aS+HHVyR7e6UPN/0dilDFwnHQ=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Loader.dll
+SHA-256-Digest: yMz/4iDQBQSbTExZDclxfcILH9YyYiThtTcNkMytNKI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Numerics.dll
+SHA-256-Digest: x0zJD5RzPwyBXq4XIn42YwrxD/8Zv902VUP9pv4gHIo=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Serialization.F
+ ormatters.dll
+SHA-256-Digest: BwpwTVW66AnPypct/QOZ3GBFikQUyT8+FIq0HnlsNn0=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Serialization.J
+ son.dll
+SHA-256-Digest: E4oo5bdyBWbT2TN2ET86DRujYYOYaRqUoJzTpNTD4rw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Serialization.P
+ rimitives.dll
+SHA-256-Digest: sDOY49uOQG7n1AurgE/qqz38pccP0hSMll4wN7TjYOA=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Serialization.X
+ ml.dll
+SHA-256-Digest: Z9mczx1xVfvzD3MRdpAkK+UPxhPvXqotlpUt/mDdSsM=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.Serialization.d
+ ll
+SHA-256-Digest: clrSR7foVZAmMW4BABf5wlXOBp3m4saz2badeXgDQrY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Runtime.dll
+SHA-256-Digest: ePTwj/CrPpKXiiDE88SNzh3OYpxZCgDhyvWXGBaZBCs=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.AccessControl.
+ dll
+SHA-256-Digest: oVmO3Jx6eWzmLGJuDwznAWFnUTYEwIiK1R4wyXuSzeI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Claims.dll
+SHA-256-Digest: 9UJuL9oUiHCMXEzzCjfCPIZoHkfbbptdcdK1d6fmNhw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.A
+ lgorithms.dll
+SHA-256-Digest: 67LIKEPLbFZk+9CZNmSwSudOZnfNTOeA3QUEMO4jlko=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.C
+ ng.dll
+SHA-256-Digest: NbZjmJap0pSjDmQXgytfYGs6GaFwY2aQwoyeMHzRsR4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.C
+ sp.dll
+SHA-256-Digest: D/KH1CHpQBhzAhdgmpl85S8KQfHSf4rY8UnQFpZdz1Y=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.E
+ ncoding.dll
+SHA-256-Digest: yUFSxrB2N+1Ng+BbOrBVMEwLC/YO2QIJ0xgEEtkH+oo=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.O
+ penSsl.dll
+SHA-256-Digest: 19KNPUbSbqwjKCknxvL+/60IKiExymOwNH/OD7LNT18=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.P
+ rimitives.dll
+SHA-256-Digest: UIA6pGqmPwnFcP+Sct+rwbAeKVyV+aiAcZv45JLD1zE=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.X
+ 509Certificates.dll
+SHA-256-Digest: 7frpXVzjMnAiEz4cimUimhblFbKwcSNRZpEAaahYptU=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Cryptography.d
+ ll
+SHA-256-Digest: MdSmNyExbQRVEM/26i8qpNfvuZV0tP0m+cpDnfmEznI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Principal.Wind
+ ows.dll
+SHA-256-Digest: iqVu+GsbRwlX3Qr18LeSo5qK5bNiZeDrlcIh7LOC79s=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.Principal.dll
+SHA-256-Digest: MF+b70Nwn4mL4ZiKsHNlUztN0CTqyV4SN8FKAaNxj4o=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.SecureString.d
+ ll
+SHA-256-Digest: t+hyry2O00G/vzMK+Qrs19+mLB+zNkz/sUajK/UCmx4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Security.dll
+SHA-256-Digest: gGJewlOf286MXaBMfe5K8rGAkR8M1zDyAuOqQY1gX60=
+
+Name: assets/.godot/mono/publish/x86_64/System.ServiceModel.Web.dll
+SHA-256-Digest: vRTTpSkj1zwKxWmu78c6Uo7uDRujV/NIQwJeOUXPjHY=
+
+Name: assets/.godot/mono/publish/x86_64/System.ServiceProcess.dll
+SHA-256-Digest: EAbTFaXwmdpWwGfvR5l4VByXimnFED49JRgKqtyK8n8=
+
+Name: assets/.godot/mono/publish/x86_64/System.Text.Encoding.CodePages
+ .dll
+SHA-256-Digest: qO1Oql8nH0M/yZ0NtRIod+cXEgX4jrp/K9bqPd0E6PI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Text.Encoding.Extension
+ s.dll
+SHA-256-Digest: Lqp8ht5YKjBGuMGuRisu0VmBGay0tdmdsr8wAL2olm8=
+
+Name: assets/.godot/mono/publish/x86_64/System.Text.Encoding.dll
+SHA-256-Digest: aA5/wbYpE9VJKOrWHGia2rUfmTr3oyzYaa7szwxFGDE=
+
+Name: assets/.godot/mono/publish/x86_64/System.Text.Encodings.Web.dll
+SHA-256-Digest: aW2dpC5xyLt/fQ915ygjV6CDFYKfpyr6Evop+HUPsGw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Text.Json.dll
+SHA-256-Digest: Lr94xTMzSxG2F6d6dk3BcFDc3IUItgdhQ87j30Efudo=
+
+Name: assets/.godot/mono/publish/x86_64/System.Text.RegularExpressions
+ .dll
+SHA-256-Digest: tPkI/tR/au6Ie8QMxmgoC9KJW8mPwQXmmbIn6+k16t4=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Channels.dll
+SHA-256-Digest: rKEs1u7mhfNHYg8Dl/1xshlMyETnYt95WXT1i3hZz6Y=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Overlapped.dl
+ l
+SHA-256-Digest: 221vlUB64DIayXJ4fiSqysicSDXzeYiMhLV9atL9mGY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Tasks.Dataflo
+ w.dll
+SHA-256-Digest: e/W4IA9irfGLp8ENCvNYqgrhu/VSvGTsM78i+Oo5oGI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Tasks.Extensi
+ ons.dll
+SHA-256-Digest: BfJUAudaYrpc8hv6kQnLk9gCSwlNNSf2kt6hZcB3PYU=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Tasks.Paralle
+ l.dll
+SHA-256-Digest: k1HG+PJ95B1KHScUC55ZMoTHIYd3Y/nc9KY/8FPAqLw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Tasks.dll
+SHA-256-Digest: KO0whGtVaWWBonQbo2pZwAwMd6nwQiG2a25KbYnIEXc=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Thread.dll
+SHA-256-Digest: B5dMapsNV7M2WieBpFRrVpxTKHNjFPY93v7o8uod3gI=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.ThreadPool.dl
+ l
+SHA-256-Digest: olsJzggZKwOnvkqz1XknvTgWYN00q4m/nANs26ZsmGk=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.Timer.dll
+SHA-256-Digest: EFFQl6+g77z66OzV21VK1b0A0B0T9Goow4p2XAmp3cM=
+
+Name: assets/.godot/mono/publish/x86_64/System.Threading.dll
+SHA-256-Digest: Ki+yMenizlMZ6W+DvxrjRyqZqHLdBoVCjTnyFXUMnsQ=
+
+Name: assets/.godot/mono/publish/x86_64/System.Transactions.Local.dll
+SHA-256-Digest: pgXjbPod9/f17PqZe28LzVE8ZCR68veh8609v8vC/js=
+
+Name: assets/.godot/mono/publish/x86_64/System.Transactions.dll
+SHA-256-Digest: wID4y/MXzfx+2aiAd3cdaYgLehiLL3SJrYFzcpJbB8A=
+
+Name: assets/.godot/mono/publish/x86_64/System.ValueTuple.dll
+SHA-256-Digest: cXAj9yeAcOUpA+jFVKCixcqY+yCuzxbvq6dP41JrMMU=
+
+Name: assets/.godot/mono/publish/x86_64/System.Web.HttpUtility.dll
+SHA-256-Digest: sNFpB8z7/OU8d0PERWthvOM6Xe4Yt6CXdHzsV7YpBgA=
+
+Name: assets/.godot/mono/publish/x86_64/System.Web.dll
+SHA-256-Digest: 1xhLD6+f9W+7uEJKAL2UogkeYd9EqFO37S2UBw656aQ=
+
+Name: assets/.godot/mono/publish/x86_64/System.Windows.dll
+SHA-256-Digest: e1Sb0m9fCt4tJkSLkCPbrPMTh/g2qTINpCjvFDcmNLA=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.Linq.dll
+SHA-256-Digest: K/XDPiEpeQ5D6glr0Hk0pw3PTGfJzQVShaCzswF18z8=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.ReaderWriter.dll
+SHA-256-Digest: CAL0IjK+prn10D16U5lB3ZLljjudL7VHS1BrbhmyOiQ=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.Serialization.dll
+SHA-256-Digest: CxXuMFxwPYtmo7phCoieKodXrwTuUWMZ1kk1F619BEw=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.XDocument.dll
+SHA-256-Digest: rEKngGWFercXbWZddmvnMDrzOjeeno5A+BGddzGNWvk=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.XPath.XDocument.dll
+SHA-256-Digest: 7Nw7ydK3y63HcF8D76MOpZqFG2EmFHMy68LIFNK7QTc=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.XPath.dll
+SHA-256-Digest: ot7SyJUCwSAt9X5VZF5db3rXPTaofD3CgU56XMCohqs=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.XmlDocument.dll
+SHA-256-Digest: icUzHWVPDHbEpWWrnJ4Xv+7kO2928LuyNjo83YUW9sU=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.XmlSerializer.dll
+SHA-256-Digest: w4hLU/kJanvGqon3Wjwm6U6cGSsGPPDvTiAuiWklfgY=
+
+Name: assets/.godot/mono/publish/x86_64/System.Xml.dll
+SHA-256-Digest: BGimLu5GyArCpsBwFgvTInZAgXztbo6iBpa2EY+XI+c=
+
+Name: assets/.godot/mono/publish/x86_64/System.dll
+SHA-256-Digest: 7llwF6rwqj7okcH+SUQEA3e+goJj5uH07ouBsz4bU2A=
+
+Name: assets/.godot/mono/publish/x86_64/WindowsBase.dll
+SHA-256-Digest: FQsPFMEuIWW3lh7tjiPCVXr+YDyouh6heRXWrhsvSyI=
+
+Name: assets/.godot/mono/publish/x86_64/mscorlib.dll
+SHA-256-Digest: zsRNUEn0MJCndUE+Zfr5OMDjY2BFC/Wgxr9kVrOO4f4=
+
+Name: assets/.godot/mono/publish/x86_64/netstandard.dll
+SHA-256-Digest: 6YQAA8ykTA/i3q+0yFZSdxXMlhLoutV8d5iiZ3+dcwQ=
+
+Name: assets/.godot/uid_cache.bin
+SHA-256-Digest: Kn4rgiGXBkN6/z5y0YSo5lV+XN6CCJt1eIhFMbXBAJU=
+
+Name: assets/_cl_
+SHA-256-Digest: 0QdN49dqGqaosmNcsrbJhWhwpG/wqZXccez0g/chzW8=
+
+Name: assets/assets.sparsepck
+SHA-256-Digest: XKZX2P3Nz8XZQHASO4whQbU0TbRrztSJ/kNpGhXzYXI=
+
+Name: assets/dexopt/baseline.prof
+SHA-256-Digest: 9GPZHbEKosL2MKZaVBMvYoSeG4+uBYXIxYPX+zM7KqQ=
+
+Name: assets/dexopt/baseline.profm
+SHA-256-Digest: Tb6P01QYSfDBI2hnFYUmo8A6qfgCVhs1qijwpkeGZ4Q=
+
+Name: assets/icon.svg
+SHA-256-Digest: iq/TIvZTQlctdINXvZcGieWVynGxFUtNMTuB4zdaIe8=
+
+Name: assets/icon.svg.import
+SHA-256-Digest: 3iT20QfQc3HZhPBuNW0Vsxi+Bx2xY0Xqy83WkqeimFo=
+
+Name: assets/native/ashvault.gdextension
+SHA-256-Digest: SfI4Cfl5gaD7CzI2Ww2TLvvy+A0wgb1ArLffo7gkpK4=
+
+Name: assets/project.binary
+SHA-256-Digest: ATvXiHnCrnBk1XB6b1/3bqJIg7lP2OG18R8MTs58Pq0=
+
+Name: assets/rubbings/ashvault.dat
+SHA-256-Digest: 4DgTWl1BYiSebQRkIAeCDOq77bC1RGS3P0oru9T2L74=
+
+Name: assets/scenes/Main.tscn.remap
+SHA-256-Digest: p3oOgt5Nua8dVog/cR/9sCpXD/yLuY617k+dmVUIxk8=
+
+Name: assets/scripts/Art/BellVoice.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Art/ElricBody.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Art/Hollow.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Art/Humanoid.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Art/MeshFactory.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Art/Palette.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Bell.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Crownspire.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Director.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Elric.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Hud.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Intro.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/MarchColumn.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Mechanism/SaltCrownSpec.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Mechanism/StrikePlate.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Mechanism/Tolerances.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/Mechanism/WearLattice.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: assets/scripts/ShardSeat.cs
+SHA-256-Digest: AbpHGcgLb+kRsJGnwFEktk7uzpZOCcBY74+YBdrKVGs=
+
+Name: classes.dex
+SHA-256-Digest: gkbaeAGogJsimUVRDWGjNRKyZUtkqStcHckHz5cvxmo=
+
+Name: kotlin-tooling-metadata.json
+SHA-256-Digest: RtZIQwRI7nl9yxkshNWdZ9cZpZzi0a/armY6lnedOKU=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: 9r9o1HmOzlBxkAdypKhxUDFK7TeI4ELZ4wq2CghXshE=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: kdbNQTjoUMEAot7IipZUU7AEK/f29RIC/kse+6OOlsA=
+
+Name: kotlin/concurrent/atomics/atomics.kotlin_builtins
+SHA-256-Digest: 74tQESlopeG+IcnAPWjOanqTmgV7m8XT+rcslUcFYb8=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: mKs6PBj8sjdSjdY/pImBXFg+HWwT3r0qJ6xtdMz4cXs=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: dInGvOwT0Eikzp2fO6+hoRv6CAIb+g4HFml40LxeRQo=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: 0DERpIbaqlA+tsF6pncNr3RKm2aPVKdbQZ0d4964aKA=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: 7PWoQOv1Kf2dH6ghb+vBkbhVlBKhBoVUJm9kvDtvhCg=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: tUn7qiRV2L1Bf0Tj3xry/2gCaTpaoLtqdAhIRntTtpo=
+
+Name: lib/arm64-v8a/libSystem.Globalization.Native.a
+SHA-256-Digest: 0QQbuwXQl+eaDXJZSmHyhqED6CjDfRLmVgSlTbmT3gE=
+
+Name: lib/arm64-v8a/libSystem.Globalization.Native.so
+SHA-256-Digest: fWgCwtaLogFKH21V5CmMz8gQZ78rP1dUUzMXTQxLov0=
+
+Name: lib/arm64-v8a/libSystem.IO.Compression.Native.a
+SHA-256-Digest: jxWLuI3MN2Zwu1n10cXrv/WeMFubZNnctzeMxRnMszY=
+
+Name: lib/arm64-v8a/libSystem.IO.Compression.Native.so
+SHA-256-Digest: qqi+8vFeIHAaYg2a24ZTKafVDa2UuG5jIiLea3bhOEk=
+
+Name: lib/arm64-v8a/libSystem.Native.a
+SHA-256-Digest: w3I0edEq8rJlNlb5IPN0YapvcrhKrwh2lpzUPfxyAzw=
+
+Name: lib/arm64-v8a/libSystem.Native.so
+SHA-256-Digest: sEilkGEZJWVTjLMgyWZbNgVGcXS3FiXPfSIrpK0pjIo=
+
+Name: lib/arm64-v8a/libSystem.Security.Cryptography.Native.Android.a
+SHA-256-Digest: ljEfZ9wyG3+GWNSNaetvP/dCDJZ9fNuH+A7dM2rz10c=
+
+Name: lib/arm64-v8a/libSystem.Security.Cryptography.Native.Android.dex
+SHA-256-Digest: 2UR9to5PCm3bxNZrumLlkMJhjmRukqLBngX3rBIGSCo=
+
+Name: lib/arm64-v8a/libSystem.Security.Cryptography.Native.Android.so
+SHA-256-Digest: xZSr0TuPOxgzOzl0/nPpW3I2Sx5mgESW1QVGXvXfA8U=
+
+Name: lib/arm64-v8a/libashvault.android.template_release.arm64.so
+SHA-256-Digest: LgJqcawWgmhG+iCMRNnD8feTCQjFd3Yy4L+WyPrSqJ0=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA-256-Digest: xML+XLyx+6AAOjH8erKam7Et9swYfsRagGRiVA6D2Ts=
+
+Name: lib/arm64-v8a/libgodot_android.so
+SHA-256-Digest: Zm7hcW1QyuWZmki8l7nmBXbv2FDytbyQnkxmiTKjDm0=
+
+Name: lib/arm64-v8a/libmono-component-debugger-static.a
+SHA-256-Digest: sZCIW13gOo5+iWprgKv+MTVCup+VCUoWUlqhthaQQts=
+
+Name: lib/arm64-v8a/libmono-component-debugger-stub-static.a
+SHA-256-Digest: OkKOL5PZCeZjr8qEXATGgnBkZ7zq0e1LEv4XmXDxDzQ=
+
+Name: lib/arm64-v8a/libmono-component-debugger.so
+SHA-256-Digest: 99tEGji4/Ou5qaafh/J+5WE6Zzr1xzJdqde46v1z4os=
+
+Name: lib/arm64-v8a/libmono-component-diagnostics_tracing-static.a
+SHA-256-Digest: Fsi7J9jVs6SfaE2p55yN/1R4fi3KBCgzZZIRY2tBrkw=
+
+Name: lib/arm64-v8a/libmono-component-diagnostics_tracing-stub-static.
+ a
+SHA-256-Digest: tahLMlTGbGBZwn6znp3ZfLMUxO4ZF3xjeXJxYGjhrxY=
+
+Name: lib/arm64-v8a/libmono-component-diagnostics_tracing.so
+SHA-256-Digest: cz19+XQ6WsMVRULmxQg+6sIvSG7ZTLGFDdr1CR1GdXs=
+
+Name: lib/arm64-v8a/libmono-component-hot_reload-static.a
+SHA-256-Digest: r+PquCxOdDT3K0/bTfHzIacpSs64KIquEf1E2tYO8HQ=
+
+Name: lib/arm64-v8a/libmono-component-hot_reload-stub-static.a
+SHA-256-Digest: 7F+d/w2PDB/vR0uCnWfw5/kQVuLobwnt9GubhfRdfW8=
+
+Name: lib/arm64-v8a/libmono-component-hot_reload.so
+SHA-256-Digest: g/19i2A8DZuIUuWNi41u2s2qAb1l4QNLmF6QJ9um1tg=
+
+Name: lib/arm64-v8a/libmono-component-marshal-ilgen-static.a
+SHA-256-Digest: hH56FsR+6qccAKN2CAklAOFW3dtmsULR2iVW1igArYo=
+
+Name: lib/arm64-v8a/libmono-component-marshal-ilgen-stub-static.a
+SHA-256-Digest: HyIQQYIQIPlQCr5QiQXq+A/0dMGOi8lLtRDYrFF6c8Q=
+
+Name: lib/arm64-v8a/libmono-component-marshal-ilgen.so
+SHA-256-Digest: UZsP9nBm54fJmDgObL99RmZTfT9yntg++FeCzmJSTMg=
+
+Name: lib/arm64-v8a/libmonosgen-2.0.a
+SHA-256-Digest: QFBitP5Rv3hpOyTf4H6R1tZ/tS7negi4Z2xnj3cQT4A=
+
+Name: lib/arm64-v8a/libmonosgen-2.0.so
+SHA-256-Digest: 5RE8RoX10j8g00PpP1E34aKtNKIHYDqFbtR/JiX9neE=
+
+Name: lib/x86_64/libSystem.Globalization.Native.a
+SHA-256-Digest: DxuCtH7HL7hzFEo9CSmU6YOQSqWB3/gA0BkT7XvmftI=
+
+Name: lib/x86_64/libSystem.Globalization.Native.so
+SHA-256-Digest: HLnY8hkQifzteiq95EvLuPnPni6nTj8PrsGbcUOf6OQ=
+
+Name: lib/x86_64/libSystem.IO.Compression.Native.a
+SHA-256-Digest: hkkd2YiVsn8bPIoiUAN1NyPFgERMrRr7VUOdKniJnCM=
+
+Name: lib/x86_64/libSystem.IO.Compression.Native.so
+SHA-256-Digest: BDQbxGuuqdsAKPHVyd40UdB7FhTjgTixTEi1mZTmOZ4=
+
+Name: lib/x86_64/libSystem.Native.a
+SHA-256-Digest: Qaqx4vwHSFCZizaBi/BYqN5B2ZPS3/Oy86CNTKTgw8o=
+
+Name: lib/x86_64/libSystem.Native.so
+SHA-256-Digest: 4uZN1Xkx6X7FQYePKdt3tD8LkQkwY6DYsmnQZfIKIq8=
+
+Name: lib/x86_64/libSystem.Security.Cryptography.Native.Android.a
+SHA-256-Digest: koXRR5AENthMikgigzon6YVlHwGho5nXkzQaRKt/j/k=
+
+Name: lib/x86_64/libSystem.Security.Cryptography.Native.Android.dex
+SHA-256-Digest: 2UR9to5PCm3bxNZrumLlkMJhjmRukqLBngX3rBIGSCo=
+
+Name: lib/x86_64/libSystem.Security.Cryptography.Native.Android.jar
+SHA-256-Digest: mb+80/UWDmGd4+gcuFlyQT59pPs1C7ynzlOyOF70WE0=
+
+Name: lib/x86_64/libSystem.Security.Cryptography.Native.Android.so
+SHA-256-Digest: leqmVb2VXJtDq4+pKrkvgAhjzsxSqnGoNQdPSmTSlng=
+
+Name: lib/x86_64/libashvault.android.template_release.x86_64.so
+SHA-256-Digest: h0XXSyAphNLZEYH77qZrGPgE8pwzXUAX2+xjKeoqEFo=
+
+Name: lib/x86_64/libc++_shared.so
+SHA-256-Digest: aDocfNL2gp/UC/gFc5FmxfzjUjW/YNLE5Klen2WjQu8=
+
+Name: lib/x86_64/libgodot_android.so
+SHA-256-Digest: A69Jd8JeYDNfoCGsRMhB/7jlWXVL12aWJ+v+GQduqVs=
+
+Name: lib/x86_64/libmono-component-debugger-static.a
+SHA-256-Digest: zjhVaPVlLTMIh4hQn0UmzUtQdqCPgWR7jG8/YQ/3Irc=
+
+Name: lib/x86_64/libmono-component-debugger-stub-static.a
+SHA-256-Digest: i0tbBnG6FIuYb6Fb7aIoELW+O4ze4cTB8xRxQad/SkQ=
+
+Name: lib/x86_64/libmono-component-debugger.so
+SHA-256-Digest: qZqE/FcW5vECUhVrNKj8sCp6F8iZizbB3YtvD0wHJRI=
+
+Name: lib/x86_64/libmono-component-diagnostics_tracing-static.a
+SHA-256-Digest: lAeLiiVz1/qHczrEvii3PPKflukqx8VgOAeQlwpvCLw=
+
+Name: lib/x86_64/libmono-component-diagnostics_tracing-stub-static.a
+SHA-256-Digest: TjIVsoo0YiKSAV+rU45sLfsT9uVjttk7scSEsb8SFlM=
+
+Name: lib/x86_64/libmono-component-diagnostics_tracing.so
+SHA-256-Digest: fKaGAy+9Y9dUIKRoEOCl4iXeFMgaCBNxhEeMVm+HbQg=
+
+Name: lib/x86_64/libmono-component-hot_reload-static.a
+SHA-256-Digest: nOR0cinTyThYRJY2TD916q4dWvjbQLcmCWSD0b99En8=
+
+Name: lib/x86_64/libmono-component-hot_reload-stub-static.a
+SHA-256-Digest: dlMrzqKkXoBIxcgoRvZW9Xh67eCQDVp5FtF7zkzhOBo=
+
+Name: lib/x86_64/libmono-component-hot_reload.so
+SHA-256-Digest: n6e6H3XuqHOTCvTHuzqV2nT4GwJMkwPnOGGHyY9SjJo=
+
+Name: lib/x86_64/libmono-component-marshal-ilgen-static.a
+SHA-256-Digest: pjbPHU6AG4ZsIVtizjO4z9O6X8+/e9KxuzYEIKPhiBo=
+
+Name: lib/x86_64/libmono-component-marshal-ilgen-stub-static.a
+SHA-256-Digest: QW8IRkb+tkidClxLISi45NZCuBl0l0rdfELCdbwksZU=
+
+Name: lib/x86_64/libmono-component-marshal-ilgen.so
+SHA-256-Digest: 1fOO0YMPt7sszj7gWuYMLhv3TbZg4VhlE7zHxZFRaS0=
+
+Name: lib/x86_64/libmonosgen-2.0.a
+SHA-256-Digest: RJti38voh6wSXAWNbJUDn4Sh/bIf8e8CY+cp8fpdGaE=
+
+Name: lib/x86_64/libmonosgen-2.0.so
+SHA-256-Digest: Vov7yZb7gwuAagYFv5lAodTd+kcVoXznaMt5HN7S09g=
+
+Name: res/anim-v21/fragment_fast_out_extra_slow_in.xml
+SHA-256-Digest: ZQxUxe/3NAku4JNU/6HYM5MbdwbyeX6AH4JWBMR8LdM=
+
+Name: res/animator/fragment_close_enter.xml
+SHA-256-Digest: aeQNumqVs6U3IbD2tE32BHjNWm/GE2yOtiwPJKmvz74=
+
+Name: res/animator/fragment_close_exit.xml
+SHA-256-Digest: ZPuTCDDV4xiTXutkEr2uo5sK3G5adPC8xy/jW8ZinlE=
+
+Name: res/animator/fragment_fade_enter.xml
+SHA-256-Digest: C1EBP8D16RanJ7dVEsHukgYXi9E0UJt7S+ajl/pNmms=
+
+Name: res/animator/fragment_fade_exit.xml
+SHA-256-Digest: RAwjTKigkYjsVYsTdxyynC2iKJVr+1i9reXBdwOErL4=
+
+Name: res/animator/fragment_open_enter.xml
+SHA-256-Digest: JqrdB7KQB3DjmnMrOPd4pEXPaucSeTSt5VDtNmEjRbY=
+
+Name: res/animator/fragment_open_exit.xml
+SHA-256-Digest: mgu1bj8zZa7rKYF/0KbRtjYLMnUd31JXM2TFTu9hh7k=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: IfC1UoC+ELGHzv+O3vSlpwR2g+bp/PR95BCqODn0EJQ=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: Qq7gsDiD6U315UM0ijl9EwLBuCIYlYcag7gYmfWpZHs=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: DGMox7JCBXCn7DizvrO6yaKdiVrBq3I5MVq6cmZBhZM=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: GLMo2AF+Z31arT29ZrrjVrXKyXjG8GcJOOpkjlHQ62Y=
+
+Name: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: hDDsAD4APz8roveNSP0VDiVAdmflMOguh6fUhBwP1nY=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: L3+9oLpuU+mkfi/A4k4yxEfGE6WAjC1ihdxlHoOgetc=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: 4Xdh7SgO3ZPXFBvVBLcPnp4VqGUiiNnmMzv0zpZO+EQ=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: qGdqF5OsgxD/sSmGIy32bfCS0pwkKu7cK3NVbAENONw=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: mcFNaFW4viltWAF9N1G43IScR7bR2Aq2FP+QdQgORhs=
+
+Name: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: DXc+YsdWQiMTJihGx4flj2fg7ofkXhrplCAC6BbEy54=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA-256-Digest: LGKFO80j4/Xdzlf1Wk9dxmqpJpFAor0d6tvPkHHLRIM=
+
+Name: res/drawable-v23/compat_splash_screen.xml
+SHA-256-Digest: PhdMI6+nmcbJrsuauv+MPYStvbWlZFSa7h9fkpSt9uk=
+
+Name: res/drawable-v23/compat_splash_screen_no_icon_background.xml
+SHA-256-Digest: VmeG6cC5Hmq/YtHZUFztbUzBfyHYbfBh/QVm0vVS8l4=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: PgmvohxFNywDVZjAF8j7QFptZ45suE3IV1gcs7QOSC0=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: IDQyIvn3ndVlw6IkhJTUUucIIKwcQ3Fzw4ut1F+WKv0=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: VZv3g9dlwCM46XlSvcnGaJx/+ZCQuMmBM2kRjaiwgPA=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: 0nr0NRAcpMvsDIQL0waHkYzTnrg6qxSHQghVYjpFmYs=
+
+Name: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: tE7to016Upwv5VcZ6wmPopcHyqkdGN4Gp6d11ua8+XM=
+
+Name: res/drawable/icon_background.xml
+SHA-256-Digest: 3ZjDvx2i/vo5npIP4Lx964urnIVaP6eFfZ5IMrZIwgs=
+
+Name: res/drawable/notification_bg.xml
+SHA-256-Digest: JSVWkp2Sn07YqsByKxRi2G8IfTZY4YbNWX9otTIwRA8=
+
+Name: res/drawable/notification_bg_low.xml
+SHA-256-Digest: IKq3aInx/Em/1eUVOfuyBAZFRqqxBgP/7jfCFYwt6A0=
+
+Name: res/drawable/notification_icon_background.xml
+SHA-256-Digest: hplCGupU4AJU4JVG8YlHZZ81Xq5qEmiyuot/SFQyjxU=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA-256-Digest: Wow110/fK6hm9lUjVLoq+21c51QbneTgE3KSFnXMHmc=
+
+Name: res/drawable/splash_branding_image.webp
+SHA-256-Digest: PqRzIhOzIMsOwYzknH9PQNxURUktcuA4LTy4UKAqOHs=
+
+Name: res/drawable/splash_icon.webp
+SHA-256-Digest: RSRemF+RA5yShdzxg1ob7g9NKwlFVe+x9xlietvfY5A=
+
+Name: res/layout-v21/notification_action.xml
+SHA-256-Digest: fWoq991ztog/mcrrPlhhV+wQ7jqBuwDqMsKYf6RGOlI=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA-256-Digest: L/rhJw6+M4fjiRbCprZZUX1kdSZ6Ct1OKUtE0fF60Uc=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA-256-Digest: et6F0EwjEM7GiClMDRsDuB2KlVlg5xoURAeNoK895JI=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA-256-Digest: SPKreESNSkEjPSicLZDav2SMLqSboeZJsumW9+3Lmpo=
+
+Name: res/layout/custom_dialog.xml
+SHA-256-Digest: vbqnSMebqrFOZjH1IEHxdvDr08RxEXl5AhSnezi0e6w=
+
+Name: res/layout/godot_app_layout.xml
+SHA-256-Digest: fXRgtLElcBb0T807ev8e6H5eXmJVAA7SEMGh6mA9/jk=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA-256-Digest: 79AT8nkFVDbBEmcEfciKD3AfKlmXvG9ZZi+7KHOKaEE=
+
+Name: res/layout/notification_template_part_time.xml
+SHA-256-Digest: iDa1ZAtmimTHErkSCCsSM8yvtJWMKxomm28EdFgJa1A=
+
+Name: res/layout/remote_godot_fragment_layout.xml
+SHA-256-Digest: jlJXxcF8bkl92BOzZoyvFve9OWJJHxS3YPhCEUIX34I=
+
+Name: res/layout/snackbar.xml
+SHA-256-Digest: 5sua44F33+8nNY1abl4De7pp5hohO+GkJGEmcuiLDz0=
+
+Name: res/layout/splash_screen_view.xml
+SHA-256-Digest: Cw+/Ji23LKbW+3rk6J15B5YYWG2S1wt9GLo9pIq+Ivg=
+
+Name: res/mipmap-anydpi-v26/icon.xml
+SHA-256-Digest: 75Mrzxo8YRKUtd6J2YKRF2nPJdOv6+jkcnOd5vTYynY=
+
+Name: res/mipmap-hdpi-v4/icon.webp
+SHA-256-Digest: 5mWqXDZ+DA10w61UE5epWWtu4mCxwFCAWIvtAvqlxf0=
+
+Name: res/mipmap-hdpi-v4/icon_background.webp
+SHA-256-Digest: 3ntQzd+4j+P5yCj8Z1svqzkQX5DqNbZCgHGLL9BkKqs=
+
+Name: res/mipmap-hdpi-v4/icon_foreground.webp
+SHA-256-Digest: CL4haEmRVkIHes+EAAThuDBQ2JCXEXlnF2PjR8GDKo4=
+
+Name: res/mipmap-hdpi-v4/icon_monochrome.webp
+SHA-256-Digest: Q6NCevd0I5G2hsAePPaTCttB9OKZsuT1kgnlKNmgk6k=
+
+Name: res/mipmap-mdpi-v4/icon.webp
+SHA-256-Digest: mymeAJCFK1HLF3+g1j41rTwvIPkz+mfXcQ3zcxqNR/0=
+
+Name: res/mipmap-mdpi-v4/icon_background.webp
+SHA-256-Digest: TR/O0UjZYgN5FD6SR7mp8swjFYYXn4ebru/UOWZjO58=
+
+Name: res/mipmap-mdpi-v4/icon_foreground.webp
+SHA-256-Digest: N2hOLa2Dq+TqbplWXHDVoFWw8M7WHJuHXfJtMCqyytY=
+
+Name: res/mipmap-mdpi-v4/icon_monochrome.webp
+SHA-256-Digest: UZVmtdEI581LZ7QjPiT3cCl45Emnhq0luCa0YL9lYkE=
+
+Name: res/mipmap-xhdpi-v4/icon.webp
+SHA-256-Digest: UbTfph3sSmiDvWbqHfEEEcNPUm31v43RDoKYwnzbK2k=
+
+Name: res/mipmap-xhdpi-v4/icon_background.webp
+SHA-256-Digest: vpTBOCjUm+PF4GGS1MSkzS/li5KmW3qqrKFMODR5u5Q=
+
+Name: res/mipmap-xhdpi-v4/icon_foreground.webp
+SHA-256-Digest: vkK7R8lDjOGCh6z7bGezGrPHWITfZmFyNEMrs1lpf8o=
+
+Name: res/mipmap-xhdpi-v4/icon_monochrome.webp
+SHA-256-Digest: FK79NhfVAehAeQvyRUe5+M4cmhLmjhPg8dyUtEboEIM=
+
+Name: res/mipmap-xxhdpi-v4/icon.webp
+SHA-256-Digest: h3Up6/iuviWWNbzc02DJq2QUpVUiK8dkeBITRJjQHvU=
+
+Name: res/mipmap-xxhdpi-v4/icon_background.webp
+SHA-256-Digest: CJ6VUU/jr3m0pF49eyF4JmuUeL/8oexraHqJBqs7PPQ=
+
+Name: res/mipmap-xxhdpi-v4/icon_foreground.webp
+SHA-256-Digest: +dnBfgoZbMgXd/rHRO0MySuFXMQN5MYfWTf6xdeHxcQ=
+
+Name: res/mipmap-xxhdpi-v4/icon_monochrome.webp
+SHA-256-Digest: 6poI1+PRY5o5h5+wRJjQ1NClgRG3jate55FoJ8sjRkM=
+
+Name: res/mipmap-xxxhdpi-v4/icon.webp
+SHA-256-Digest: Axj5QTBkksdAqVXbTSi9R5wWETvQgh1tu0JVWxdYsFs=
+
+Name: res/mipmap-xxxhdpi-v4/icon_background.webp
+SHA-256-Digest: hsVNBvWhUIEtNs61rHTtLYo2Am/PirwjXHap2gZijiE=
+
+Name: res/mipmap-xxxhdpi-v4/icon_foreground.webp
+SHA-256-Digest: zus7I95FBgfuFCIAhcKLygbHNpVWyj3n2yv3go/ETjo=
+
+Name: res/mipmap-xxxhdpi-v4/icon_monochrome.webp
+SHA-256-Digest: 5CcNEj7PQ4ADrvcig1MwQMqFqlW8oWz3axRjh2FmdVg=
+
+Name: res/mipmap/icon.webp
+SHA-256-Digest: Axj5QTBkksdAqVXbTSi9R5wWETvQgh1tu0JVWxdYsFs=
+
+Name: res/mipmap/icon_background.webp
+SHA-256-Digest: TR/O0UjZYgN5FD6SR7mp8swjFYYXn4ebru/UOWZjO58=
+
+Name: res/mipmap/icon_foreground.webp
+SHA-256-Digest: zus7I95FBgfuFCIAhcKLygbHNpVWyj3n2yv3go/ETjo=
+
+Name: res/mipmap/icon_monochrome.webp
+SHA-256-Digest: UZVmtdEI581LZ7QjPiT3cCl45Emnhq0luCa0YL9lYkE=
+
+Name: res/xml/godot_provider_paths.xml
+SHA-256-Digest: Ll663rA+thv3dgiSfslDrqJcVXD0VZIIPl+WBgiZ+KE=
+
+Name: resources.arsc
+SHA-256-Digest: GjBsSriGIuJRJ7uTIElHmdXfIj9cXAZtvGMq0pd5G20=
+

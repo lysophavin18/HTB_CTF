@@ -1,0 +1,8 @@
+total 0
+dr-x------ 2 root root  5 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:54 ..
+lr-x------ 1 root root 64 May 22 18:54 0 -> /tmp/uac_output/uac-data.tmp/artifact_list.tmp
+lrwx------ 1 root root 64 May 22 18:54 1 -> /dev/pts/0
+lr-x------ 1 root root 64 May 22 18:54 10 -> /opt/uac/uac
+lrwx------ 1 root root 64 May 22 18:54 11 -> /dev/pts/0
+lrwx------ 1 root root 64 May 22 18:54 2 -> /dev/pts/0

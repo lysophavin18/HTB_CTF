@@ -1,0 +1,9 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 7 root root    0 May 22 18:27 ..
+-rw-r--r-- 1 root root 4096 May 22 18:27 allow_duplicates
+-rw-r--r-- 1 root root 4096 May 22 18:27 brightness_switch_enabled
+-r--r--r-- 1 root root 4096 May 22 18:27 device_id_scheme
+-rw-r--r-- 1 root root 4096 May 22 18:27 hw_changes_brightness
+-r--r--r-- 1 root root 4096 May 22 18:27 only_lcd
+-rw-r--r-- 1 root root 4096 May 22 18:27 report_key_events

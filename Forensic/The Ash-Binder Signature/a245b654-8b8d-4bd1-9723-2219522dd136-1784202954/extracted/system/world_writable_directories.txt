@@ -1,0 +1,5 @@
+/var/tmp
+/dev/shm
+/dev/mqueue
+/tmp
+/run/lock

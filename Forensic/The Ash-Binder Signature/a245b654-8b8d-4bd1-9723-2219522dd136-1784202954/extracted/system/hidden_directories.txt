@@ -1,0 +1,4 @@
+/home/kingmaelor/.ssh
+/root/.config
+/root/.ssh
+/etc/sv/ssh/.meta

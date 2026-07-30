@@ -1,0 +1,14 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 3 root root    0 May 22 18:27 ..
+-r--r--r-- 1 root root 4096 May 22 18:27 acpica_version
+-rw-r--r-- 1 root root 4096 May 22 18:27 aml_debug_output
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_busy_polling
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_delay
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_event_clearing
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_freeze_events
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_max_queries
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_no_wakeup
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_polling_guard
+-rw-r--r-- 1 root root 4096 May 22 18:27 ec_storm_threshold
+-rw-r--r-- 1 root root 4096 May 22 18:27 immediate_undock

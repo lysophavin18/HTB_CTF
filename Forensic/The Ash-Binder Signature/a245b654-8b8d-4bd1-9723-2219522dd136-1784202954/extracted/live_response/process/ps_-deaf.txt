@@ -1,0 +1,16 @@
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 18:53 ?        00:00:00 /usr/bin/python3 /usr/bin/supervisord -n
+root           7       1  0 18:53 ?        00:00:00 /bin/sh /usr/sbin/apache2ctl -D FOREGROUND
+root           8       1  0 18:53 ?        00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root          23       7  0 18:53 ?        00:00:00 /usr/sbin/apache2 -D FOREGROUND
+www-data      24      23  0 18:53 ?        00:00:00 /usr/sbin/apache2 -D FOREGROUND
+www-data      27      23  0 18:53 ?        00:00:00 /usr/sbin/apache2 -D FOREGROUND
+root          80       0  0 18:54 pts/0    00:00:00 bash
+root          86       8  0 18:54 ?        00:00:00 sshd-session: kingmaelor [priv]
+kingmae+      94      86  0 18:54 ?        00:00:00 sshd-session: kingmaelor@pts/1
+kingmae+      95      94  0 18:54 pts/1    00:00:00 -bash
+kingmae+      99      95  2 18:54 pts/1    00:00:00 /srv/AshShare/linux_sys_updater
+kingmae+     100      99  1 18:54 pts/1    00:00:00 /srv/AshShare/linux_sys_updater
+root         103      80  1 18:54 pts/0    00:00:00 /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+root        1456     103  0 18:54 pts/0    00:00:00 /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+root        1606    1456  0 18:54 pts/0    00:00:00 ps -deaf

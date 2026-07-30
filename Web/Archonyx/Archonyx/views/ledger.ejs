@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ledger Floor</title>
+  <link rel="stylesheet" href="/style.css">
+  <script nonce="<%= nonce %>">(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light-mode');}catch(e){}})()</script>
+  <style>
+    .dash-top {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 20;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 50px; padding: 0 22px; background: #14110c;
+      border-bottom: 1px solid rgba(201,168,76,0.14);
+    }
+    .dash-title { font-family: 'Cinzel Decorative','Cinzel',serif; color: var(--gold,#c9a84c); letter-spacing: 2px; font-size: 16px; }
+    .dash-top .nav-r { display: flex; align-items: center; gap: 14px; }
+    .dash-user { font-size: 12px; color: rgba(220,200,155,0.55); letter-spacing: 1px; text-transform: capitalize; }
+    .btn-sm { padding: 5px 16px; font-size: 12px; }
+
+    .dash-main { padding: 66px 22px 22px; display: flex; flex-direction: column; gap: 16px; }
+    .dash-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .dash-actions .btn { flex: 0 0 auto; text-align: center; box-sizing: border-box; }
+    .dash-actions .btn svg, .dash-top .btn svg,
+    .dash-side-actions .btn svg, .dash-log-actions .btn svg, .dash-user svg {
+      width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;
+      fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .dash-user { display: inline-flex; align-items: center; text-decoration: none; }
+    .dash-user svg { width: 14px; height: 14px; margin-right: 7px; }
+    .dash-user:hover { color: var(--gold,#c9a84c); }
+    body.bg-archive .dash-top { position: fixed; z-index: 100; }
+    .dash-settings { position: relative; display: inline-flex; }
+    .dash-icon-btn {
+      width: 30px; height: 30px; padding: 0; display: inline-flex; align-items: center; justify-content: center;
+      background: transparent; color: var(--gold,#c9a84c);
+      border: 1px solid rgba(201,168,76,0.3); border-radius: 3px; cursor: pointer;
+    }
+    .dash-icon-btn:hover { background: rgba(201,168,76,0.14); }
+    .dash-icon-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+    .dash-menu {
+      position: absolute; top: 40px; right: 0; min-width: 176px; z-index: 40;
+      background: #14110c; border: 1px solid rgba(201,168,76,0.22); border-radius: 4px;
+      padding: 6px; display: none; flex-direction: column; gap: 2px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.55);
+    }
+    .dash-menu.open { display: flex; }
+    .dash-menu a {
+      display: flex; align-items: center; gap: 9px; padding: 9px 11px; border-radius: 3px;
+      color: rgba(220,200,155,0.85); text-decoration: none; font-size: 13px; letter-spacing: 0.5px;
+    }
+    .dash-menu a:hover { background: rgba(201,168,76,0.12); color: var(--gold,#c9a84c); }
+    .dash-menu a svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+
+    .dash-cols { display: grid; grid-template-columns: 1fr 300px; gap: 18px; }
+    .dash-map { position: relative; height: calc(100vh - 150px); display: flex; flex-direction: column; gap: 10px; }
+    .map-view { flex: 1; width: 100%; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .map-view img { max-width: 100%; max-height: 100%; object-fit: contain; transform-origin: center center; transition: transform 0.15s ease; cursor: grab; will-change: transform; user-select: none; }
+    .map-view img.grabbing { cursor: grabbing; transition: none; }
+    .map-zoom { position: absolute; bottom: 46px; left: 14px; display: flex; flex-direction: column; gap: 6px; z-index: 1000; }
+    .map-zoom button {
+      width: 30px; height: 30px; line-height: 1; font-size: 18px; padding: 0;
+      background: rgba(6,7,13,0.72); color: var(--gold,#c9a84c);
+      border: 1px solid rgba(201,168,76,0.3); border-radius: 3px; cursor: pointer;
+    }
+    .map-zoom button:hover { background: rgba(201,168,76,0.18); }
+    .dash-legend { display: flex; gap: 22px; font-size: 11px; color: rgba(220,200,155,0.7); letter-spacing: 0.5px; }
+    .dash-legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .dash-legend i { width: 20px; border-top: 2px dashed; display: inline-block; }
+    .lg-gold i { border-color: #d8a72a; }
+    .lg-red  i { border-color: #b23b3b; }
+    .lg-blue i { border-color: #4a78b8; border-top-style: dotted; }
+
+    .dash-side { height: calc(100vh - 150px); display: flex; flex-direction: column; gap: 12px; }
+    .dash-side .arch-panel { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+    .dash-side iframe { flex: 1; min-height: 0; width: 100%; border: 0; }
+    .dash-side-actions { display: flex; flex-direction: column; gap: 8px; }
+    .dash-side-actions .btn { width: 100%; text-align: center; box-sizing: border-box; }
+    .dash-log-actions { display: flex; margin-top: -4px; }
+    .dash-log-actions .btn { display: inline-flex; align-items: center; }
+
+    .dash-log { width: 100%; max-width: none; flex: 0 0 auto; height: calc(100vh - 110px); display: flex; flex-direction: column; }
+    .dash-log iframe { flex: 1; min-height: 0; width: 100%; border: 0; }
+
+    /* light theme — chrome goes light; widget panels keep their own styling */
+    html.light-mode .dash-top { background: #efe6cf; border-bottom-color: rgba(120,80,10,0.22); }
+    html.light-mode .dash-title { color: #6a4a12; }
+    html.light-mode .dash-user { color: rgba(90,60,20,0.78); }
+    html.light-mode .dash-legend { color: #5c4a26; }
+    html.light-mode .dash-actions .btn,
+    html.light-mode .dash-side-actions .btn,
+    html.light-mode .dash-log-actions .btn,
+    html.light-mode .dash-top .btn-sm {
+      color: #3a2708; border-color: rgba(120,80,10,0.42);
+      background: rgba(255,252,244,0.5); text-shadow: none;
+    }
+    html.light-mode .dash-actions .btn:hover,
+    html.light-mode .dash-side-actions .btn:hover,
+    html.light-mode .dash-log-actions .btn:hover,
+    html.light-mode .dash-top .btn-sm:hover { background: rgba(120,80,10,0.14); color: #24160a; }
+    html.light-mode .dash-user { color: rgba(90,60,20,0.78); }
+    html.light-mode .dash-icon-btn { color: #6a4a12; border-color: rgba(120,80,10,0.42); }
+    html.light-mode .dash-menu { background: #efe6cf; border-color: rgba(120,80,10,0.3); }
+    html.light-mode .dash-menu a { color: #3a2708; }
+    html.light-mode .dash-menu a:hover { background: rgba(120,80,10,0.14); color: #24160a; }
+  </style>
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <style>
+    .map-view { display: block; position: relative; }
+    #map { width: 100%; height: 100%; background: #a9c7d8; }
+    .leaflet-container { background: #a9c7d8; font: inherit; outline: none; }
+    .maplbl { position: absolute; transform: translate(-50%, -50%); white-space: nowrap;
+      color: #463f2c; font-family: Georgia, 'Times New Roman', serif; pointer-events: none;
+      text-shadow: 0 0 3px #f4eedd, 0 0 3px #f4eedd, 0 0 3px #f4eedd, 0 0 3px #f4eedd; }
+    .maplbl-region { font-size: 18px; letter-spacing: 3px; text-transform: uppercase; }
+    .maplbl-city { font-size: 15px; letter-spacing: 1.5px; font-weight: 600; }
+    .cv-ship { cursor: pointer; }
+    .cv-ship svg { display: block; filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.45)); transform: scale(var(--sscale, 1)); transform-origin: 50% 50%; }
+    .cv-ship.ship-held { filter: grayscale(1); opacity: .55; }
+    .leaflet-popup-content-wrapper { background:#f4ecd8; color:#3a2c18; border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,.4); }
+    .leaflet-popup-tip { background:#f4ecd8; }
+    .leaflet-popup-content { margin:10px 12px; font-family:Georgia,'Times New Roman',serif; }
+    .cv-pop .cv-h { font-size:16px; font-weight:700; letter-spacing:.3px; }
+    .cv-pop .cv-sub { font-size:12.5px; color:#6a5b3e; margin-top:2px; font-family:ui-sans-serif,system-ui,sans-serif; }
+    .cv-pop .cv-st { margin-top:6px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-family:ui-sans-serif,system-ui,sans-serif; }
+    .cv-pop .cv-st-held { color:#a5642a; } .cv-pop .cv-st-done { color:#3f7a3f; }
+    .cv-act { display:flex; gap:8px; margin-top:10px; }
+    .cv-btn { flex:1; padding:5px 0; border:1px solid; border-radius:5px; background:transparent; font-family:ui-sans-serif,system-ui,sans-serif; font-size:12px; font-weight:600; cursor:pointer; }
+    .cv-clear { color:#2f6d33; border-color:#2f6d33; } .cv-clear:hover { background:#2f6d33; color:#fff; }
+    .cv-hold { color:#a5642a; border-color:#a5642a; } .cv-hold:hover { background:#a5642a; color:#fff; }
+  </style>
+</head>
+<body class="bg bg-archive">
+
+  <% if (user) { %>
+  <div id="info-panel" data-content=""></div>
+
+  <div class="dash-top">
+    <div class="dash-title">Eastreach Convoy Ledger</div>
+    <div class="nav-r">
+      <a href="/broker/me" class="dash-user"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.2"/><path d="M5.5 20c0-3.6 2.9-5.6 6.5-5.6s6.5 2 6.5 5.6"/></svg><%= user.username %> · <%= user.role %></a>
+      <% if (user.role === 'ledgermaster') { %>
+      <div class="dash-settings">
+        <button type="button" id="settings-btn" class="dash-icon-btn" title="Ledgermaster tools"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+        <div class="dash-menu" id="settings-menu">
+          <a href="/ledgermaster/clear"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>Clearance</a>
+          <a href="/ledgermaster"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9.5 13.5L8 21l4-2 4 2-1.5-7.5"/></svg>Seal Template</a>
+        </div>
+      </div>
+      <% } %>
+      <a href="/depart" class="btn btn-ghost btn-sm"><svg viewBox="0 0 24 24"><path d="M14 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h7"/><path d="M17 15l3-3-3-3"/><path d="M20 12H10"/></svg>Depart</a>
+    </div>
+  </div>
+
+  <div class="dash-main">
+
+    <!-- first screen: map + dispatches side by side (both scroll) -->
+    <div class="dash-cols">
+      <div class="dash-map">
+        <div class="map-view">
+          <div id="map"></div>
+        </div>
+        <div class="map-zoom">
+          <button type="button" id="zoom-in" title="Zoom in">+</button>
+          <button type="button" id="zoom-out" title="Zoom out">−</button>
+        </div>
+        <div class="dash-legend">
+          <span class="lg-gold"><i></i> Supply route</span>
+          <span class="lg-red"><i></i> Inland road</span>
+          <span class="lg-blue"><i></i> Convoy routes</span>
+        </div>
+      </div>
+      <div class="dash-side">
+        <div class="arch-panel">
+          <div class="notices-icon-header">
+            <div class="notices-icon">⚓</div>
+            <div class="notices-label">Port Bulletins</div>
+            <button class="arch-panel-refresh" id="refresh-dispatch" title="Refresh">↺</button>
+          </div>
+          <iframe id="frame-dispatch" src="/widget/dispatches" allowtransparency="true"></iframe>
+          <div class="arch-panel-source">ledger.veyr.coast / bulletins</div>
+        </div>
+        <div class="dash-side-actions">
+          <a href="/file" class="btn btn-ghost"><svg viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M8 8l4-4 4 4"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Lodge a Manifest</a>
+          <a href="/consignments" class="btn btn-ghost"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>My Consignments</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- below the fold: convoy log, full width -->
+    <div class="archive-log dash-log">
+      <div class="arch-panel-header">
+        <span class="arch-panel-label">Convoy Register</span>
+        <button class="arch-panel-refresh" id="refresh-log" title="Refresh">↺</button>
+      </div>
+      <iframe id="frame-log" src="/widget/convoy-log?record=<%= (query && query.record) || 'held' %>" allowtransparency="true"></iframe>
+      <div class="arch-panel-source">ledger.veyr.coast / register</div>
+    </div>
+
+    <% if (user.role !== 'warden' && user.role !== 'ledgermaster') { %>
+    <div class="dash-log-actions">
+      <a href="/report" class="btn btn-ghost"><svg viewBox="0 0 24 24"><path d="M6 21V4"/><path d="M6 4h11l-2.2 3.5L17 11H6"/></svg>File a Report</a>
+    </div>
+    <% } %>
+
+  </div>
+  <% } %>
+
+  <div id="theme-display"></div>
+  <script src="/vendor/leaflet/leaflet.js" nonce="<%= nonce %>"></script>
+  <script nonce="<%= nonce %>">
+  var params = new URLSearchParams(window.location.search);
+  var theme = params.get('theme');
+  if (theme) {
+    document.getElementById('theme-display').innerHTML = theme;
+  }
+
+  var logFrame      = document.getElementById('frame-log');
+  var dispatchFrame = document.getElementById('frame-dispatch');
+  var btnLog        = document.getElementById('refresh-log');
+  var btnDispatch   = document.getElementById('refresh-dispatch');
+  if (btnLog && logFrame)           btnLog.addEventListener('click', function() { logFrame.src = logFrame.src; });
+  if (btnDispatch && dispatchFrame) btnDispatch.addEventListener('click', function() { dispatchFrame.src = dispatchFrame.src; });
+
+  // ── convoy map (Leaflet image base) + interactive convoy ships ──
+  var mapEl = document.getElementById('map');
+  if (mapEl && window.L) {
+    var W = 1692, H = 929, bounds = [[0, 0], [H, W]];
+    var map = L.map('map', {
+      crs: L.CRS.Simple, zoomControl: false, attributionControl: false,
+      dragging: true, scrollWheelZoom: false, doubleClickZoom: false,
+      boxZoom: false, keyboard: false, touchZoom: false, zoomAnimation: false, markerZoomAnimation: false, zoomSnap: 0.25, zoomDelta: 0.5, minZoom: -5, maxZoom: 5, maxBoundsViscosity: 0.4,
+    });
+    L.imageOverlay('/images/convoy-map.png', bounds).addTo(map);
+    function P(x, y) { return [H - y, x]; }                         // image px (top-left) -> latLng
+    var baseZoom = null;
+    function scaleShips() {
+      if (baseZoom == null) return;
+      var s = Math.max(1, Math.min(2.6, Math.pow(2, map.getZoom() - baseZoom)));
+      var els = document.querySelectorAll('.cv-ship');
+      for (var i = 0; i < els.length; i++) els[i].style.setProperty('--sscale', s.toFixed(3));
+    }
+    function fit() {
+      map.invalidateSize();
+      var sz = map.getSize();
+      var coverZoom = Math.log(Math.max(sz.x / W, sz.y / H)) / Math.LN2;   // COVER (fill), not contain
+      map.setMinZoom(coverZoom); map.setMaxZoom(coverZoom + 2.5);
+      map.setMaxBounds(bounds);
+      map.setView([H / 2, W / 2], coverZoom, { animate: false });
+      baseZoom = coverZoom; scaleShips();
+    }
+    map.on('zoomend', scaleShips);
+    window.addEventListener('resize', fit);
+    fit(); setTimeout(fit, 60);
+
+    // place-name labels (port + capital)
+    function placeLabel(x, y, txt, cls) {
+      L.marker(P(x, y), { interactive: false, keyboard: false,
+        icon: L.divIcon({ className: '', iconSize: [0, 0], html: '<span class="maplbl ' + cls + '">' + txt + '</span>' }) }).addTo(map);
+    }
+    placeLabel(300, 588, 'Eastreach', 'maplbl-city');
+    placeLabel(855, 352, 'Crownspire', 'maplbl-region');
+
+    // shared sea->river approach, then each convoy peels off to its own berth
+    var SEA   = [[448,568],[476,563],[502,556]];
+    var DOCKS = [[508,556],[534,544],[560,532],[586,520]];   // arc in the river beside the west gate house
+    var CROWN = [858,425];                                    // into the city (clear destination)
+    function lerp(path, t) {
+      var last = path.length - 1, i = Math.max(0, Math.min(last - 1, Math.floor(t))), f = t - i;
+      var a = path[i], b = path[i + 1];
+      return P(a[0] + (b[0]-a[0])*f, a[1] + (b[1]-a[1])*f);
+    }
+    var isLM = <%= (user && user.role === 'ledgermaster') ? 'true' : 'false' %>;
+
+    function shipHtml(house, held) {
+      var sail = house === 'Veyr' ? '#c39a45' : '#6f8fb0';
+      return '<span class="cv-ship' + (held ? ' ship-held' : '') + '"><svg width="34" height="34" viewBox="0 0 26 26">'
+        + '<path d="M4 16 h18 l-3 5 H7 Z" fill="#5a4327" stroke="#2f2412" stroke-width="1"/>'
+        + '<rect x="12" y="3.5" width="1.4" height="12.5" fill="#2f2412"/>'
+        + '<path d="M13.4 4.5 L20.5 15 H13.4 Z" fill="' + sail + '" stroke="#2f2412" stroke-width="1"/></svg></span>';
+    }
+    function esc(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, function(m){
+        return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[m];
+      });
+    }
+    function popupHtml(cv) {
+      var st = cv.state === 'held' ? 'Held' : (cv.state === 'done' ? 'Cleared' : '');
+      var stLine = st ? '<div class="cv-st cv-st-' + cv.state + '">' + st + '</div>' : '';
+      var acts = (isLM && cv.state !== 'clearing' && cv.state !== 'done')
+        ? '<div class="cv-act"><button class="cv-btn cv-clear" data-a="clear">Clear</button><button class="cv-btn cv-hold" data-a="hold">Hold</button></div>' : '';
+      return '<div class="cv-pop"><div class="cv-h">' + esc(cv.name) + '</div>'
+        + '<div class="cv-sub">House ' + esc(cv.house) + ' &middot; ' + esc(cv.cargo) + '</div>'
+        + stLine + acts + '</div>';
+    }
+
+    var convoys = [];
+    function addShip(c, i) {
+      var held = c.status === 'held';
+      var cv = { id: c.id, name: c.name, house: c.house, cargo: c.cargo,
+                 path: SEA.concat([DOCKS[i % DOCKS.length]]), state: held ? 'held' : 'sailing' };
+      cv.wait = cv.path.length - 1;
+      cv.t = held ? cv.wait : Math.min(cv.wait, i * 0.9);        // held: parked; queued: staggered entry
+      cv.marker = L.marker(lerp(cv.path, cv.t), {
+        icon: L.divIcon({ className:'', iconSize:[34,34], iconAnchor:[17,17], html: shipHtml(cv.house, held) }),
+        interactive: isLM, keyboard: false, riseOnHover: isLM,     // only a Ledgermaster can act on ships
+      }).addTo(map);
+      if (isLM) cv.marker.bindPopup(popupHtml(cv), { closeButton: true, offset: [0, -8] });
+      convoys.push(cv);
+    }
+    fetch('/api/convoys', { credentials: 'include' })
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        (res.data || []).filter(function(c){ return c.status !== 'cleared'; }).forEach(addShip);
+      })
+      .catch(function(){});
+
+    map.on('popupopen', function(e) {
+      var cv = null;
+      convoys.forEach(function(c){ if (c.marker.getPopup() === e.popup) cv = c; });
+      if (!cv) return;
+      var el = e.popup.getElement(); if (!el) return;
+      el.querySelectorAll('.cv-btn').forEach(function(b) {
+        b.addEventListener('click', function() {
+          (b.getAttribute('data-a') === 'clear' ? clearConvoy : holdConvoy)(cv);
+          cv.marker.closePopup();
+        });
+      });
+    });
+
+    function refresh(cv) { if (cv.marker.getPopup()) cv.marker.setPopupContent(popupHtml(cv)); }
+    function post(cv, action) {
+      return fetch('/ledgermaster/convoys/' + encodeURIComponent(cv.id) + '/' + action, { method: 'POST', credentials: 'include' })
+        .then(function(r){ return r.ok; }).catch(function(){ return false; });
+    }
+    function animateClear(cv) {
+      var start = cv.marker.getLatLng(), end = P(CROWN[0], CROWN[1]), k = 0;
+      (function go() {
+        k = Math.min(1, k + 0.028);
+        cv.marker.setLatLng([start.lat + (end[0]-start.lat)*k, start.lng + (end[1]-start.lng)*k]);
+        if (k >= 1) {
+          var el = cv.marker.getElement();
+          if (el) { el.style.transition = 'opacity .8s ease'; el.style.opacity = '0'; }
+          setTimeout(function(){ map.removeLayer(cv.marker); cv.state = 'done'; }, 850);
+          return;
+        }
+        requestAnimationFrame(go);
+      })();
+    }
+    function clearConvoy(cv) {
+      post(cv, 'clear').then(function(ok){ if (!ok) return; cv.state = 'clearing'; refresh(cv); animateClear(cv); });
+    }
+    function holdConvoy(cv) {
+      post(cv, 'hold').then(function(ok){ if (!ok) return; cv.state = 'held';
+        var el = cv.marker.getElement(); if (el) { var s = el.querySelector('.cv-ship'); if (s) s.classList.add('ship-held'); }
+        refresh(cv);
+      });
+    }
+
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    (function tick() {
+      convoys.forEach(function(cv) {
+        if (cv.state === 'sailing' && cv.t < cv.wait) {
+          cv.t = Math.min(cv.wait, cv.t + (reduce ? cv.wait : 0.006));
+          cv.marker.setLatLng(lerp(cv.path, cv.t));
+        }
+      });
+      requestAnimationFrame(tick);
+    })();
+
+    var zi = document.getElementById('zoom-in'), zo = document.getElementById('zoom-out');
+    if (zi) zi.addEventListener('click', function(){ map.zoomIn(); });
+    if (zo) zo.addEventListener('click', function(){ map.zoomOut(); });
+  }
+
+  // ledgermaster settings dropdown
+  var settingsBtn = document.getElementById('settings-btn');
+  var settingsMenu = document.getElementById('settings-menu');
+  if (settingsBtn && settingsMenu) {
+    settingsBtn.addEventListener('click', function(e) { e.stopPropagation(); settingsMenu.classList.toggle('open'); });
+    settingsMenu.addEventListener('click', function(e) { e.stopPropagation(); });
+    document.addEventListener('click', function() { settingsMenu.classList.remove('open'); });
+  }
+  </script>
+  <script src="/theme.js" nonce="<%= nonce %>"></script>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

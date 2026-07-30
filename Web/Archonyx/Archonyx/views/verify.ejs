@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pending Clearance</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-enter">
+  <div class="auth-wrap">
+    <div class="auth-brand">Eastreach Convoy Ledger</div>
+    <div class="auth-card">
+      <h2>Pending Clearance</h2>
+      <% if (typeof error !== 'undefined') { %>
+        <div class="alert alert-err"><%= error %></div>
+      <% } %>
+      <% if (typeof success !== 'undefined') { %>
+        <div class="alert alert-ok"><%= success %></div>
+      <% } %>
+      <div class="auth-foot" style="margin-top:0">
+        <a href="/enter">Enter the Ledger</a>
+      </div>
+    </div>
+  </div>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

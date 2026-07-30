@@ -1,0 +1,12 @@
+http:
+  routers:
+    web:
+      rule: "PathPrefix(`/`)"
+      entryPoints: ["web"]
+      service: cache
+  services:
+    cache:
+      loadBalancer:
+        passHostHeader: false
+        servers:
+          - url: "http://127.0.0.1:7100"

@@ -1,0 +1,12 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 3 root root    0 May 22 18:27 ..
+-r--r--r-- 1 root root 4096 May 22 18:27 consoleblank
+-rw-r--r-- 1 root root 4096 May 22 18:27 crash_kexec_post_notifiers
+-rw-r--r-- 1 root root 4096 May 22 18:27 ignore_rlimit_data
+-rw-r--r-- 1 root root 4096 May 22 18:27 initcall_debug
+-r-------- 1 root root 4096 May 22 18:27 module_blacklist
+-rw-r--r-- 1 root root 4096 May 22 18:27 panic
+-rw-r--r-- 1 root root 4096 May 22 18:27 panic_on_warn
+-rw-r--r-- 1 root root 4096 May 22 18:27 panic_print
+-rw-r--r-- 1 root root 4096 May 22 18:27 pause_on_oops

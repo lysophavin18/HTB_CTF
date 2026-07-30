@@ -1,0 +1,18 @@
+total 0
+dr-x------ 2 root root  0 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:54 ..
+lr-------- 1 root root 64 May 22 18:54 555abf4cd000-555abf4d1000 -> /usr/bin/dash
+lr-------- 1 root root 64 May 22 18:54 555abf4d1000-555abf4e5000 -> /usr/bin/dash
+lr-------- 1 root root 64 May 22 18:54 555abf4e5000-555abf4eb000 -> /usr/bin/dash
+lr-------- 1 root root 64 May 22 18:54 555abf4eb000-555abf4ed000 -> /usr/bin/dash
+lr-------- 1 root root 64 May 22 18:54 555abf4ed000-555abf4ee000 -> /usr/bin/dash
+lr-------- 1 root root 64 May 22 18:54 7f9c893c8000-7f9c893f0000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f9c893f0000-7f9c89553000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f9c89553000-7f9c895a9000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f9c895a9000-7f9c895ad000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f9c895ad000-7f9c895af000 -> /usr/lib/x86_64-linux-gnu/libc.so.6
+lr-------- 1 root root 64 May 22 18:54 7f9c895c7000-7f9c895c8000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f9c895c8000-7f9c895f0000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f9c895f0000-7f9c895fb000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f9c895fb000-7f9c895fd000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+lr-------- 1 root root 64 May 22 18:54 7f9c895fd000-7f9c895fe000 -> /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2

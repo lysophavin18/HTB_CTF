@@ -1,0 +1,20 @@
+# Large files (>100MB) — excluded to meet GitHub limits
+Forensic/Decerption Strategy/forensics_decryption_strategy/C.zip
+Forensic/Decerption Strategy/forensics_decryption_strategy/Logfile.PML
+Forensic/Harvesting Severed Threads/foresnics_harvesting_severed_threads/dev_disk.img
+Forensic/Harvesting Severed Threads/foresnics_harvesting_severed_threads/memory.elf
+Forensic/Harvesting Severed Threads/foresnics_harvesting_severed_threads/strings_memory.txt
+Forensic/Harvesting Severed Threads/foresnics_harvesting_severed_threads.zip
+Mobile/Overstrike/mobile_overstrike.zip
+Mobile/Overstrike/Overstrike.apk
+Mobile/SaltCrown/SaltCrown.apk
+
+# Node modules (frontend dependencies)
+node_modules/
+
+# Java build artifacts
+target/
+
+# Python cache
+__pycache__/
+*.pyc

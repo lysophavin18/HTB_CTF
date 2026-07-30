@@ -1,0 +1,9 @@
+[configuration]
+entry_symbol = "proofmark_library_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+android.debug.arm64 = "res://bin/android/libproofmark.arm64.so"
+android.release.arm64 = "res://bin/android/libproofmark.arm64.so"
+android.debug.x86_64 = "res://bin/android/libproofmark.x86_64.so"
+android.release.x86_64 = "res://bin/android/libproofmark.x86_64.so"

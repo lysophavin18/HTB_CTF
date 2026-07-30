@@ -1,0 +1,16 @@
+    PID USER                      STARTED COMMAND
+      1 root     Fri May 22 18:53:48 2026 /usr/bin/python3 /usr/bin/supervisord -n
+      7 root     Fri May 22 18:53:49 2026 /bin/sh /usr/sbin/apache2ctl -D FOREGROUND
+      8 root     Fri May 22 18:53:49 2026 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+     23 root     Fri May 22 18:53:50 2026 /usr/sbin/apache2 -D FOREGROUND
+     24 www-data Fri May 22 18:53:50 2026 /usr/sbin/apache2 -D FOREGROUND
+     27 www-data Fri May 22 18:53:50 2026 /usr/sbin/apache2 -D FOREGROUND
+     80 root     Fri May 22 18:54:11 2026 bash
+     86 root     Fri May 22 18:54:14 2026 sshd-session: kingmaelor [priv]
+     94 kingmae+ Fri May 22 18:54:15 2026 sshd-session: kingmaelor@pts/1
+     95 kingmae+ Fri May 22 18:54:15 2026 -bash
+     99 kingmae+ Fri May 22 18:54:31 2026 /srv/AshShare/linux_sys_updater
+    100 kingmae+ Fri May 22 18:54:31 2026 /srv/AshShare/linux_sys_updater
+    103 root     Fri May 22 18:54:34 2026 /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+   1456 root     Fri May 22 18:54:35 2026 /bin/sh /opt/uac/uac -p ir_triage /tmp/uac_output -a !files/system/tmp*
+   1874 root     Fri May 22 18:54:35 2026 ps -axo pid,user,lstart,args

@@ -1,0 +1,10 @@
+GDRE Tools v2.6.0
+Kali GNU/Linux Rolling 2026.3, headless
+WARNING: EXE does not have an embedded pck, not loading ~/Documents/CNCC-2026/HTB_CTF/GamePw/The Salt Crown/The Salt Crown.exe
+   at: sort_and_validate_pck_files (modules/gdsdecomp/utility/gdre_settings.cpp:604)
+ERROR: No valid paths provided!
+   at: load_project (modules/gdsdecomp/utility/gdre_settings.cpp:723)
+
+Error: Failed to open ["The Salt Crown.exe"]:
+WARNING: EXE does not have an embedded pck, not loading ~/Documents/CNCC-2026/HTB_CTF/GamePw/The Salt Crown/The Salt Crown.exe
+ERROR: No valid paths provided!

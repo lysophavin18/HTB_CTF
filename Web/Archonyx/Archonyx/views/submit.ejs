@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lodge a Manifest</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg bg-lodge">
+  <div class="lodge-wrap">
+
+    <div class="lodge-header">
+      <div class="lodge-eyebrow">Eastreach Convoy Ledger · House Veyr &amp; Co.</div>
+      <h1 class="lodge-title">Lodge a Manifest</h1>
+      <p class="lodge-sub">Lodge your convoy's manifest with the ledger — nothing clears Eastreach until Veyr's wardens stamp it. Accepted formats: PNG · JPG · JPEG · WEBP · ZIP bundle.</p>
+    </div>
+
+    <div class="lodge-tabs-wrap">
+      <div class="lodge-tabs">
+        <button class="lodge-tab active" id="tab-lodge" data-panel="panel-lodge">File</button>
+        <button class="lodge-tab" id="tab-draw" data-panel="panel-draw">Relay from a Station</button>
+      </div>
+
+      <div class="lodge-panel-wrap" id="panel-lodge">
+        <div class="lodge-slot">
+          <div class="lodge-slot-label">Manifest Bundle</div>
+          <div class="lodge-drop" id="drop-zone">
+            <div class="lodge-drop-glyph">⊕</div>
+            <div class="lodge-drop-text" id="drop-label">Drop your manifest here or <label for="file-input" class="lodge-browse">browse</label></div>
+            <div class="lodge-drop-hint">PNG · JPG · WEBP · ZIP bundle · 100 MB max</div>
+            <input type="file" id="file-input" accept=".png,.jpg,.jpeg,.webp,.zip" hidden>
+          </div>
+          <button class="lodge-btn" id="btn-file">Lodge for Clearance</button>
+        </div>
+      </div>
+
+      <div class="lodge-panel-wrap" id="panel-draw" style="display:none;">
+        <div class="lodge-slot">
+          <div class="lodge-slot-label">Relay from a Station</div>
+          <div class="lodge-scroll-wrap">
+            <input type="url" class="lodge-scroll-input" id="url-input" placeholder="https://...">
+          </div>
+          <button class="lodge-btn" id="btn-url">Relay Manifest</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="lodge-result hidden" id="lodge-result"></div>
+
+    <div class="lodge-back">
+      <a href="/consignments" class="nav-link">< My Consignments ></a>
+      <a href="/ledger" class="nav-link">< Return to Ledger Floor ></a>
+    </div>
+
+  </div>
+
+  <script nonce="<%= nonce %>">
+  var dropZone   = document.getElementById('drop-zone');
+  var fileInput  = document.getElementById('file-input');
+  var dropLabel  = document.getElementById('drop-label');
+  var selectedFile = null;
+
+  document.querySelectorAll('.lodge-tab').forEach(function(tab) {
+    tab.addEventListener('click', function() {
+      document.querySelectorAll('.lodge-tab').forEach(function(t) { t.classList.remove('active'); });
+      document.querySelectorAll('.lodge-panel-wrap').forEach(function(p) { p.style.display = 'none'; });
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.panel).style.display = 'block';
+    });
+  });
+
+  fileInput.addEventListener('change', function() {
+    if (fileInput.files[0]) {
+      selectedFile = fileInput.files[0];
+      dropLabel.textContent = selectedFile.name;
+    }
+  });
+
+  dropZone.addEventListener('click', function(e) {
+    if (e.target.tagName !== 'LABEL') fileInput.click();
+  });
+  dropZone.addEventListener('dragover', function(e) { e.preventDefault(); dropZone.classList.add('drag-over'); });
+  dropZone.addEventListener('dragleave', function()  { dropZone.classList.remove('drag-over'); });
+  dropZone.addEventListener('drop', function(e) {
+    e.preventDefault();
+    dropZone.classList.remove('drag-over');
+    if (e.dataTransfer.files[0]) {
+      selectedFile = e.dataTransfer.files[0];
+      dropLabel.textContent = selectedFile.name;
+    }
+  });
+
+  function showResult(msg, ok) {
+    var el = document.getElementById('lodge-result');
+    el.innerHTML = msg + (ok ? ' &nbsp;<a href="/consignments" class="nav-link">< View Consignments ></a>' : '');
+    el.className = 'lodge-result ' + (ok ? 'lodge-ok' : 'lodge-err');
+  }
+
+  document.getElementById('btn-file').addEventListener('click', function() {
+    if (!selectedFile) { showResult('No manifest selected.', false); return; }
+    var fd = new FormData();
+    fd.append('zip', selectedFile);
+    fetch('/api/manifest', { method: 'POST', body: fd, credentials: 'include' })
+      .then(function(r) { return r.json(); })
+      .then(function(d) { showResult(d.data || d.error || JSON.stringify(d), !d.error); })
+      .catch(function()  { showResult('Request failed.', false); });
+  });
+
+  document.getElementById('btn-url').addEventListener('click', function() {
+    var url = document.getElementById('url-input').value.trim();
+    if (!url) { showResult('No URL entered.', false); return; }
+    fetch('/api/fetch', {
+      method: 'POST',
+      credentials: 'include',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url: url }),
+    })
+      .then(function(r) { return r.json(); })
+      .then(function(d) { showResult(d.data || d.error || JSON.stringify(d), !d.error); })
+      .catch(function()  { showResult('Request failed.', false); });
+  });
+  </script>
+  <script src="/transitions.js" nonce="<%= nonce %>"></script>
+</body>
+</html>

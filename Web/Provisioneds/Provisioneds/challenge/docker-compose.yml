@@ -1,0 +1,5 @@
+services:
+  target:
+    build: .
+    ports:
+      - "1337:80"

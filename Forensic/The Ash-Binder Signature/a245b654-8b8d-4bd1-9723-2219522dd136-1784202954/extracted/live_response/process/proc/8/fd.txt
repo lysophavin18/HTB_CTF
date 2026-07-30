@@ -1,0 +1,11 @@
+total 0
+dr-x------ 2 root root  8 May 22 18:54 .
+dr-xr-xr-x 9 root root  0 May 22 18:53 ..
+lr-x------ 1 root root 64 May 22 18:54 0 -> pipe:[135916]
+l-wx------ 1 root root 64 May 22 18:54 1 -> pipe:[135917]
+l-wx------ 1 root root 64 May 22 18:54 2 -> pipe:[135918]
+lrwx------ 1 root root 64 May 22 18:54 3 -> /dev/null
+lrwx------ 1 root root 64 May 22 18:54 4 -> /dev/null
+lrwx------ 1 root root 64 May 22 18:54 5 -> /dev/null
+lrwx------ 1 root root 64 May 22 18:54 6 -> socket:[135926]
+lrwx------ 1 root root 64 May 22 18:54 7 -> socket:[135928]

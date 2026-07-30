@@ -1,0 +1,15 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 localhost:34747         0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:http            0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:ssh             0.0.0.0:*               LISTEN     
+tcp        0      0 ash-wbsrv03:49892       ca26-c2-1.ctf_net:https ESTABLISHED
+tcp        0      0 ash-wbsrv03:ssh         ca26-c2-1.ctf_net:53470 ESTABLISHED
+tcp6       0      0 [::]:ssh                [::]:*                  LISTEN     
+udp        0      0 localhost:36182         0.0.0.0:*                          
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node   Path
+unix  3      [ ]         STREAM     CONNECTED     136612   
+unix  2      [ ACC ]     STREAM     LISTENING     135901   /var/run/supervisor.sock.1
+unix  2      [ ]         STREAM     CONNECTED     136577   
+unix  3      [ ]         STREAM     CONNECTED     136613   

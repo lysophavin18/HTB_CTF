@@ -1,0 +1,15 @@
+maintenance
+operator
+admin
+root
+plc
+rivergate
+checkpoint
+token
+wardens
+warden
+scout
+scouts
+crownspire
+brineworks
+ashvault

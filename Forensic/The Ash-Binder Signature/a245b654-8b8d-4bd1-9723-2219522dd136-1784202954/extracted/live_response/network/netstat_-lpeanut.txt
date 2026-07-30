@@ -1,0 +1,9 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       User       Inode      PID/Program name    
+tcp        0      0 127.0.0.11:34747        0.0.0.0:*               LISTEN      0          135710     -                   
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      0          135946     23/apache2          
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      0          135926     8/sshd: /usr/sbin/s 
+tcp        0      0 10.10.0.10:49892        10.10.0.56:443          ESTABLISHED 1005       136789     -                   
+tcp        0      0 10.10.0.10:22           10.10.0.56:53470        ESTABLISHED 0          136567     -                   
+tcp6       0      0 :::22                   :::*                    LISTEN      0          135928     8/sshd: /usr/sbin/s 
+udp        0      0 127.0.0.11:36182        0.0.0.0:*                           0          135709     -                   

@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dfxml xmloutputversion='1.0' xmlns:debug='http://afflib.org/bulk_extractor/debug'>
+  <metadata 
+  xmlns='http://afflib.org/bulk_extractor/' 
+  xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' 
+  xmlns:dc='http://purl.org/dc/elements/1.1/'>
+    <dc:type>Feature Extraction</dc:type>
+  </metadata>
+  <creator version='1.0'>
+    <program>BULK_EXTRACTOR</program>
+    <version>2.1.1</version>
+    <build_environment>
+      <compiler>15.2.0 (15.2.0)</compiler>
+      <CPPFLAGS>-DUTC_OFFSET=+0000 -D_FORTIFY_SOURCE=2 -I/usr/local/include -Wdate-time </CPPFLAGS>
+      <CFLAGS>-O2 -O3 -Werror=format-security -Werror=implicit-function-declaration -Wformat -fPIC -fcf-protection -ffile-prefix-map=/build/reproducible-path/bulk-extractor-2.1.1+git20260109.898db1=. -fstack-clash-protection -fstack-protector-strong -g </CFLAGS>
+      <CXXFLAGS>-MD -O2 -O3 -Wall -Wcast-align -Wdisabled-optimization -Weffc++ -Werror=format-security -Wfloat-equal -Wformat -Wmissing-noreturn -Wmultichar -Woverloaded-virtual -Wpointer-arith -Wredundant-decls -Wshadow -Wsign-promo -Wwrite-strings -fPIC -fcf-protection -ffile-prefix-map=/build/reproducible-path/bulk-extractor-2.1.1+git20260109.898db1=. -fstack-clash-protection -fstack-protector-strong -g </CXXFLAGS>
+      <LDFLAGS>-Wl,-z,relro -Wl,-z,now -L/usr/local/lib</LDFLAGS>
+      <LIBS>-lewf -lstdc++ -lexpat -lz -ldl -lsqlite3 -lcrypto -lgcrypt -lgpg-error -lexpat </LIBS>
+      <compilation_date>2026-05-05T10:18:29</compilation_date>
+      <library name="boost" version="108300"/>
+      <library name="libewf" version="20140816"/>
+      <library name="sqlite" version="3.46.1" source_id="2024-08-13 09:16:08 c9c2ab54ba1f5f46360f1b4f35d849cd3f080e6fc2b6c60e91b16c63f69aalt1"/>
+    </build_environment>
+    <execution_environment>
+      <cpuid>
+        <identification>GenuineIntel</identification>
+        <family>0</family>
+        <model>1</model>
+        <stepping>11</stepping>
+        <efamily>0</efamily>
+        <emodel>0</emodel>
+        <brand>71</brand>
+        <clflush_size>808</clflush_size>
+        <nproc>110</nproc>
+        <apicid>117</apicid>
+        <L1_cache_size>262144</L1_cache_size>
+      </cpuid>
+      <os_sysname>Linux</os_sysname>
+      <os_release>7.0.12+kali-amd64</os_release>
+      <os_version>#1 SMP PREEMPT_DYNAMIC Kali 7.0.12-2kali1 (2026-06-18)</os_version>
+      <host>exploitv1n</host>
+      <arch>x86_64</arch>
+      <command_line>bulk_extractor -o extracted/bulk -E aes -E base64 -E net so.dmp</command_line>
+      <uid>1000</uid>
+      <username>kali</username>
+      <start_time>2026-07-25T05:01:41Z</start_time>
+    </execution_environment>
+  </creator>
+  <configuration>
+    <threads>8</threads>
+    <pagesize>16777216</pagesize>
+    <marginsize>4194304</marginsize>
+    <scanners>
+      <scanner>net</scanner>
+    </scanners>
+  </configuration>
+  <provided_filename>so.dmp</provided_filename>
+  <timestamp name='phase1 start' delta='0.002158' total='0.002158'/>
+  <runtime xmlns:debug="http://www.github.com/simsong/bulk_extractor/issues">
+    <debug:work_start threadid='139746590721728' pos0='0' pagesize='16777216' bufsize='20971520' t='1784955701735'/>
+    <debug:work_stop threadid='139746590721728' pos0='0' rc='2'/>
+    <debug:work_start threadid='139746607507136' pos0='16777216' pagesize='16777216' bufsize='17839716' t='1784955701796'/>
+    <debug:work_start threadid='139746349147840' pos0='33554432' pagesize='1062500' bufsize='1062500' t='1784955701800'/>
+    <debug:work_stop threadid='139746349147840' pos0='33554432' rc='2'/>
+    <debug:work_stop threadid='139746607507136' pos0='16777216' rc='2'/>
+    <debug:work_stop threadid='139746590721728' pos0='33554432' rc='1'/>
+    <debug:work_stop threadid='139746599114432' pos0='0' rc='1'/>
+    <debug:work_stop threadid='139746340755136' pos0='16777216' rc='1'/>
+  </runtime>
+  <source>
+    <image_filename>so.dmp</image_filename>
+    <image_size>34616932</image_size>
+    <hashdigest type='SHA1'>c3fc4e9e17f68e3143378b87de5761e6c52a534f</hashdigest>
+  </source>
+  <timestamp name='phase1 end' delta='4.346368' total='4.348529'/>
+  <timestamp name='phase2 start' delta='0.660470' total='5.009000'/>
+  <timestamp name='phase2 end' delta='0.003004' total='5.012012'/>
+  <report>
+    <total_bytes>34616932</total_bytes>
+    <elapsed_seconds>5.012294</elapsed_seconds>
+    <max_depth_seen>0</max_depth_seen>
+    <dup_bytes_encountered>0</dup_bytes_encountered>
+    <sbufs_created>3</sbufs_created>
+    <sbufs_unaccounted>0</sbufs_unaccounted>
+    <producer_timer_ns>0</producer_timer_ns>
+    <consumer_wait_ns>24940114576</consumer_wait_ns>
+    <consumer_wait_ns_per_worker>0</consumer_wait_ns_per_worker>
+    <scanner_stats>
+      <scanner><name>net</name><seconds>8.203418</seconds><calls>3</calls></scanner>
+    </scanner_stats>
+    <feature_files>
+      <feature_file><name>alerts</name><count>0</count></feature_file>
+      <feature_file><name>ether</name><count>0</count></feature_file>
+      <feature_file><name>ip</name><count>0</count></feature_file>
+      <feature_file><name>tcp</name><count>0</count></feature_file>
+    </feature_files>
+  </report>
+  <rusage>
+    <utime>9.114809</utime>
+    <stime>0.945759</stime>
+    <maxrss>968188</maxrss>
+    <minflt>10499</minflt>
+    <majflt>35</majflt>
+    <nswap>0</nswap>
+    <inblock>6320</inblock>
+    <oublock>16</oublock>
+    <clocktime>5.012971</clocktime>
+  </rusage>
+</dfxml>

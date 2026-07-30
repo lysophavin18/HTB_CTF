@@ -1,0 +1,5 @@
+/var/log/wtmp
+/var/log/lastlog
+/var/log/btmp
+/etc/supervisor/conf.d/supervisord.conf
+/srv/AshShare/linux_sys_updater

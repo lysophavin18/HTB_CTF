@@ -1,0 +1,42 @@
+55da8ebfe000-55da8ec2d000 r--p 00000000 00:2e 271164                     /usr/bin/bash
+55da8ec2d000-55da8ecf6000 r-xp 0002f000 00:2e 271164                     /usr/bin/bash
+55da8ecf6000-55da8ed2e000 r--p 000f8000 00:2e 271164                     /usr/bin/bash
+55da8ed2e000-55da8ed32000 r--p 00130000 00:2e 271164                     /usr/bin/bash
+55da8ed32000-55da8ed3b000 rw-p 00134000 00:2e 271164                     /usr/bin/bash
+55da8ed3b000-55da8ed46000 rw-p 00000000 00:00 0 
+55da90c7d000-55da90ce0000 rw-p 00000000 00:00 0                          [heap]
+7f314e19a000-7f314e1f4000 r--p 00000000 00:2e 271449                     /usr/lib/locale/C.utf8/LC_CTYPE
+7f314e1f4000-7f314e1f5000 r--p 00000000 00:2e 271456                     /usr/lib/locale/C.utf8/LC_NUMERIC
+7f314e1f5000-7f314e1f6000 r--p 00000000 00:2e 271459                     /usr/lib/locale/C.utf8/LC_TIME
+7f314e1f6000-7f314e1f7000 r--p 00000000 00:2e 271448                     /usr/lib/locale/C.utf8/LC_COLLATE
+7f314e1f7000-7f314e1f8000 r--p 00000000 00:2e 271454                     /usr/lib/locale/C.utf8/LC_MONETARY
+7f314e1f8000-7f314e1f9000 r--p 00000000 00:2e 271453                     /usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES
+7f314e1f9000-7f314e1fa000 r--p 00000000 00:2e 271457                     /usr/lib/locale/C.utf8/LC_PAPER
+7f314e1fa000-7f314e1fb000 r--p 00000000 00:2e 271455                     /usr/lib/locale/C.utf8/LC_NAME
+7f314e1fb000-7f314e1fc000 r--p 00000000 00:2e 271447                     /usr/lib/locale/C.utf8/LC_ADDRESS
+7f314e1fc000-7f314e203000 r--s 00000000 00:2e 271737                     /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7f314e203000-7f314e205000 rw-p 00000000 00:00 0 
+7f314e205000-7f314e22d000 r--p 00000000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f314e22d000-7f314e390000 r-xp 00028000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f314e390000-7f314e3e6000 r--p 0018b000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f314e3e6000-7f314e3ea000 r--p 001e0000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f314e3ea000-7f314e3ec000 rw-p 001e4000 00:2e 271766                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f314e3ec000-7f314e3f9000 rw-p 00000000 00:00 0 
+7f314e3f9000-7f314e408000 r--p 00000000 00:2e 271838                     /usr/lib/x86_64-linux-gnu/libtinfo.so.6.5
+7f314e408000-7f314e41c000 r-xp 0000f000 00:2e 271838                     /usr/lib/x86_64-linux-gnu/libtinfo.so.6.5
+7f314e41c000-7f314e42a000 r--p 00023000 00:2e 271838                     /usr/lib/x86_64-linux-gnu/libtinfo.so.6.5
+7f314e42a000-7f314e42e000 r--p 00031000 00:2e 271838                     /usr/lib/x86_64-linux-gnu/libtinfo.so.6.5
+7f314e42e000-7f314e42f000 rw-p 00035000 00:2e 271838                     /usr/lib/x86_64-linux-gnu/libtinfo.so.6.5
+7f314e42f000-7f314e430000 r--p 00000000 00:2e 271458                     /usr/lib/locale/C.utf8/LC_TELEPHONE
+7f314e430000-7f314e431000 r--p 00000000 00:2e 271451                     /usr/lib/locale/C.utf8/LC_MEASUREMENT
+7f314e431000-7f314e432000 r--p 00000000 00:2e 271450                     /usr/lib/locale/C.utf8/LC_IDENTIFICATION
+7f314e432000-7f314e434000 rw-p 00000000 00:00 0 
+7f314e434000-7f314e438000 r--p 00000000 00:00 0                          [vvar]
+7f314e438000-7f314e43a000 r-xp 00000000 00:00 0                          [vdso]
+7f314e43a000-7f314e43b000 r--p 00000000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f314e43b000-7f314e463000 r-xp 00001000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f314e463000-7f314e46e000 r--p 00029000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f314e46e000-7f314e470000 r--p 00034000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f314e470000-7f314e471000 rw-p 00036000 00:2e 271746                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f314e471000-7f314e472000 rw-p 00000000 00:00 0 
+7ffc13f4f000-7ffc13f70000 rw-p 00000000 00:00 0                          [stack]

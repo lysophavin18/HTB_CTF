@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Present your mark &middot; Citizen Verification</title>
+  <link rel="icon" href="/static/art/emblem.png">
+  <link rel="stylesheet" href="/assets/bellworks.css">
+</head>
+<body class="brand-portal">
+  <canvas id="embers"></canvas>
+  <header class="topbar">
+    <nav class="topnav"><div class="bar-in">
+      <a class="brand" href="/login"><img src="/static/art/emblem.png" alt="">
+        <span class="wm">Crownspire<small>Citizen Verification</small></span></a>
+      <span class="nav-spacer"></span>
+      <div class="navlinks"><a href="/signup" class="cta">Record a citizen</a></div>
+    </div></nav>
+    <div class="realmbar"><div class="bar-in">
+      <span class="rb">By the <b>Crownspire Citizen Register</b></span><span class="rb-sep">&middot;</span>
+      <span class="rb accent">no bell answers an unverified mark</span></div></div>
+  </header>
+  <div class="shell">
+    <main class="gate narrow">
+      <section class="leaf">
+        <header class="leaf-hd"><span class="ttl">Present your mark</span><span class="folio">single sign-on</span></header>
+        <div class="leaf-bd">
+          {% if errorcode %}
+          <p class="flash err">{{ errorcodes['title'][errorcode]|trans(errorparams) }}</p>
+          {% endif %}
+          <p class="lede illuminated">The Bellworks has asked the register to verify you. Set down your citizen mark
+          and passphrase; the register will confirm you and return you to Crownspire.</p>
+          <form id="f" method="post" action="{{ formURL }}" name="f" spellcheck="false">
+            <label for="username">Citizen mark (email)</label>
+            <input id="username" name="username" type="text" autocomplete="username"
+                   value="{{ username }}" {% if not username %}autofocus{% endif %}>
+
+            <label for="password">Passphrase</label>
+            <input id="password" name="password" type="password" autocomplete="current-password"
+                   {% if username %}autofocus{% endif %}>
+
+            <div class="actions">
+              <button class="btn" type="submit"><p>Present mark</p></button>
+              <span class="spacer"></span>
+              <a href="/signup">Not yet recorded. Record a citizen</a>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>Crownspire Citizen Register &middot; Kingdom of Valyssar &middot; By order of the Crown</footer>
+  </div>
+  <script src="/assets/bellworks.js" defer></script>
+</body>
+</html>

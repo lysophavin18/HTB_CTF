@@ -1,0 +1,15 @@
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/bin/Debug/net6.0/IlDump
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/bin/Debug/net6.0/IlDump.deps.json
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/bin/Debug/net6.0/IlDump.runtimeconfig.json
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/bin/Debug/net6.0/IlDump.dll
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/bin/Debug/net6.0/IlDump.pdb
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.csproj.AssemblyReference.cache
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.GeneratedMSBuildEditorConfig.editorconfig
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.AssemblyInfoInputs.cache
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.AssemblyInfo.cs
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.csproj.CoreCompileInputs.cache
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.dll
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/refint/IlDump.dll
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.pdb
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/IlDump.genruntimeconfig.cache
+/home/kali/Documents/CNCC-2026/HTB_CTF/Mobile/SaltCrown/tools/IlDump/obj/Debug/net6.0/ref/IlDump.dll

@@ -1,0 +1,6 @@
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+HOSTNAME=ash-wbsrv03
+TERM=xterm
+PYTHONUNBUFFERED=1
+DEBIAN_FRONTEND=noninteractive
+HOME=/root

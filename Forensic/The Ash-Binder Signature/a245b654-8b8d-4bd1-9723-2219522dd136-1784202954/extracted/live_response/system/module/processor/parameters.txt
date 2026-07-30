@@ -1,0 +1,9 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 3 root root    0 May 22 18:27 ..
+-r-------- 1 root root 4096 May 22 18:27 bm_check_disable
+-rw-r--r-- 1 root root 4096 May 22 18:27 ignore_ppc
+-rw-r--r-- 1 root root 4096 May 22 18:27 ignore_tpc
+-rw-r--r-- 1 root root 4096 May 22 18:27 latency_factor
+-r-------- 1 root root 4096 May 22 18:27 max_cstate
+-r-------- 1 root root 4096 May 22 18:27 nocst

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#17151a"/>
+  <!-- A seat, not a crown. Toleranced, and turned inward. -->
+  <g fill="none" stroke="#c8a24a" stroke-width="4" stroke-linecap="round">
+    <path d="M24 92 L24 56 L44 74 L64 44 L84 74 L104 56 L104 92 Z"/>
+    <path d="M24 104 L104 104"/>
+  </g>
+  <g stroke="#6fb2c4" stroke-width="2.5" stroke-linecap="round">
+    <path d="M64 44 L64 104"/>
+    <path d="M50 66 L78 66"/>
+  </g>
+  <circle cx="64" cy="44" r="5" fill="#e0e4e8"/>
+</svg>

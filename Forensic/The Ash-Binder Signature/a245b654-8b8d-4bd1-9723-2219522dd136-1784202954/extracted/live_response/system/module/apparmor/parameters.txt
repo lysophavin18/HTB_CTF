@@ -1,0 +1,15 @@
+total 0
+drwxr-xr-x 2 root root    0 May 22 18:27 .
+drwxr-xr-x 3 root root    0 May 22 18:27 ..
+-rw------- 1 root root 4096 May 22 18:27 audit
+-rw------- 1 root root 4096 May 22 18:27 audit_header
+-rw------- 1 root root 4096 May 22 18:27 debug
+-r--r--r-- 1 root root 4096 May 22 18:27 enabled
+-rw------- 1 root root 4096 May 22 18:27 export_binary
+-rw------- 1 root root 4096 May 22 18:27 hash_policy
+-rw------- 1 root root 4096 May 22 18:27 lock_policy
+-rw------- 1 root root 4096 May 22 18:27 logsyscall
+-rw------- 1 root root 4096 May 22 18:27 mode
+-r--r--r-- 1 root root 4096 May 22 18:27 paranoid_load
+-r-------- 1 root root 4096 May 22 18:27 path_max
+-r-------- 1 root root 4096 May 22 18:27 rawdata_compression_level
